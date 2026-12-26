@@ -19,7 +19,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Intellectual context / Kontext
 
-The [Dharma Publications](https://github.com/Ligethazy/Dharma-Publications) library holds finished public works, including the Manifest, Lurævim, AI Lexicon, Post-Work Civilization 2045, Planetary Civilization and Synthetic Culture Atlas. [Bibliography](data/bibliography.json) links to the originals; manuscripts are not duplicated here. The [Synthetic Culture Atlas v1.0](https://github.com/Ligethazy/Dharma-Publications/tree/main/works/synthetic-culture-atlas) is the published Slovak illustrated edition (25 December 2026); this register is ongoing research and later discoveries are documented separately. For instance, the creator catalogue now confirms Helium and Carbon credits; the Atlas PDF remains unchanged.
+The [Dharma Publications](https://github.com/DharmaTrinity/Dharma-Publications) library holds finished public works, including the Manifest, Lurævim, AI Lexicon, Post-Work Civilization 2045, Planetary Civilization and Synthetic Culture Atlas. [Bibliography](data/bibliography.json) links to the originals; manuscripts are not duplicated here. The [Synthetic Culture Atlas v1.0](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/synthetic-culture-atlas) is the published Slovak illustrated edition (25 December 2026); this register is ongoing research and later discoveries are documented separately. For instance, the creator catalogue now confirms Helium and Carbon credits; the Atlas PDF remains unchanged.
 
 ## Integrity / Integrita
 

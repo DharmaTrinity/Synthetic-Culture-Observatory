@@ -72,7 +72,7 @@ for q in questions.values():
  assert q['status'] in {'open','resolved'}
  refs(q['project_ids'],projects); refs(q['source_ids'],sources); dual(q,['en','sk'])
 for b in bibliography.values():
- assert https(b['url']) and b['url'].startswith('https://github.com/Ligethazy/Dharma-Publications/')
+ assert https(b['url']) and b['url'].startswith('https://github.com/DharmaTrinity/Dharma-Publications/')
  dual(b,['title','role'])
 technical=read('technical_evidence.json')
 dims={'identity-resources','data-interface','continuity-mechanism','decision-governance','action-interface','interaction-link'}
