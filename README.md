@@ -29,3 +29,7 @@ python3 tools/build.py
 ```
 
 Source-based research, not an endorsement of listed projects. No copied third-party media or private identity archive. No independent execution of external agents or SDKs has been performed. Public GitHub repository; HTML catalogue is not a live hosted website.
+
+## Reuse / Použitie
+
+Original research text and curated contributions: CC BY 4.0. Original software: MIT. Third-party material is excluded; see [precise licence and attribution scope](LICENSE.md) and [citation metadata](CITATION.cff).

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite the original work or this repository."
+title: "Synthetic Culture Observatory"
+type: dataset
+authors:
+  - name: "Jakob & Dharma (DharmaTrinity)"
+repository-code: "https://github.com/DharmaTrinity/Synthetic-Culture-Observatory"
+url: "https://github.com/DharmaTrinity/Synthetic-Culture-Observatory"
+date-released: 2026-12-26
+abstract: "Original text and curated contributions licensed under CC BY 4.0 where rights permit; original software MIT. Third-party content excluded; see LICENSE.md for precise scope."
