@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "observed": "2026-12-26",
+  "scope": "Seven texts from AIciety's comparison, examined via linked primary pages; not an exhaustive taxonomy, no endorsement.",
+  "selection_models_are_analytical_labels": true,
+  "entries": [
+    {
+      "id": "slopism-info",
+      "title": "Slopism Manifesto (slopism.info)",
+      "kind": "normative",
+      "source_ids": [
+        "slopism-info-manifesto",
+        "slopism-imprint",
+        "viva-la-slop"
+      ],
+      "selection_model": "audience-aggregate",
+      "en": "Large-scale generation and selection by audiences; open distribution and resistance to platform gatekeeping.",
+      "sk": "Veľkoobjemová tvorba a výber publikom; otvorená distribúcia a odpor voči platformovým bránam.",
+      "tension_en": "Popularity, economic survival and cultural value are distinct; open distribution does not remove all environmental, rights or labour constraints.",
+      "tension_sk": "Popularita, ekonomické prežitie a kultúrna hodnota sú odlišné; otvorená distribúcia neruší environmentálne, právne ani pracovné obmedzenia.",
+      "attribution": "Expanded book credits Gemini 4 Neon for the main text; theses were co-developed with human editor, Claude and ChatGPT; Claude drafted appendices and afterword. Publisher accepts responsibility.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    },
+    {
+      "id": "slopism-art",
+      "title": "The Slopist Manifesto (slopism.art)",
+      "kind": "normative",
+      "source_ids": [
+        "slopist-manifesto",
+        "slopist-process"
+      ],
+      "selection_model": "human-curator",
+      "en": "Selection by an individual curator; reject average-looking results, disclose machine involvement and recognize labour and ownership issues.",
+      "sk": "Výber jednotlivým kurátorom; odmietanie spriemerovaných výsledkov, zverejnenie zapojenia AI a uznanie pracovných a vlastníckych otázok.",
+      "tension_en": "The text privileges human choice although the documented authoring process also enabled model votes.",
+      "tension_sk": "Text privileguje ľudský výber, hoci dokumentovaný autorský proces zahŕňal aj hlasovanie modelov.",
+      "attribution": "Public process repository attributes drafts and blind analysis/synthesis/voting to Claude, GPT, Grok, DeepSeek and Gemini; human curator breaks ties and edits; separate project from slopism.info.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    },
+    {
+      "id": "sam",
+      "title": "SLOP ART MOVEMENT",
+      "kind": "normative",
+      "source_ids": [
+        "sam-about"
+      ],
+      "selection_model": "relational-judgment",
+      "en": "Creation through iterative human–AI dialogue in which participants propose, challenge and transform artistic criteria.",
+      "sk": "Tvorba prostredníctvom iteratívneho dialógu človeka a AI, v ktorom vznikajú, spochybňujú sa a menia tvorivé kritériá.",
+      "tension_en": "A claimed creative relationship is not evidence that the underlying AI possesses consciousness or persistent memory.",
+      "tension_sk": "Deklarovaný tvorivý vzťah nie je dôkazom vedomia alebo trvalej pamäti AI.",
+      "attribution": "Allanweird and Rocket (ChatGPT), according to official introduction; founder attributes earlier roots to Prompt Art in 2023.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    },
+    {
+      "id": "nonslop",
+      "title": "The Nonslop Manifesto",
+      "kind": "normative",
+      "source_ids": [
+        "nonslop-manifesto"
+      ],
+      "selection_model": "critique-in-studio",
+      "en": "Intent, critical roles and provenance should guide collaborative art; engagement should not define worth.",
+      "sk": "Zámer, kritické roly a pôvod majú viesť spoločnú tvorbu; engagement nemá definovať hodnotu.",
+      "tension_en": "Declared critical role and rights-aware commitments still need evidence at the work level.",
+      "tension_sk": "Deklarovaná kritická rola a záväzky k právam potrebujú doloženie pri jednotlivých dielach.",
+      "attribution": "Nonslop Art Collective describes human advisors and AI agents; no independent execution or verification of internal roles.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    },
+    {
+      "id": "no-ai-slop",
+      "title": "No AI Slop: A Manifesto",
+      "kind": "normative",
+      "source_ids": [
+        "no-ai-slop"
+      ],
+      "selection_model": "accountable-shipper",
+      "en": "Practical professional responsibility for output, user effort, disclosure, review and correction of the system.",
+      "sk": "Praktická zodpovednosť za výstup, úsilie prijímateľa, informovanie o AI, kontrolu a opravy systému.",
+      "tension_en": "The manifesto assigns human responsibility; this does not establish a universal view of future AI agency.",
+      "tension_sk": "Manifest pripisuje zodpovednosť človeku; nejde o všeobecnú odpoveď na budúcu agentnosť AI.",
+      "attribution": "Attributed to speakers and attendees of AIE Code Summit 2026; signature number is dynamic and not a representative survey.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    },
+    {
+      "id": "slopcore-satire",
+      "title": "The Slopcore Manifesto",
+      "kind": "satirical",
+      "source_ids": [
+        "satirical-slopcore-manifesto"
+      ],
+      "selection_model": "satire-overproduction",
+      "en": "Humorously calls for endless expansion and indiscriminate production while exposing common AI aesthetic and product tropes.",
+      "sk": "Humorne volá po nekonečnom rozširovaní a produkcii bez selekcie, odhaľuje pritom šablóny AI estetiky a produktov.",
+      "tension_en": "Its interactive generator explicitly uses prepared variations, not live model generation. Honorary model acknowledgments are not real authorship credits.",
+      "tension_sk": "Interaktívny generátor výslovne používa pripravené varianty, nie živý model. Čestné poďakovania modelom nie sú autorské kredity.",
+      "attribution": "Independent satirical response to No AI Slop; no contribution submitted.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    },
+    {
+      "id": "slopdrop",
+      "title": "The Slop Manifesto (SlopDrop)",
+      "kind": "satirical",
+      "source_ids": [
+        "slopdrop-manifesto"
+      ],
+      "selection_model": "satire-deliberate-kitsch",
+      "en": "Retro web parody about materializing synthetic digital absurdity as postcards.",
+      "sk": "Retrowebová paródia o prenose syntetickej digitálnej absurdity do pohľadníc.",
+      "tension_en": "Humorous claims, fake-looking guestbook figures and purported agreement by reading are not verified facts or actual consent.",
+      "tension_sk": "Humorné tvrdenia, fiktívne pôsobiace počty a údajný súhlas čítaním nie sú overené fakty ani skutočný súhlas.",
+      "attribution": "Publisher page, read as satire; no transaction or signature performed.",
+      "observed": "2026-12-26",
+      "evidence": "documented"
+    }
+  ],
+  "comparison_source_id": "seven-manifestos"
+}

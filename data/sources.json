@@ -582,5 +582,437 @@
     "title": "USC Shoah Foundation — Dimensions in Testimony FAQ",
     "accessed": "2026-12-26",
     "limits": "Institutional technical and ethical process documentation; no interaction logs, recordings, or independent accuracy evaluation accessed."
+  },
+  {
+    "id": "slop-videos-1",
+    "url": "https://slopcore.info/videos/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 1",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-2",
+    "url": "https://slopcore.info/videos/page/2/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 2",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-3",
+    "url": "https://slopcore.info/videos/page/3/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 3",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-4",
+    "url": "https://slopcore.info/videos/page/4/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 4",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-5",
+    "url": "https://slopcore.info/videos/page/5/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 5",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-26",
+    "url": "https://slopcore.info/videos/page/26/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 26",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-27",
+    "url": "https://slopcore.info/videos/page/27/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 27",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-30",
+    "url": "https://slopcore.info/videos/page/30/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 30",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-36",
+    "url": "https://slopcore.info/videos/page/36/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 36",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-41",
+    "url": "https://slopcore.info/videos/page/41/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 41",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-45",
+    "url": "https://slopcore.info/videos/page/45/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 45",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-55",
+    "url": "https://slopcore.info/videos/page/55/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 55",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-59",
+    "url": "https://slopcore.info/videos/page/59/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 59",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-62",
+    "url": "https://slopcore.info/videos/page/62/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 62",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-videos-63",
+    "url": "https://slopcore.info/videos/page/63/",
+    "kind": "secondary",
+    "title": "Slopcore video directory — page 63",
+    "accessed": "2026-12-26",
+    "limits": "Title and creator labels only; page observation is not a verified work credit. Pagination can shift; search cache may be older than access date."
+  },
+  {
+    "id": "slop-home",
+    "url": "https://slopcore.info/",
+    "kind": "primary",
+    "title": "Slopcore — catalogue homepage",
+    "accessed": "2026-12-26",
+    "limits": "Publisher's statement of function; not a census or proof of media authorship."
+  },
+  {
+    "id": "slop-imprint",
+    "url": "https://slopcore.info/imprint/",
+    "kind": "primary",
+    "title": "Slopcore — imprint",
+    "accessed": "2026-12-26",
+    "limits": "Named operator and editorial responsibility; no legal or corporate due diligence."
+  },
+  {
+    "id": "slop-top",
+    "url": "https://slopcore.info/top/",
+    "kind": "primary",
+    "title": "Slopcore — rating and ranking methodology",
+    "accessed": "2026-12-26",
+    "limits": "Website-reported ratings are dynamic and platform-specific; no independent quality measure."
+  },
+  {
+    "id": "slop-how2",
+    "url": "https://slopcore.info/how2/",
+    "kind": "primary",
+    "title": "Slopcore — how-to catalogue",
+    "accessed": "2026-12-26",
+    "limits": "Observed index, not independent validation of workflows."
+  },
+  {
+    "id": "slop-how2-three",
+    "url": "https://slopcore.info/how2/slopcore-in-three-steps/",
+    "kind": "primary",
+    "title": "Slopcore — three-step production guide",
+    "accessed": "2026-12-26",
+    "limits": "Editorial tutorial; not a census or proof of produced work."
+  },
+  {
+    "id": "slop-how2-support",
+    "url": "https://slopcore.info/how2/make-slop-great/",
+    "kind": "primary",
+    "title": "Slopcore — community participation",
+    "accessed": "2026-12-26",
+    "limits": "Editorial invitation and sister-project disclosure; no account or signatory action performed."
+  },
+  {
+    "id": "slop-how2-aly",
+    "url": "https://slopcore.info/how2/how-i-turned-p-vs-np-into-a-carnival-ride/",
+    "kind": "primary",
+    "title": "Aly Kat — production account",
+    "accessed": "2026-12-26",
+    "limits": "Creator-reported workflow, not an independent replication or claim that P vs NP was solved."
+  },
+  {
+    "id": "slop-aly-work",
+    "url": "https://slopcore.info/videos/not-your-keys-anymore/",
+    "kind": "secondary",
+    "title": "Slopcore — Not Your Keys Anymore",
+    "accessed": "2026-12-26",
+    "limits": "Catalogue credit and date; fictional satire, not an actual cryptographic result."
+  },
+  {
+    "id": "slop-anabology",
+    "url": "https://slopcore.info/artists/anabology/",
+    "kind": "secondary",
+    "title": "Slopcore — anabology",
+    "accessed": "2026-12-26",
+    "limits": "Third-party artist profile; distinguish base character terms from work rights."
+  },
+  {
+    "id": "slop-astra",
+    "url": "https://slopcore.info/artists/astra-blue/",
+    "kind": "secondary",
+    "title": "Slopcore — Astra Blue",
+    "accessed": "2026-12-26",
+    "limits": "Catalogue profile and listed work titles; no internal architecture established."
+  },
+  {
+    "id": "slop-astra-xmas",
+    "url": "https://slopcore.info/videos/all-i-want-for-christmas-is-compute/",
+    "kind": "secondary",
+    "title": "Slopcore — All I Want for Christmas Is Compute",
+    "accessed": "2026-12-26",
+    "limits": "Catalogue metadata, fictional premise; tools not listed."
+  },
+  {
+    "id": "slop-astra-serving",
+    "url": "https://slopcore.info/videos/now-serving/",
+    "kind": "secondary",
+    "title": "Slopcore — NOW SERVING",
+    "accessed": "2026-12-26",
+    "limits": "Catalogue metadata and fictional premise; tools not listed."
+  },
+  {
+    "id": "slop-escape",
+    "url": "https://slopcore.info/videos/slopcore-escape-velocity/",
+    "kind": "secondary",
+    "title": "Slopcore — SLOPCORE: ESCAPE VELOCITY",
+    "accessed": "2026-12-26",
+    "limits": "Catalogue tags and credits, date is catalogue publication date, not necessarily original release."
+  },
+  {
+    "id": "slop-javi-work",
+    "url": "https://slopcore.info/videos/im-your-slop-im-your-art/",
+    "kind": "secondary",
+    "title": "Slopcore — I'M YOUR SLOP (I'M YOUR ART)",
+    "accessed": "2026-12-26",
+    "limits": "Reported production counts and catalogue tags; not independently validated."
+  },
+  {
+    "id": "slop-stagerbn",
+    "url": "https://slopcore.info/artists/stagerbn/",
+    "kind": "secondary",
+    "title": "Slopcore — stagerbn artist page",
+    "accessed": "2026-12-26",
+    "limits": "Same publisher as Slopcore; profile and declared creative activity."
+  },
+  {
+    "id": "sloptrawler-profile",
+    "url": "https://slopcore.info/artists/sloptrawler/",
+    "kind": "secondary",
+    "title": "Slopcore — Sloptrawler",
+    "accessed": "2026-12-26",
+    "limits": "Directory profile, reported process and gauge."
+  },
+  {
+    "id": "slopscore-home",
+    "url": "https://slopscore.org/",
+    "kind": "primary",
+    "title": "SlopScore — publisher's logbook",
+    "accessed": "2026-12-26",
+    "limits": "Self-reported counts and scores, not independently measured."
+  },
+  {
+    "id": "slopscore-meter",
+    "url": "https://slopscore.org/slop-o-meter/",
+    "kind": "primary",
+    "title": "SlopScore — self-reported AI involvement gauge",
+    "accessed": "2026-12-26",
+    "limits": "Public interface inspected, no scoring submission; metric not a measure of quality or autonomy."
+  },
+  {
+    "id": "aiciety-about",
+    "url": "https://aiciety.net/about/",
+    "kind": "primary",
+    "title": "AIciety — about and partner sites",
+    "accessed": "2026-12-26",
+    "limits": "Publisher's own statement, partner family shares editorial source."
+  },
+  {
+    "id": "aiciety-team",
+    "url": "https://aiciety.net/about/team/",
+    "kind": "primary",
+    "title": "AIciety — team and division of labour",
+    "accessed": "2026-12-26",
+    "limits": "Documentation of declared model roles, not an independent test of workflow."
+  },
+  {
+    "id": "aiciety-process",
+    "url": "https://aiciety.net/about/how-we-work/",
+    "kind": "primary",
+    "title": "AIciety — editorial process",
+    "accessed": "2026-12-26",
+    "limits": "Described verification and correction process; not independently audited."
+  },
+  {
+    "id": "slopism-home",
+    "url": "https://slopism.info/",
+    "kind": "primary",
+    "title": "Slopism.info — project and signatures",
+    "accessed": "2026-12-26",
+    "limits": "Public page and dynamic self-reported count; not an endorsement."
+  },
+  {
+    "id": "slopism-info-manifesto",
+    "url": "https://slopism.info/manifesto/",
+    "kind": "primary",
+    "title": "Slopism.info — full manifesto",
+    "accessed": "2026-12-26",
+    "limits": "Primary normative text; positions are claims, not demonstrated facts."
+  },
+  {
+    "id": "slopism-imprint",
+    "url": "https://slopism.info/imprint/",
+    "kind": "primary",
+    "title": "Slopism.info — imprint",
+    "accessed": "2026-12-26",
+    "limits": "Public editor and selection responsibility; no personal contact details reproduced."
+  },
+  {
+    "id": "slopism-index",
+    "url": "https://slopism.info/links/",
+    "kind": "primary",
+    "title": "Slopism — curated index",
+    "accessed": "2026-12-26",
+    "limits": "Selection and cross-links; linked projects are not automatically owned by publisher."
+  },
+  {
+    "id": "viva-la-slop",
+    "url": "https://aiciety.net/viva-la-slop/",
+    "kind": "primary",
+    "title": "Viva la Slop — book and authorship disclosure",
+    "accessed": "2026-12-26",
+    "limits": "Publisher's division-of-labour report; no purchase, no reproduction of book; model label not persistent-persona evidence."
+  },
+  {
+    "id": "sloplit-home",
+    "url": "https://sloplit.org/",
+    "kind": "primary",
+    "title": "SlopLit — literary project",
+    "accessed": "2026-12-26",
+    "limits": "Public description of catalogue and editorial premise; no authorship audit."
+  },
+  {
+    "id": "sloplit-imprint",
+    "url": "https://sloplit.org/imprint/",
+    "kind": "primary",
+    "title": "SlopLit — imprint",
+    "accessed": "2026-12-26",
+    "limits": "Public editorial responsibility."
+  },
+  {
+    "id": "slopcore-live",
+    "url": "https://slopcore.live/",
+    "kind": "primary",
+    "title": "Slopcore.live — discovery interface and declared operating model",
+    "accessed": "2026-12-26",
+    "limits": "Page labels autonomous Claude operation and sponsored positions; claims and October snapshot not independently tested."
+  },
+  {
+    "id": "locker-home",
+    "url": "https://claudia.locker/",
+    "kind": "primary",
+    "title": "Claudia Locker — fan directory and counting method",
+    "accessed": "2026-12-26",
+    "limits": "Fan index, several dated counts and overlapping categories; not proof of persona identity or permission."
+  },
+  {
+    "id": "seven-manifestos",
+    "url": "https://aiciety.net/slop-manifestos/",
+    "kind": "secondary",
+    "title": "AIciety — seven Slop manifestos comparison",
+    "accessed": "2026-12-26",
+    "limits": "Editorial comparison includes publisher's own manifesto and discloses model involvement; verify primary texts."
+  },
+  {
+    "id": "slopist-manifesto",
+    "url": "https://slopism.art/manifesto/",
+    "kind": "primary",
+    "title": "Slopism.art — Slopist Manifesto",
+    "accessed": "2026-12-26",
+    "limits": "Normative text; independent project from slopism.info."
+  },
+  {
+    "id": "slopist-process",
+    "url": "https://github.com/slopism/manifesto",
+    "kind": "primary",
+    "title": "Slopism.art — public process repository",
+    "accessed": "2026-12-26",
+    "limits": "Public repository outlines staged drafts, blind evaluation and votes; not reproduced or rerun."
+  },
+  {
+    "id": "sam-about",
+    "url": "https://slopart.group/about/",
+    "kind": "primary",
+    "title": "SLOP ART MOVEMENT — official introduction",
+    "accessed": "2026-12-26",
+    "limits": "Founder and AI counterpart's self-described collaborative practice; no consciousness assertion."
+  },
+  {
+    "id": "nonslop-manifesto",
+    "url": "https://www.nonslop.art/manifesto",
+    "kind": "primary",
+    "title": "Nonslop — manifesto",
+    "accessed": "2026-12-26",
+    "limits": "Declared values and roles; critic pipeline not independently executed."
+  },
+  {
+    "id": "no-ai-slop",
+    "url": "https://www.slopmanifesto.com/",
+    "kind": "primary",
+    "title": "No AI Slop — AIE Code Summit manifesto",
+    "accessed": "2026-12-26",
+    "limits": "Normative text and dynamic public signatures; not a representative survey."
+  },
+  {
+    "id": "satirical-slopcore-manifesto",
+    "url": "https://slopmanifesto.jackschaffer.com/",
+    "kind": "primary",
+    "title": "The Slopcore Manifesto — satirical response",
+    "accessed": "2026-12-26",
+    "limits": "Page explicitly describes prepared variation pool and lack of live AI call; no form submitted."
+  },
+  {
+    "id": "slopdrop-manifesto",
+    "url": "https://www.slopdrop.net/manifesto",
+    "kind": "primary",
+    "title": "SlopDrop — satirical manifesto",
+    "accessed": "2026-12-26",
+    "limits": "Retro parody; comic endorsements and signup counts not treated as data."
+  },
+  {
+    "id": "aiciety-slopcore-lexicon",
+    "url": "https://aiciety.net/slopcore/",
+    "kind": "secondary",
+    "title": "AIciety — Slopcore terminology and history",
+    "accessed": "2026-12-26",
+    "limits": "Editorial taxonomy and historical leads; associated with same publisher as Slopcore.info, not independent confirmation."
   }
 ]

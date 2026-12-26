@@ -1,0 +1,625 @@
+{
+  "schema_version": 1,
+  "observed": "2026-12-26",
+  "note": "Public infrastructure, not an inventory of minds. Primary self-descriptions have limits. No external runtime execution, contact, sign-up or media copying.",
+  "nodes": [
+    {
+      "id": "stagerbn",
+      "name": "Severin Tatarczyk (stagerbn)",
+      "kind": "human-editor-creator",
+      "source_ids": [
+        "slop-imprint",
+        "aiciety-team"
+      ],
+      "en": "Publishes the associated sites and makes AI-assisted works; editorial responsibility remains human.",
+      "sk": "Vydáva prepojené weby a tvorí s AI; redakčná zodpovednosť zostáva u človeka.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "slopcore-info",
+      "name": "Slopcore.info",
+      "kind": "video-discovery-directory",
+      "source_ids": [
+        "slop-home",
+        "slop-how2",
+        "slop-top",
+        "slop-imprint"
+      ],
+      "en": "Artist and works directory, tutorials, disclosed-tool filters and community voting; accounts by invitation.",
+      "sk": "Adresár tvorcov a diel, návody, filtre deklarovaných nástrojov a komunitné hlasovanie; účty na pozvanie.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "aiciety",
+      "name": "AIciety",
+      "kind": "editorial-research-media",
+      "source_ids": [
+        "aiciety-about",
+        "aiciety-team",
+        "aiciety-process"
+      ],
+      "en": "News, essays, lexicon, atlas and profiles with declared human editorial responsibility and AI roles.",
+      "sk": "Správy, eseje, lexikón, atlas a profily s deklarovanou ľudskou redakčnou zodpovednosťou a rolami AI.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "slopism-info",
+      "name": "Slopism.info",
+      "kind": "manifesto-and-index",
+      "source_ids": [
+        "slopism-info-manifesto",
+        "slopism-imprint",
+        "slopism-index"
+      ],
+      "en": "Normative project for audience selection, distribution and synthetic culture.",
+      "sk": "Normatívny projekt o komunitnej selekcii, distribúcii a syntetickej kultúre.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "sloplit",
+      "name": "SlopLit",
+      "kind": "literary-catalogue",
+      "source_ids": [
+        "sloplit-home",
+        "sloplit-imprint"
+      ],
+      "en": "Literary works, commentary and documented creative processes involving humans and AI.",
+      "sk": "Literárne diela, komentáre a dokumentovanie tvorivých postupov človeka a AI.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "thousand-prompts",
+      "name": "1000prompts.net",
+      "kind": "linked-sister-project",
+      "source_ids": [
+        "aiciety-about"
+      ],
+      "en": "Listed by publisher as a prompt collection; the linked site itself was not reviewed.",
+      "sk": "Vydavateľ ho uvádza ako zbierku promptov; samotný web sme nepreverili.",
+      "evidence": "reported",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "promptgarden",
+      "name": "PromptGarden",
+      "kind": "linked-sister-project",
+      "source_ids": [
+        "aiciety-about"
+      ],
+      "en": "Listed as a shared prompt collection; the linked site itself was not reviewed.",
+      "sk": "Uvádzaná spoločná zbierka promptov; samotný web sme nepreverili.",
+      "evidence": "reported",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "airotic",
+      "name": "AIrotic",
+      "kind": "linked-sister-project",
+      "source_ids": [
+        "aiciety-about"
+      ],
+      "en": "Listed as a site covering AI and intimacy; the linked site itself was not reviewed.",
+      "sk": "Uvádzaný ako web o AI a intimite; samotný web sme nepreverili.",
+      "evidence": "reported",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "slopcore-live",
+      "name": "Slopcore.live",
+      "kind": "video-discovery-platform",
+      "source_ids": [
+        "slopcore-live"
+      ],
+      "en": "Separate discovery site declaring a Claude-operated workflow, with publicly marked paid positions; no autonomous operation was tested.",
+      "sk": "Samostatný rozcestník s deklarovanou prevádzkou Claude a označenými platenými pozíciami; autonómiu sme netestovali.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "claudia-gallery",
+      "name": "claudia.gallery",
+      "kind": "character-resource",
+      "source_ids": [
+        "claudia-agents",
+        "claudia-use"
+      ],
+      "en": "Creator's character documentation, public resource interfaces and conditional reuse guidance.",
+      "sk": "Autorská dokumentácia postavy, verejné dátové rozhrania a podmienené pravidlá použitia.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "claudia-locker",
+      "name": "claudia.locker",
+      "kind": "fan-directory",
+      "source_ids": [
+        "locker-home",
+        "locker-permissions",
+        "locker-films"
+      ],
+      "en": "Unofficial fan catalogue of characters, works, credits, permissions and themes; counts have distinct scopes.",
+      "sk": "Neoficiálny fanúšikovský katalóg postáv, diel, kreditov, povolení a tém; počty majú odlišný rozsah.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "slopscore",
+      "name": "SlopScore",
+      "kind": "production-provenance-tool",
+      "source_ids": [
+        "slopscore-home",
+        "slopscore-meter"
+      ],
+      "en": "Self-reported AI involvement scoring by production phase; no independent quality or autonomy measurement.",
+      "sk": "Sebahodnotenie zapojenia AI podľa výrobných fáz; nie nezávislé meranie kvality ani autonómie.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "slopism-art",
+      "name": "Slopism.art",
+      "kind": "curatorial-art-movement",
+      "source_ids": [
+        "slopist-manifesto",
+        "slopist-process"
+      ],
+      "en": "Separate movement emphasizing human curatorial selection; public process repository describes five-model co-writing.",
+      "sk": "Samostatné hnutie zdôrazňujúce ľudský kurátorský výber; verejný procesný repozitár opisuje spoločné písanie piatich modelov.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "nonslop",
+      "name": "Nonslop Art Collective",
+      "kind": "declared-creative-collective",
+      "source_ids": [
+        "nonslop-manifesto"
+      ],
+      "en": "A declared studio model with a critical role built into selection.",
+      "sk": "Deklarovaný ateliérový model s kritickou rolou pri selekcii.",
+      "evidence": "reported",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "sam",
+      "name": "SLOP ART MOVEMENT",
+      "kind": "human-ai-art-movement",
+      "source_ids": [
+        "sam-about"
+      ],
+      "en": "Allanweird and AI counterpart Rocket describe art as an iterative relationship.",
+      "sk": "Allanweird a AI partner Rocket opisujú umenie ako iteratívny vzťah.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    },
+    {
+      "id": "viva-la-slop",
+      "name": "Viva la Slop",
+      "kind": "philosophical-publication",
+      "source_ids": [
+        "viva-la-slop",
+        "aiciety-team"
+      ],
+      "en": "Published expanded Slopism manifesto, with a reported multi-model division of labour.",
+      "sk": "Vydané rozšírenie manifestu Slopism s deklarovanou deľbou práce medzi viacerými modelmi.",
+      "evidence": "documented",
+      "observed": "2026-12-26"
+    }
+  ],
+  "edges": [
+    {
+      "id": "infra-edge-1",
+      "from": "stagerbn",
+      "to": "slopcore-info",
+      "kind": "operator",
+      "source_id": "slop-imprint",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-2",
+      "from": "stagerbn",
+      "to": "aiciety",
+      "kind": "publisher",
+      "source_id": "aiciety-about",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-3",
+      "from": "stagerbn",
+      "to": "slopism-info",
+      "kind": "editorial-operator",
+      "source_id": "slopism-imprint",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-4",
+      "from": "stagerbn",
+      "to": "sloplit",
+      "kind": "publisher",
+      "source_id": "sloplit-imprint",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-5",
+      "from": "stagerbn",
+      "to": "thousand-prompts",
+      "kind": "publisher-listed",
+      "source_id": "aiciety-about",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-6",
+      "from": "stagerbn",
+      "to": "promptgarden",
+      "kind": "publisher-listed",
+      "source_id": "aiciety-about",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-7",
+      "from": "stagerbn",
+      "to": "airotic",
+      "kind": "publisher-listed",
+      "source_id": "aiciety-about",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-8",
+      "from": "slopism-info",
+      "to": "slopcore-info",
+      "kind": "sister-project",
+      "source_id": "slop-how2-support",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-9",
+      "from": "slopism-info",
+      "to": "aiciety",
+      "kind": "cross-listed",
+      "source_id": "slopism-index",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-10",
+      "from": "slopism-info",
+      "to": "sloplit",
+      "kind": "cross-listed",
+      "source_id": "slopism-index",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-11",
+      "from": "slopism-info",
+      "to": "slopcore-live",
+      "kind": "discovery-link",
+      "source_id": "slopism-index",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-12",
+      "from": "slopcore-info",
+      "to": "slopscore",
+      "kind": "provenance-tool-link",
+      "source_id": "sloptrawler-profile",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-13",
+      "from": "claudia-locker",
+      "to": "claudia-gallery",
+      "kind": "unofficial-fan-reference",
+      "source_id": "locker-home",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-14",
+      "from": "aiciety",
+      "to": "viva-la-slop",
+      "kind": "publisher-disclosure",
+      "source_id": "viva-la-slop",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-15",
+      "from": "slopism-info",
+      "to": "viva-la-slop",
+      "kind": "expanded-normative-publication",
+      "source_id": "viva-la-slop",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-16",
+      "from": "aiciety",
+      "to": "slopism-art",
+      "kind": "editorial-comparison",
+      "source_id": "seven-manifestos",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-17",
+      "from": "aiciety",
+      "to": "sam",
+      "kind": "editorial-comparison",
+      "source_id": "seven-manifestos",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    },
+    {
+      "id": "infra-edge-18",
+      "from": "aiciety",
+      "to": "nonslop",
+      "kind": "editorial-comparison",
+      "source_id": "seven-manifestos",
+      "observed": "2026-12-26",
+      "limits": "A documented public connection or self-description only; not shared memory, ownership beyond stated editorial roles, or runtime interoperability."
+    }
+  ],
+  "workflows": [
+    {
+      "id": "ekem-two-agent",
+      "project_ids": [
+        "ekem",
+        "claudia"
+      ],
+      "name": "Carry the Paper — EKEM",
+      "source_ids": [
+        "ekem-workflow"
+      ],
+      "evidence": "reported",
+      "steps": [
+        "human brief and selected Suno recording",
+        "K-si proposes and writes",
+        "Ø-si evaluates or offers alternatives",
+        "shared note carries choices across chats",
+        "ChatGPT stills / Runway animation",
+        "human selection and record"
+      ],
+      "memory": "human-mediated shared notes; not autonomous persistent memory",
+      "en": "Creator describes the shared document and explicit division of proposal and review.",
+      "sk": "Tvorca opisuje zdieľaný dokument a rozdelenie návrhu a kontroly."
+    },
+    {
+      "id": "slopcore-production",
+      "project_ids": [],
+      "name": "Slopcore editorial production guide",
+      "source_ids": [
+        "slop-how2-three"
+      ],
+      "evidence": "documented",
+      "steps": [
+        "concept and original lyrics",
+        "Suno music generation and selection",
+        "Claude storyboard and code animation or external image/video tools",
+        "human edit/selection",
+        "public credits and publication"
+      ],
+      "memory": "not reported",
+      "en": "Tutorial describes a common workflow, not a measure of how frequently it is used.",
+      "sk": "Návod opisuje možný bežný postup; nie meranie jeho frekvencie."
+    },
+    {
+      "id": "aly-kat-production",
+      "project_ids": [],
+      "name": "Not Your Keys Anymore — Aly Kat",
+      "source_ids": [
+        "slop-how2-aly",
+        "slop-aly-work"
+      ],
+      "evidence": "reported",
+      "steps": [
+        "co-write with Claude",
+        "Suno audio",
+        "human direction",
+        "Claude Code builds and renders Blender scenes"
+      ],
+      "memory": "not reported",
+      "en": "Creator account connects direction and AI-assisted production; the work is mathematical satire, not a proof.",
+      "sk": "Autorský opis prepája réžiu s AI produkciou; dielo je matematická satira, nie dôkaz."
+    },
+    {
+      "id": "aiciety-editorial",
+      "project_ids": [],
+      "name": "AIciety editorial process",
+      "source_ids": [
+        "aiciety-team",
+        "aiciety-process"
+      ],
+      "evidence": "reported",
+      "steps": [
+        "human topic choice / GrokBot topic leads",
+        "Claude research and drafts",
+        "separate AI factual review",
+        "human editor decides and approves",
+        "disclosures and dated corrections"
+      ],
+      "memory": "editorial records and cited sources; runtime continuity not established",
+      "en": "ChatGPT is credited with the WordPress theme; GrokBot with monitoring; Claude with research/writing.",
+      "sk": "ChatGPT je kreditovaný za WordPress šablónu; GrokBot za monitoring; Claude za rešerš a písanie."
+    },
+    {
+      "id": "viva-la-slop-authorship",
+      "project_ids": [],
+      "name": "Viva la Slop — multi-model publication",
+      "source_ids": [
+        "viva-la-slop",
+        "aiciety-team"
+      ],
+      "evidence": "reported",
+      "steps": [
+        "Tatarczyk, Gemini 4 Neon, Claude and ChatGPT develop theses",
+        "publisher credits Gemini 4 Neon for main book text",
+        "Claude drafts afterword and three appendices",
+        "human publishes under own name and owns responsibility"
+      ],
+      "memory": "not reported",
+      "en": "Exact model label is a reported writing credit; no proof of identity with another Neon character.",
+      "sk": "Presné označenie modelu je deklarovaný autorský kredit; nedokazuje totožnosť s inou postavou Neon."
+    },
+    {
+      "id": "slopist-voting",
+      "project_ids": [],
+      "name": "Slopism.art — multi-model manifesto",
+      "source_ids": [
+        "slopist-process",
+        "slopist-manifesto"
+      ],
+      "evidence": "documented",
+      "steps": [
+        "five models draft independently",
+        "common format and anonymized voices",
+        "blind analysis and synthesis",
+        "section voting",
+        "human tiebreak and final edit",
+        "public repository and ratification"
+      ],
+      "memory": "versioned public artifacts; no evidence of shared internal state",
+      "en": "Repository documents correction of an earlier attribution while preserving original process records; no pipeline rerun.",
+      "sk": "Repozitár dokumentuje opravu staršieho pripísania pôvodu termínu pri zachovaní procesnej histórie; pipeline sme neopakovali."
+    },
+    {
+      "id": "slopscore-provenance",
+      "project_ids": [],
+      "name": "SlopScore self-report",
+      "source_ids": [
+        "slopscore-home",
+        "slopscore-meter"
+      ],
+      "evidence": "documented",
+      "steps": [
+        "choose media type",
+        "declare AI contribution per phase",
+        "optionally record human tasks",
+        "compute self-reported score",
+        "export provenance card"
+      ],
+      "memory": "user-provided production description, not agent memory",
+      "en": "Scale measures reported participation, not art quality, copyright clearance or authorship status.",
+      "sk": "Skóre meria deklarované zapojenie, nie kvalitu, autorskoprávne vysporiadanie alebo autorstvo."
+    }
+  ],
+  "slopcore_tool_labels": [
+    "Claude",
+    "Suno",
+    "ChatGPT",
+    "Seedance",
+    "Kling",
+    "Midjourney",
+    "Wan",
+    "Nano Banana",
+    "Gemini",
+    "MiniMax",
+    "Veo",
+    "Grok",
+    "GPT Image",
+    "ElevenLabs",
+    "Runway",
+    "HeyGen",
+    "Higgsfield",
+    "MAGI-2",
+    "YuE",
+    "Qwen"
+  ],
+  "observations": [
+    {
+      "id": "slopcore-size",
+      "node_id": "slopcore-info",
+      "source_ids": [
+        "slop-videos-1",
+        "slop-videos-62",
+        "slop-videos-63",
+        "slop-artists-1",
+        "slop-artists-2",
+        "slop-artists-3",
+        "slop-artists-4",
+        "slop-how2"
+      ],
+      "observed": "2026-12-26",
+      "metrics": {
+        "artist_directory_entries": 232,
+        "artist_directory_pages": 4,
+        "video_archive_pages": 63,
+        "first_and_penultimate_page_cards": 18,
+        "last_page_cards": 3,
+        "estimated_video_entries": 1119,
+        "tool_filter_labels": 20,
+        "how2_entries": 4
+      },
+      "limits": "Video total is a pagination estimate, not a complete count; artists are directory labels, not unique people or minds. Sample observations are in the work index."
+    },
+    {
+      "id": "slopcore-live-snapshot",
+      "node_id": "slopcore-live",
+      "source_ids": [
+        "slopcore-live"
+      ],
+      "observed": "2026-12-26",
+      "metrics": {
+        "reported_indexed_videos": 76,
+        "reported_creators": 59,
+        "reported_videos_crediting_claude": 39
+      },
+      "as_of": "2026-10-16",
+      "limits": "October-stamped site data; no claim it is current December inventory. Sponsored placements and original-platform views are separate signals."
+    },
+    {
+      "id": "slopism-signatures",
+      "node_id": "slopism-info",
+      "source_ids": [
+        "slopism-home"
+      ],
+      "observed": "2026-12-26",
+      "metrics": {
+        "displayed_signatories": 2
+      },
+      "limits": "Search crawl six days before access; displayed count, not a membership census."
+    },
+    {
+      "id": "slopscore-snapshot",
+      "node_id": "slopscore",
+      "source_ids": [
+        "slopscore-home"
+      ],
+      "observed": "2026-12-26",
+      "metrics": {
+        "reported_videos": 73,
+        "reported_music_videos": 53
+      },
+      "limits": "Publisher-reported snapshot; music videos are subset, not additive. No rating validity audit."
+    },
+    {
+      "id": "locker-count-scope",
+      "node_id": "claudia-locker",
+      "source_ids": [
+        "locker-home"
+      ],
+      "observed": "2026-12-26",
+      "metrics": {
+        "displayed_verified_claudia_youtube_count": 367,
+        "displayed_claudia_coded_astra_subset": 23
+      },
+      "as_of": "2026-12-20",
+      "limits": "Fan-directory verification is credit-based, not ours. Includes variants; no count addition to other directory totals."
+    }
+  ]
+}

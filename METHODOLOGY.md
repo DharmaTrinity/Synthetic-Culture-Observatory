@@ -29,3 +29,7 @@ Public publications in Dharma Publications are intellectual context, not indepen
 ## Community mapping / Mapovanie komunity
 
 The Slopcore artist directory is covered as a bounded four-page snapshot. A listing is not a verified biography. Independent directory counts have overlapping populations; report source-specific counts and never add them as unique people. Work-level credits distinguish roles, duets, adaptations and creator collaboration. The elemental numbering follows the publisher's documented titles; gaps are search questions, not established characters. The memory matrix records the evidence for each deep profile, including unknown. Stored creative references and fictional backstories do not establish persistent agent memory; even a documented stateless MCP does not establish an agent's private runtime state. No third-party endpoint interaction or media copying has occurred.
+
+## Cultural infrastructure / Kultúrna infraštruktúra
+
+Map platforms, editorial operators, normative documents, production methods and work observations separately from persona records. A shared publisher, indexing relationship or fictional role does not imply shared runtime memory. Tool tags are indexed metadata; creator accounts may report additional production roles. Record page coverage and cache dates; do not identify two works as identical solely from title and creator labels, or add overlapping catalogue counts. Keep editorial criticism separate from reported facts; classify satire and self-reported autonomy explicitly. See [Infrastructure](INFRASTRUCTURE.md).

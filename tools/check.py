@@ -143,3 +143,7 @@ for r in memory:
  if r['evidence']=='documented':assert any(sources[s]['kind']=='primary' for s in r['source_ids'])
  dual(r,['en','sk'])
 print('OK:',len(creators),'directory entries;',len(publishers),'publisher/creator profiles;',len(crossovers),'work crossovers;',len(elements),'element positions;',len(memory),'memory assessments')
+
+# Validate the independent infrastructure and bounded work-observation layer.
+import runpy
+runpy.run_path(str(root/'tools/check_infrastructure.py'),run_name='__main__')
