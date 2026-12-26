@@ -19,7 +19,7 @@ Original software in `tools/` and original workflow code in `.github/workflows/`
 
 - Third-party music, recordings, images, artwork, characters, logos, trademarks, quoted material and other external works are **not relicensed** by this project. Their original source, rights holder, attribution and applicable license/permission govern. In particular, illustrated editions of Synthetic Culture Atlas contain separately credited visuals with different rights; the CC grant covers only original text and original contributions we have authority to license, not the complete illustrated PDF as an unqualified whole.
 - No rights in names, marks, identities or likenesses are granted merely by inclusion in a profile. No endorsement or official affiliation is implied. Underlying facts may have a different legal status from expressive text or a database.
-- No private DPIA or Possible Universe content is included in this grant. This license does not grant access to any private system or account.
+- No private project archives or unpublished works are included in this grant. This license does not grant access to any private system or account.
 - The grant is limited to rights the licensor has authority to grant. Where a work or element has its own existing license, that license continues to apply. No warranty of third-party rights clearance is given.
 
 ## Slovensky
@@ -28,6 +28,6 @@ Pokiaľ je projektový vlastník oprávnený príslušné práva udeliť, **pôv
 
 Vlastný verejný softvér (nástroje, automatizačné skripty a pôvodný vykonateľný kód rozhraní) má [MIT licenciu](LICENSE-MIT.txt). Obsah zobrazený v rozhraní zostáva v rozsahu CC BY 4.0.
 
-Cudzie fotografie, hudba, postavy, značky, citácie a ďalšie materiály nie sú automaticky licencované. Najmä ilustrácie Atlasu podliehajú pôvodným podmienkam jednotlivých nositeľov práv. Súkromný DPIA a Possible Universe nie sú predmetom licencie. Použitie nepredstavuje schválenie alebo podporu tretej osoby zo strany projektu.
+Cudzie fotografie, hudba, postavy, značky, citácie a ďalšie materiály nie sú automaticky licencované. Najmä ilustrácie Atlasu podliehajú pôvodným podmienkam jednotlivých nositeľov práv. Súkromné projektové archívy a nezverejnené diela nie sú predmetom licencie. Použitie nepredstavuje schválenie alebo podporu tretej osoby zo strany projektu.
 
 **For binding license terms, consult the linked CC legal code and the MIT text.** / Rozhodujúce sú plné znenia príslušných licencií.
