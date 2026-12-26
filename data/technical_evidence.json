@@ -1,0 +1,106 @@
+[
+  {
+    "project_id": "claudia",
+    "dimension": "identity-resources",
+    "en": "Character and production documentation for agents.",
+    "sk": "Identitná a produkčná dokumentácia pre agentov.",
+    "source_id": "claudia-agents",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "claudia",
+    "dimension": "data-interface",
+    "en": "Public read-only MCP, skill, Markdown and JSON API described.",
+    "sk": "Opísaný verejný read-only MCP, skill, Markdown a JSON API.",
+    "source_id": "claudia-agents",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "si-01",
+    "dimension": "identity-resources",
+    "en": "Versionable catalogue and published production kit.",
+    "sk": "Verziovateľný katalóg a verejný produkčný kit.",
+    "source_id": "si01-github",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "si-01",
+    "dimension": "data-interface",
+    "en": "Repository documents a stateless read-only MCP implementation.",
+    "sk": "Repozitár dokumentuje bezstavovú read-only MCP implementáciu.",
+    "source_id": "si01-github",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "atropa",
+    "dimension": "data-interface",
+    "en": "Agent documentation describes skill, Markdown, JSON and read-only MCP.",
+    "sk": "Agentná dokumentácia opisuje skill, Markdown, JSON a read-only MCP.",
+    "source_id": "atropa-agents",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "atropa",
+    "dimension": "identity-resources",
+    "en": "Film record credits multiple versions of the persona’s appearance.",
+    "sk": "Záznam filmu uvádza viac verzií vzhľadu persony.",
+    "source_id": "atropa-film",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "3jane-rose",
+    "dimension": "identity-resources",
+    "en": "Public reference sheets, canon and description of vocal identity.",
+    "sk": "Verejné referenčné listy, kánon a opis hlasovej identity.",
+    "source_id": "3jane-canon",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "ekem",
+    "dimension": "continuity-mechanism",
+    "en": "Creator describes manually sharing notes across separate conversations.",
+    "sk": "Tvorca opisuje ručné zdieľanie poznámok medzi oddelenými konverzáciami.",
+    "source_id": "ekem-workflow",
+    "evidence": "reported"
+  },
+  {
+    "project_id": "ekem",
+    "dimension": "decision-governance",
+    "en": "Creative and review roles with human selection.",
+    "sk": "Tvorivá a kontrolná rola s ľudským výberom.",
+    "source_id": "ekem-workflow",
+    "evidence": "reported"
+  },
+  {
+    "project_id": "botto",
+    "dimension": "continuity-mechanism",
+    "en": "The creative-engine description refers to retrieval from system memory.",
+    "sk": "Opis tvorivého enginu odkazuje na získavanie údajov zo systémovej pamäti.",
+    "source_id": "botto-engine",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "botto",
+    "dimension": "decision-governance",
+    "en": "Community voting and governance proposals are described.",
+    "sk": "Opísané sú komunitné hlasovania a návrhy správy.",
+    "source_id": "botto-governance",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "neuro-sama",
+    "dimension": "action-interface",
+    "en": "Published SDK/API for game integration.",
+    "sk": "Publikované SDK/API na hernú integráciu.",
+    "source_id": "neuro-sdk",
+    "evidence": "documented"
+  },
+  {
+    "project_id": "dark-diva",
+    "dimension": "interaction-link",
+    "en": "Official member profiles link to character chat experiences.",
+    "sk": "Oficiálne profily členiek odkazujú na chat s postavami.",
+    "source_id": "dark-diva",
+    "evidence": "documented"
+  }
+]

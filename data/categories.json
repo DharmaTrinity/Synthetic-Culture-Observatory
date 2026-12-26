@@ -1,0 +1,38 @@
+{
+  "generative-persona": {
+    "en": "Generative artistic persona",
+    "sk": "Generatívna umelecká persona"
+  },
+  "identity-toolkit": {
+    "en": "Persona with published production/identity toolkit",
+    "sk": "Persona s verejným produkčným a identitným kitom"
+  },
+  "multi-agent-workflow": {
+    "en": "Human-supervised multi-agent workflow",
+    "sk": "Človekom riadený multiagentný workflow"
+  },
+  "interactive-ai-performer": {
+    "en": "Interactive AI performer",
+    "sk": "Interaktívny AI interpret"
+  },
+  "voicebank-culture": {
+    "en": "Voicebank and community character culture",
+    "sk": "Hlasový softvér a komunitná kultúra postáv"
+  },
+  "virtual-performer": {
+    "en": "Human-mediated virtual performer or avatar",
+    "sk": "Virtuálny interpret alebo avatar sprostredkovaný človekom"
+  },
+  "agentic-art-system": {
+    "en": "Documented agentic art system",
+    "sk": "Dokumentovaný agentický umelecký systém"
+  },
+  "ai-entertainment-studio": {
+    "en": "AI-assisted entertainment studio or label",
+    "sk": "AI-asistované štúdio alebo vydavateľstvo"
+  },
+  "indexed-creative-project": {
+    "en": "Creative project indexed by a third party",
+    "sk": "Tvorivý projekt evidovaný externým registrom"
+  }
+}

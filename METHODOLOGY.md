@@ -1,3 +1,27 @@
-# Research methodology
+# Research methodology / Metodika výskumu
 
-Each entry has a stable ID, public source ID, observation date, evidence classification and limitations. Primary project descriptions establish what is publicly documented, not independent technical verification. Secondary reporting must be attributed. Claims about authorship, consciousness, memory or model identity require appropriate evidence. Do not infer missing repositories or internal tools. Keep dates and revisions; separate interpretations from claims. Correct errors transparently; respect rights to third-party assets. Do not reproduce protected music or images. No access to private projects, personal data or private archives.
+Observatory is an independent public research register. It does not endorse the projects listed or establish their legal status, consciousness, personhood, or technical autonomy.
+
+## Evidence model / Dôkazový model
+
+- **documented**: a public artifact or primary documentation was inspected for the stated feature; it does not imply execution or independent verification.
+- **reported**: an attributed claim, creator account or promotional description. Keep the attribution and limitations.
+- **catalogued**: metadata or information from a third-party index or archive. Useful for discovery and historical comparison; verify with primary sources when possible.
+
+The evidence label attaches to individual claims. A project status is a summary of the register's current coverage, not a certification. The source type (primary/secondary) is separate from evidence strength. A primary source may contain untested claims. Multiple pages from one publisher are not independent corroboration.
+
+Každé tvrdenie má vlastný odkaz na zdroj a dôkazový štítok. Primárny zdroj nemusí dokazovať fungovanie systému. Verejný kánon postavy, dokumentácia, produkčný workflow, pamäť a schopnosť vykonávať akcie sú rozdielne vrstvy.
+
+## Compare systems, not rank minds / Porovnávame systémy, nie mysle
+
+The labels in `data/categories.json` group projects by observed public function. They are descriptive and can change with evidence. A voicebank, human-operated avatar, fictional AI singer, identity toolkit, and interactive agent are not interchangeable. Do not rank them by consciousness or moral value. A project may span categories; tags record overlapping characteristics.
+
+For each technical claim, distinguish interface documentation from a controlled execution test. No external MCP or SDK has been executed in this edition. A character archive does not prove a running agent, and a production credit does not prove autonomous authorship.
+
+## Provenance and updating / Pôvod a aktualizácie
+
+Record the URL, source type, date accessed and evidence limitations in the source register. Record dates at the available precision; dates of observation are not necessarily dates of creation. Treat a fictional crossover as an artistic relationship, not operational interoperability or joint ownership. Separate code, character, image, voice, music and third-party rights; do not infer general reuse rights from public availability. This register links to sources and does not redistribute their media.
+
+Report contradictory facts as open questions and correct with a new Git revision. Use primary public sources where possible; preserve uncertainty where only indexed leads are available. Do not include private identity archives, private conversations, credentials or personal memory. See `DATA_GUIDE.md` for editing.
+
+Public publications in Dharma Publications are intellectual context, not independent technical evidence of external projects. Preserve the separation between the library and this research registry.

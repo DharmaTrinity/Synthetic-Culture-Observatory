@@ -1,0 +1,52 @@
+[
+  {
+    "id": "sara-claudia",
+    "from_id": "sara",
+    "to_id": "claudia",
+    "kind": "credited-fictional-crossover",
+    "source_id": "sara-replacement",
+    "observed": "2026-12-26",
+    "description": "The Replacement credits a Claudia adaptation.",
+    "description_sk": "The Replacement uvádza kredit adaptácie Claudie."
+  },
+  {
+    "id": "atropa-claudia",
+    "from_id": "atropa",
+    "to_id": "claudia",
+    "kind": "credited-fictional-crossover",
+    "source_id": "atropa-film",
+    "observed": "2026-12-26",
+    "description": "OFF DUTY includes credited fictional characters.",
+    "description_sk": "OFF DUTY obsahuje obe kreditované fikčné postavy."
+  },
+  {
+    "id": "ekem-claudia",
+    "from_id": "ekem",
+    "to_id": "claudia",
+    "kind": "reported-creative-collaboration",
+    "source_id": "ekem-workflow",
+    "observed": "2026-12-26",
+    "description": "The production account describes Claudia within a creative brief.",
+    "description_sk": "Autorský opis výroby uvádza Claudiu v tvorivom zadaní."
+  },
+  {
+    "id": "mira-claudia",
+    "from_id": "mira-ceti",
+    "to_id": "claudia",
+    "kind": "attributed-influence",
+    "source_id": "mira-locker",
+    "observed": "2026-12-26",
+    "description": "Directory attributes production inspiration to Claudia’s project.",
+    "description_sk": "Register pripisuje produkčnú inšpiráciu projektu Claudia."
+  },
+  {
+    "id": "dark-diva-myblin9",
+    "from_id": "dark-diva",
+    "to_id": "myblin9",
+    "kind": "documented-roster-membership",
+    "source_id": "myblin9-about",
+    "observed": "2026-12-26",
+    "description": "DARK DIVA is listed in the company roster.",
+    "description_sk": "DARK DIVA je uvedená v portfóliu spoločnosti."
+  }
+]

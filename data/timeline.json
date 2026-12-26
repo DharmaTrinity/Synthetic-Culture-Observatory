@@ -1,0 +1,62 @@
+[
+  {
+    "id": "kizuna-start",
+    "project_id": "kizuna-ai",
+    "date": "2016-12",
+    "precision": "month",
+    "evidence": "reported",
+    "source_id": "kizuna-bio",
+    "en": "Official history dates the start of virtual talent activity to December 2016.",
+    "sk": "Oficiálna história datuje začiatok virtuálnej činnosti do decembra 2016."
+  },
+  {
+    "id": "botto-vote",
+    "project_id": "botto",
+    "date": "2021-10",
+    "precision": "month",
+    "evidence": "reported",
+    "source_id": "botto-governance",
+    "en": "Project describes its first community art vote.",
+    "sk": "Projekt opisuje prvé komunitné hlasovanie o umení."
+  },
+  {
+    "id": "plave-note",
+    "project_id": "plave",
+    "date": "2024-08-12",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "vlast-note",
+    "en": "CEO publishes a note explaining the group’s production model.",
+    "sk": "CEO publikuje vysvetlenie produkčného modelu skupiny."
+  },
+  {
+    "id": "noir60-debut",
+    "project_id": "noir60",
+    "date": "2026-05-25",
+    "precision": "day",
+    "evidence": "reported",
+    "source_id": "noir60",
+    "en": "Label-stated debut date.",
+    "sk": "Dátum debutu uvádzaný vydavateľstvom."
+  },
+  {
+    "id": "atropa-off-duty",
+    "project_id": "atropa",
+    "date": "2026-11-11",
+    "precision": "day",
+    "evidence": "reported",
+    "source_id": "atropa-film",
+    "en": "Creator page dates the release of the full OFF DUTY video.",
+    "sk": "Tvorcovská stránka datuje vydanie plnej verzie OFF DUTY."
+  },
+  {
+    "id": "sara-replacement-release",
+    "project_id": "sara",
+    "date": "2026-12-02",
+    "precision": "day",
+    "evidence": "reported",
+    "source_id": "sara-replacement",
+    "en": "Studio dates the release of The Replacement.",
+    "sk": "Štúdio datuje vydanie The Replacement."
+  }
+]

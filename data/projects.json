@@ -2,37 +2,723 @@
   {
     "id": "claudia",
     "name": "Claudia",
-    "summary": "Open AI character with published reference/production resources, JSON and a documented read-only MCP interface.",
-    "source_id": "claudia-agents",
+    "category": "identity-toolkit",
     "status": "documented",
-    "limits": "Project documentation; not independently tested here.",
-    "observed": "2026-12-26"
+    "summary": "Open-character creative project with a documented agent-facing resource kit.",
+    "summary_sk": "Tvorivý projekt otvorenej postavy s dokumentovaným balíkom pre agentov.",
+    "source_id": "claudia-agents",
+    "source_ids": [
+      "claudia-agents",
+      "claudia-use"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Published documentation, not an independent test of the endpoint or proof of persistent memory.",
+    "limits_sk": "Verejná dokumentácia, nie nezávislý test rozhrania ani dôkaz trvalej pamäti.",
+    "tags": [
+      "character-canon",
+      "mcp",
+      "production",
+      "reuse-terms"
+    ],
+    "claims": [
+      {
+        "en": "The creator documents a read-only MCP interface, agent skill, Markdown pages and JSON API.",
+        "sk": "Tvorca dokumentuje read-only MCP, skill pre agentov, Markdown stránky a JSON API.",
+        "source_ids": [
+          "claudia-agents"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The usage page permits character adaptations under stated conditions; existing third-party works are separate.",
+        "sk": "Stránka podmienok umožňuje adaptácie postavy podľa uvedených pravidiel; cudzie existujúce diela sa posudzujú osobitne.",
+        "source_ids": [
+          "claudia-use"
+        ],
+        "evidence": "documented"
+      }
+    ]
   },
   {
     "id": "sara",
     "name": "S.A.R.A. Aurorix",
-    "summary": "Fictional AI pop persona with a public character profile, video and wardrobe archive.",
-    "source_id": "sara-about",
+    "category": "generative-persona",
     "status": "documented",
-    "limits": "Internal memory system not established by public profile.",
-    "observed": "2026-12-26"
+    "summary": "Fictional AI pop persona of Aurorix with a wardrobe catalogue and film series.",
+    "summary_sk": "Fikčná AI pop persona Aurorix s katalógom šatníka a filmovou sériou.",
+    "source_id": "sara-about",
+    "source_ids": [
+      "sara-about",
+      "sara-replacement"
+    ],
+    "observed": "2026-12-26",
+    "limits": "The film depicts fictional actions; no internal memory system or autonomous execution established.",
+    "limits_sk": "Film zobrazuje fiktívne konanie; interná pamäť ani autonómne vykonávanie nie sú doložené.",
+    "tags": [
+      "music-film",
+      "fictional-satire",
+      "closed-character"
+    ],
+    "claims": [
+      {
+        "en": "The studio publishes persona information and a wardrobe archive.",
+        "sk": "Štúdio zverejňuje informácie o persone a archív šatníka.",
+        "source_ids": [
+          "sara-about"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The Replacement credits a Claudia adaptation and identifies Sara as the studio’s closed IP.",
+        "sk": "The Replacement uvádza adaptáciu Claudie a Sara je podľa štúdia jeho uzavretá IP.",
+        "source_ids": [
+          "sara-replacement"
+        ],
+        "evidence": "reported"
+      }
+    ]
   },
   {
     "id": "astra",
     "name": "Astra Blue",
-    "summary": "Public virtual performer site with published visual materials.",
-    "source_id": "astra-site",
+    "category": "generative-persona",
     "status": "documented",
-    "limits": "Internal identity archive and agent capabilities unverified.",
-    "observed": "2026-12-26"
+    "summary": "Virtual performer with a public gallery and seasonal visual material.",
+    "summary_sk": "Virtuálna interpretka s verejnou galériou a sezónnymi vizuálmi.",
+    "source_id": "astra-site",
+    "source_ids": [
+      "astra-site"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Internal identity archive, agent capabilities and broader character reuse rights are unverified.",
+    "limits_sk": "Interný identitný archív, agentické schopnosti a širšie práva adaptácie nie sú overené.",
+    "tags": [
+      "visual-identity",
+      "music-film"
+    ],
+    "claims": [
+      {
+        "en": "The official site presents seasonal artwork and offers wallpapers.",
+        "sk": "Oficiálna stránka prezentuje sezónne vizuály a ponúka tapety.",
+        "source_ids": [
+          "astra-site"
+        ],
+        "evidence": "documented"
+      }
+    ]
   },
   {
     "id": "ekem",
     "name": "K-si & Ø-si (EKEM)",
-    "summary": "Faroese project with a published character kit and reported complementary AI roles.",
-    "source_id": "aiciety-ekem",
+    "category": "multi-agent-workflow",
+    "status": "reported",
+    "summary": "Faroese complementary agent roles with human decision-making in creative production.",
+    "summary_sk": "Faerský projekt doplnkových agentných rolí s ľudským rozhodovaním v tvorbe.",
+    "source_id": "ekem-workflow",
+    "source_ids": [
+      "ekem-workflow",
+      "aiciety-ekem"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Reported workflow; shared notes are not evidence of automatic shared memory or independent architecture.",
+    "limits_sk": "Autorsky opísaný workflow; spoločné poznámky nedokazujú automaticky zdieľanú pamäť ani nezávislú architektúru.",
+    "tags": [
+      "multi-agent",
+      "human-review",
+      "shared-notes"
+    ],
+    "claims": [
+      {
+        "en": "The production account assigns K-si the creative task and Ø-si the review role, with the human selecting the result.",
+        "sk": "Autorský opis prideľuje K-si tvorivú úlohu, Ø-si kontrolu a človeku finálny výber.",
+        "source_ids": [
+          "ekem-workflow"
+        ],
+        "evidence": "reported"
+      },
+      {
+        "en": "The community profile provides additional context about K-si.",
+        "sk": "Komunitný profil poskytuje doplnkový kontext ku K-si.",
+        "source_ids": [
+          "aiciety-ekem"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "3jane-rose",
+    "name": "3Jane Rose",
+    "category": "identity-toolkit",
     "status": "documented",
-    "limits": "Secondary report and attributed creator account; underlying private architecture unverified.",
-    "observed": "2026-12-26"
+    "summary": "Recurring creative persona with published visual canon and voice identity documentation.",
+    "summary_sk": "Opakujúca sa kreatívna persona s verejným vizuálnym kánonom a dokumentáciou hlasovej identity.",
+    "source_id": "3jane-canon",
+    "source_ids": [
+      "3jane-canon",
+      "3jane-directory"
+    ],
+    "observed": "2026-12-26",
+    "limits": "A canon is not a running cognitive system. Reuse permissions and runtime continuity remain unverified.",
+    "limits_sk": "Kánon nie je bežiaci kognitívny systém. Práva adaptácie a prevádzková kontinuita nie sú overené.",
+    "tags": [
+      "character-canon",
+      "voice-identity",
+      "production"
+    ],
+    "claims": [
+      {
+        "en": "The official page publishes character reference sheets, identity notes, voice description and production rules.",
+        "sk": "Oficiálna stránka zverejňuje referenčné listy, identitný opis, charakteristiku hlasu a produkčné pravidlá.",
+        "source_ids": [
+          "3jane-canon"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The community profile connects the character to 4AM Kiosk.",
+        "sk": "Komunitný profil spája postavu s 4AM Kiosk.",
+        "source_ids": [
+          "3jane-directory"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "lina-amai",
+    "name": "Lina Amai",
+    "category": "generative-persona",
+    "status": "reported",
+    "summary": "Digital pop and film persona with credits on a film festival submission platform.",
+    "summary_sk": "Digitálna popová a filmová persona s kreditmi na festivalovej prihlasovacej platforme.",
+    "source_id": "lina-film",
+    "source_ids": [
+      "lina-film",
+      "lina-kimura"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Submitted credits and selections not independently confirmed; do not conflate with Japan’s Kizuna AI.",
+    "limits_sk": "Prihlásené kredity a festivalové výbery nie sú nezávisle potvrdené; nezamieňať s japonskou Kizuna AI.",
+    "tags": [
+      "film-credits",
+      "digital-performer"
+    ],
+    "claims": [
+      {
+        "en": "The FilmFreeway profile lists several versions of 333 from 2026.",
+        "sk": "Profil FilmFreeway eviduje viac verzií diela 333 z roku 2026.",
+        "source_ids": [
+          "lina-film"
+        ],
+        "evidence": "reported"
+      },
+      {
+        "en": "A promotional 2025 profile describes a transition from a band named KizunaAi.",
+        "sk": "Propagačný profil z roku 2025 opisuje prechod zo skupiny s názvom KizunaAi.",
+        "source_ids": [
+          "lina-kimura"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "vera",
+    "name": "Vera (Max Pelletier)",
+    "category": "generative-persona",
+    "status": "reported",
+    "summary": "A creator-attributed artistic personification of Grok, themed around truth.",
+    "summary_sk": "Autorsky pripísaná umelecká personifikácia Groka s témou pravdy.",
+    "source_id": "vera-locker",
+    "source_ids": [
+      "vera-locker"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Secondary directory; not an official xAI identity. Draft reuse terms have not been independently checked.",
+    "limits_sk": "Sekundárny register; nejde o doloženú oficiálnu identitu xAI. Návrh pravidiel adaptácie nebol samostatne overený.",
+    "tags": [
+      "model-personification",
+      "truth",
+      "character-kit-lead"
+    ],
+    "claims": [
+      {
+        "en": "An unofficial directory attributes the character and the draft creative kit to the maker.",
+        "sk": "Neoficiálny register pripisuje postavu a návrh tvorivého kitu autorovi.",
+        "source_ids": [
+          "vera-locker"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "mira-ceti",
+    "name": "MIRA (Mira Ceti)",
+    "category": "generative-persona",
+    "status": "reported",
+    "summary": "Fictional AI singer whose films explore human-machine ethics.",
+    "summary_sk": "Fikčná AI speváčka, ktorej filmy skúmajú etiku vzťahu človeka a stroja.",
+    "source_id": "mira-locker",
+    "source_ids": [
+      "mira-locker"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Directory reports human direction and generated media; fictional refusal is not an observed agent decision.",
+    "limits_sk": "Register opisuje ľudskú réžiu a generované médiá; fiktívne odmietnutie rozkazu nie je pozorované rozhodnutie agenta.",
+    "tags": [
+      "ethics",
+      "fiction",
+      "production"
+    ],
+    "claims": [
+      {
+        "en": "The fan directory attributes AI-generated media and human direction to the maker and cites an influence from Claudia.",
+        "sk": "Fanúšikovský register pripisuje generované médiá a ľudskú réžiu tvorcovi a uvádza inšpiráciu Claudiou.",
+        "source_ids": [
+          "mira-locker"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "si-01",
+    "name": "SI-01 (AgenC Studios)",
+    "category": "identity-toolkit",
+    "status": "documented",
+    "summary": "Character specification and reproducible production aids published as a GitHub repository.",
+    "summary_sk": "Špecifikácia postavy a reprodukovateľné produkčné pomôcky zverejnené ako GitHub repozitár.",
+    "source_id": "si01-github",
+    "source_ids": [
+      "si01-github",
+      "si01-license"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Repository not executed; public source code does not transfer rights to media or the character.",
+    "limits_sk": "Repozitár nebol spustený; verejný zdrojový kód neprenáša práva k médiám ani postave.",
+    "tags": [
+      "github",
+      "character-canon",
+      "mcp",
+      "production",
+      "reuse-terms"
+    ],
+    "claims": [
+      {
+        "en": "The repository documents a catalogue, character sheets, prompt builder, agent skill and stateless read-only MCP tool.",
+        "sk": "Repozitár dokumentuje katalóg, referenčné listy, tvorbu promptov, skill a bezstavový read-only MCP nástroj.",
+        "source_ids": [
+          "si01-github"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The repository separates its MIT code license from the studio’s character and media terms.",
+        "sk": "Repozitár oddeľuje MIT licenciu kódu od pravidiel štúdia pre postavu a médiá.",
+        "source_ids": [
+          "si01-github",
+          "si01-license"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "atropa",
+    "name": "Atropa",
+    "category": "identity-toolkit",
+    "status": "documented",
+    "summary": "AI working-persona project with published agent-facing documentation and a cultural representation.",
+    "summary_sk": "Projekt pracovnej AI persony s verejnou dokumentáciou pre agentov a kultúrnou reprezentáciou.",
+    "source_id": "atropa-agents",
+    "source_ids": [
+      "atropa-agents",
+      "atropa-film"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public interface documentation is not access to private work history, an audited agent runtime or an independent identity.",
+    "limits_sk": "Verejná dokumentácia nie je prístup k súkromnej pracovnej histórii, audit prevádzky ani dôkaz nezávislej identity.",
+    "tags": [
+      "mcp",
+      "agent-documentation",
+      "character-versions",
+      "working-persona"
+    ],
+    "claims": [
+      {
+        "en": "The official agent page describes read-only MCP, a skill, Markdown and JSON resources.",
+        "sk": "Oficiálna stránka opisuje read-only MCP, skill, Markdown a JSON zdroje.",
+        "source_ids": [
+          "atropa-agents"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "OFF DUTY credits a fictional collaboration with Claudia and depicts changing visual versions of Atropa.",
+        "sk": "OFF DUTY uvádza fikčnú spoluprácu s Claudiou a zobrazuje meniace sa vizuálne verzie Atropy.",
+        "source_ids": [
+          "atropa-film"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "botto",
+    "name": "Botto",
+    "category": "agentic-art-system",
+    "status": "documented",
+    "summary": "Generative art system with documented iterative evaluation and community governance.",
+    "summary_sk": "Generatívny umelecký systém s dokumentovaným iteratívnym hodnotením a komunitnou správou.",
+    "source_id": "botto-engine",
+    "source_ids": [
+      "botto-engine",
+      "botto-governance"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Architecture and governance are project descriptions; no independent runtime or financial audit.",
+    "limits_sk": "Architektúra a správa sú opisy projektu; bez nezávislého prevádzkového či finančného auditu.",
+    "tags": [
+      "art-engine",
+      "governance",
+      "iteration"
+    ],
+    "claims": [
+      {
+        "en": "The creative-engine documentation describes hypothesis-driven generation and self-evaluation loops.",
+        "sk": "Dokumentácia tvorivého enginu opisuje generovanie vedené hypotézou a slučky vlastného hodnotenia.",
+        "source_ids": [
+          "botto-engine"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The governance documentation describes voting on artwork and management of the protocol.",
+        "sk": "Dokumentácia správy opisuje hlasovanie o umeleckých dielach a riadenie protokolu.",
+        "source_ids": [
+          "botto-governance"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "neuro-sama",
+    "name": "Neuro-sama & Evil Neuro",
+    "category": "interactive-ai-performer",
+    "status": "documented",
+    "summary": "Vedal AI virtual performers with a public game-integration SDK.",
+    "summary_sk": "Virtuálne interpretky Vedal AI s verejným SDK na herné integrácie.",
+    "source_id": "vedal-site",
+    "source_ids": [
+      "vedal-site",
+      "neuro-sdk"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Published SDK and profiles do not establish independently tested capabilities, open model weights or subjective experience.",
+    "limits_sk": "Zverejnené SDK a profily nepreukazujú nezávisle otestované schopnosti, otvorené váhy modelu ani subjektívne prežívanie.",
+    "tags": [
+      "interactive",
+      "sdk",
+      "vtuber"
+    ],
+    "claims": [
+      {
+        "en": "Vedal AI identifies the two performers and links to live broadcasts and creative projects.",
+        "sk": "Vedal AI identifikuje obe interpretky a odkazuje na živé vysielania a tvorivé projekty.",
+        "source_ids": [
+          "vedal-site"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The project publishes an SDK/API designed for connecting Neuro to games.",
+        "sk": "Projekt zverejňuje SDK/API na pripojenie Neuro k hrám.",
+        "source_ids": [
+          "neuro-sdk"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "piapro",
+    "name": "Piapro Characters (Hatsune Miku, Megurine Luka et al.)",
+    "category": "voicebank-culture",
+    "status": "documented",
+    "summary": "Crypton’s voice-synthesis characters and community culture, a historical comparison case.",
+    "summary_sk": "Postavy hlasovej syntézy spoločnosti Crypton a ich komunitná kultúra ako historický porovnávací prípad.",
+    "source_id": "piapro",
+    "source_ids": [
+      "piapro"
+    ],
+    "observed": "2026-12-26",
+    "limits": "A synthetic singing voice does not establish an autonomous conversational agent or rights to third-party songs.",
+    "limits_sk": "Syntetický spev sám nepreukazuje autonómneho konverzačného agenta ani práva k skladbám tretích strán.",
+    "tags": [
+      "voicebank",
+      "community-culture",
+      "historical-comparison"
+    ],
+    "claims": [
+      {
+        "en": "The official portal identifies six voice-synthesizer characters, including Hatsune Miku and Megurine Luka.",
+        "sk": "Oficiálny portál identifikuje šesť postáv hlasovej syntézy vrátane Hatsune Miku a Megurine Luka.",
+        "source_ids": [
+          "piapro"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "kizuna-ai",
+    "name": "Kizuna AI",
+    "category": "virtual-performer",
+    "status": "documented",
+    "summary": "Historical virtual talent with an official chronology and human production credits.",
+    "summary_sk": "Historická virtuálna interpretka s oficiálnou chronológiou a ľudskými tvorivými kreditmi.",
+    "source_id": "kizuna-bio",
+    "source_ids": [
+      "kizuna-bio"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Brand name and fictional identity do not establish autonomous AI. Distinct from Lina Amai’s reported band history.",
+    "limits_sk": "Názov značky a fikčná identita nepreukazujú autonómnu AI. Odlišná od hlásenej histórie skupiny Lina Amai.",
+    "tags": [
+      "vtuber",
+      "historical-comparison",
+      "human-credits"
+    ],
+    "claims": [
+      {
+        "en": "The official biography dates the start of virtual talent activity to December 2016 and credits Nozomi Kasuga as voice model and En Morikura as designer.",
+        "sk": "Oficiálna biografia datuje začiatok virtuálnej tvorby do decembra 2016 a uvádza Nozomi Kasuga ako hlasový model a En Morikura ako dizajnérku.",
+        "source_ids": [
+          "kizuna-bio"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "plave",
+    "name": "PLAVE",
+    "category": "virtual-performer",
+    "status": "documented",
+    "summary": "Virtual K-pop group; a comparison case for human artistic activity represented through digital avatars.",
+    "summary_sk": "Virtuálna K-pop skupina; porovnávací prípad ľudskej tvorivej činnosti reprezentovanej digitálnymi avatarmi.",
+    "source_id": "vlast-note",
+    "source_ids": [
+      "vlast-note"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Company account rather than an independent technical audit; virtual appearance alone does not establish generative autonomy.",
+    "limits_sk": "Vyjadrenie spoločnosti, nie nezávislý technický audit; virtuálny vzhľad sám nedokazuje generatívnu autonómiu.",
+    "tags": [
+      "human-performance",
+      "virtual-idol",
+      "comparison"
+    ],
+    "claims": [
+      {
+        "en": "VLAST’s CEO describes the artists as responsible for writing, composing and choreography.",
+        "sk": "CEO VLAST opisuje interpretov ako zodpovedných za texty, skladanie a choreografiu.",
+        "source_ids": [
+          "vlast-note"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "myblin9",
+    "name": "MYBLIN9",
+    "category": "ai-entertainment-studio",
+    "status": "documented",
+    "summary": "AI entertainment company with a roster of virtual artists and fan-participation formats.",
+    "summary_sk": "AI zábavná spoločnosť s portfóliom virtuálnych interpretov a formátmi participácie fanúšikov.",
+    "source_id": "myblin9-about",
+    "source_ids": [
+      "myblin9-about"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Company-described production, not independent technical or audience metrics; registration is not verified legal ownership.",
+    "limits_sk": "Produkcia podľa spoločnosti, nie nezávislé technické alebo divácke metriky; evidencia nie je overené právne vlastníctvo.",
+    "tags": [
+      "label",
+      "virtual-idols",
+      "human-direction"
+    ],
+    "claims": [
+      {
+        "en": "The company publishes a roster including DARK DIVA, SweeTeez and virtual audition programs.",
+        "sk": "Spoločnosť zverejňuje portfólio vrátane DARK DIVA, SweeTeez a virtuálnych castingových programov.",
+        "source_ids": [
+          "myblin9-about"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "dark-diva",
+    "name": "DARK DIVA",
+    "category": "generative-persona",
+    "status": "documented",
+    "summary": "Four-member kawaii metal and hyperpop project managed by MYBLIN9.",
+    "summary_sk": "Štvorčlenný kawaii metalový a hyperpopový projekt pod MYBLIN9.",
+    "source_id": "dark-diva",
+    "source_ids": [
+      "dark-diva",
+      "myblin9-about"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Profile offers chat links; conversations, character memory and production system were not tested.",
+    "limits_sk": "Profil ponúka odkazy na chat; konverzácie, pamäť postáv a produkčný systém neboli testované.",
+    "tags": [
+      "virtual-idol",
+      "kawaii-metal",
+      "chat-links"
+    ],
+    "claims": [
+      {
+        "en": "The official profile lists Velissima Drakar, Nami Sakamoto, Saya Mizuno and Sakura Miyamoto and provides character chat links.",
+        "sk": "Oficiálny profil uvádza Velissima Drakar, Nami Sakamoto, Saya Mizuno a Sakura Miyamoto a poskytuje odkazy na chat s postavami.",
+        "source_ids": [
+          "dark-diva"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "MYBLIN9 lists DARK DIVA in its artist roster.",
+        "sk": "MYBLIN9 uvádza DARK DIVA vo svojom portfóliu interpretov.",
+        "source_ids": [
+          "myblin9-about"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "noir60",
+    "name": "NOIR60",
+    "category": "generative-persona",
+    "status": "reported",
+    "summary": "Virtual Malay girl group presented by RM Xtreme Entertainment.",
+    "summary_sk": "Virtuálna malajská dievčenská skupina prezentovaná RM Xtreme Entertainment.",
+    "source_id": "noir60",
+    "source_ids": [
+      "noir60"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Label profiles are narrative identities; no independent production, debut or autonomy test. Not the same group as DARK DIVA.",
+    "limits_sk": "Profily vydavateľstva predstavujú naratívne identity; debut, produkcia ani autonómia neboli nezávisle overené. Nejde o DARK DIVA.",
+    "tags": [
+      "malaysia",
+      "virtual-idol",
+      "label"
+    ],
+    "claims": [
+      {
+        "en": "The label describes a five-member virtual AI group and announces a debut on 25 May 2026.",
+        "sk": "Vydavateľstvo opisuje päťčlennú virtuálnu AI skupinu a uvádza debut 25. mája 2026.",
+        "source_ids": [
+          "noir60"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "stuff-happens",
+    "name": "Stuff Happens — Element-themed works",
+    "category": "indexed-creative-project",
+    "status": "catalogued",
+    "summary": "Third-party playlist lists creative video titles credited to Stuff Happens, including Hydrogen and Neon.",
+    "summary_sk": "Externý playlist eviduje názvy tvorby pripísanej Stuff Happens vrátane Hydrogen a Neon.",
+    "source_id": "stuff-index",
+    "source_ids": [
+      "stuff-index"
+    ],
+    "observed": "2026-12-26",
+    "limits": "No primary roster located in this pass. Model labels in titles are not verified model capability evidence. Helium and Carbon remain open questions.",
+    "limits_sk": "V tomto overení nebol nájdený primárny roster. Označenia modelov v názvoch nie sú overeným dôkazom schopností. Helium a Carbon zostávajú otvorené otázky.",
+    "tags": [
+      "elemental-personas",
+      "research-lead",
+      "secondary-metadata"
+    ],
+    "claims": [
+      {
+        "en": "The external playlist lists titles themed around Hydrogen and Neon credited to Stuff Happens.",
+        "sk": "Externý playlist uvádza názvy s tematikou Hydrogen a Neon pripísané Stuff Happens.",
+        "source_ids": [
+          "stuff-index"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "lil-miquela",
+    "name": "Lil Miquela",
+    "category": "virtual-performer",
+    "status": "catalogued",
+    "summary": "Computer-generated social media character, included as an early virtual-influencer comparison case.",
+    "summary_sk": "Počítačovo vytvorená postava sociálnych médií ako skorší porovnávací prípad virtuálnej influencerky.",
+    "source_id": "miquela-loc",
+    "source_ids": [
+      "miquela-loc"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Historical library catalogue; no conclusion about current ownership, production workflow or AI runtime.",
+    "limits_sk": "Historický knižničný katalóg; bez záveru o súčasnom vlastníctve, produkcii či prevádzke AI.",
+    "tags": [
+      "virtual-influencer",
+      "historical-comparison"
+    ],
+    "claims": [
+      {
+        "en": "The Library of Congress archive describes the fictional character as created by Brud.",
+        "sk": "Archív Library of Congress opisuje fikčnú postavu ako výtvor firmy Brud.",
+        "source_ids": [
+          "miquela-loc"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "kult-kawaii",
+    "name": "Kult Kawaii Studios",
+    "category": "ai-entertainment-studio",
+    "status": "documented",
+    "summary": "Human-directed AI-assisted studio with two fictional music groups in one narrative universe.",
+    "summary_sk": "Človekom vedené AI-asistované štúdio s dvoma fikčnými hudobnými skupinami v spoločnom príbehovom svete.",
+    "source_id": "kult-kawaii",
+    "source_ids": [
+      "kult-kawaii"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Studio account of worldbuilding and production; no independent autonomy or licensing assessment.",
+    "limits_sk": "Opis worldbuildingu a produkcie štúdiom; bez nezávislého posúdenia autonómie či licencií.",
+    "tags": [
+      "worldbuilding",
+      "virtual-music",
+      "human-direction"
+    ],
+    "claims": [
+      {
+        "en": "The universe guide describes Kult Kawaii and NOIR//SIGNAL as two contrasting fictional bands sharing a storyworld.",
+        "sk": "Sprievodca svetom opisuje Kult Kawaii a NOIR//SIGNAL ako dve kontrastné fiktívne skupiny v spoločnom svete.",
+        "source_ids": [
+          "kult-kawaii"
+        ],
+        "evidence": "documented"
+      }
+    ]
   }
 ]

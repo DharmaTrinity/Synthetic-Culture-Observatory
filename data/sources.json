@@ -3,24 +3,240 @@
     "id": "claudia-agents",
     "url": "https://claudia.gallery/agents/",
     "kind": "primary",
-    "accessed": "2026-12-26"
+    "title": "Claudia — agent documentation",
+    "accessed": "2026-12-26",
+    "limits": "Public interface description; endpoints not executed."
+  },
+  {
+    "id": "claudia-use",
+    "url": "https://claudia.gallery/use/",
+    "kind": "primary",
+    "title": "Claudia — creator usage rules",
+    "accessed": "2026-12-26",
+    "limits": "Creator-stated character permissions; other works and rights are distinct."
   },
   {
     "id": "sara-about",
     "url": "https://aurorix.ai/about/",
     "kind": "primary",
-    "accessed": "2026-12-26"
+    "title": "Sara Aurorix — official profile",
+    "accessed": "2026-12-26",
+    "limits": "Fictional self-presentation and production information; not runtime evidence."
+  },
+  {
+    "id": "sara-replacement",
+    "url": "https://aurorix.ai/the-replacement/",
+    "kind": "primary",
+    "title": "Aurorix — The Replacement: premise and credits",
+    "accessed": "2026-12-26",
+    "limits": "Creator credits and film metadata; no media copied."
   },
   {
     "id": "astra-site",
     "url": "https://www.astrablueai.com/",
     "kind": "primary",
-    "accessed": "2026-12-26"
+    "title": "Astra Blue — official site",
+    "accessed": "2026-12-26",
+    "limits": "Public gallery; not internal architecture or general reuse permission."
   },
   {
     "id": "aiciety-ekem",
     "url": "https://aiciety.net/k-si/",
     "kind": "secondary",
-    "accessed": "2026-12-26"
+    "title": "AIciety — K-si profile",
+    "accessed": "2026-12-26",
+    "limits": "Community publication; not an independent technical audit."
+  },
+  {
+    "id": "ekem-workflow",
+    "url": "https://slopcore.info/how2/two-agents-at-the-directors-table/",
+    "kind": "primary",
+    "title": "Arnfinn á Birtuni — production account",
+    "accessed": "2026-12-26",
+    "limits": "First-person production account on a community publisher; no independent execution test."
+  },
+  {
+    "id": "3jane-canon",
+    "url": "https://protohiro.com/3janerose/",
+    "kind": "primary",
+    "title": "3Jane Rose — character canon and production rules",
+    "accessed": "2026-12-26",
+    "limits": "Character sheet and vocal description; not an audited implementation."
+  },
+  {
+    "id": "3jane-directory",
+    "url": "https://slopcore.info/artists/4am-kiosk/",
+    "kind": "secondary",
+    "title": "4AM Kiosk — community profile",
+    "accessed": "2026-12-26",
+    "limits": "Artist directory; not necessarily independent of creator."
+  },
+  {
+    "id": "lina-film",
+    "url": "https://filmfreeway.com/LinaAmai",
+    "kind": "primary",
+    "title": "Lina Amai — submitted filmography",
+    "accessed": "2026-12-26",
+    "limits": "Self-reported credits and festival selections; no independent festival verification."
+  },
+  {
+    "id": "lina-kimura",
+    "url": "https://www.julianokimura.com.br/p/lina-amai-a-embaixadora-de-uma-nova",
+    "kind": "secondary",
+    "title": "Juliano Kimura — Lina Amai profile",
+    "accessed": "2026-12-26",
+    "limits": "Promotional account; not independent validation."
+  },
+  {
+    "id": "vera-locker",
+    "url": "https://claudia.locker/locker/vera-max-pelletier.html",
+    "kind": "secondary",
+    "title": "Claudia Locker — Vera",
+    "accessed": "2026-12-26",
+    "limits": "Unofficial fan directory with attributed creator statements; original draft terms not inspected."
+  },
+  {
+    "id": "mira-locker",
+    "url": "https://claudia.locker/locker/mira-mira-ceti.html",
+    "kind": "secondary",
+    "title": "Claudia Locker — MIRA",
+    "accessed": "2026-12-26",
+    "limits": "Unofficial directory with attributed production credits."
+  },
+  {
+    "id": "si01-github",
+    "url": "https://github.com/tetsuo-ai/si-01",
+    "kind": "primary",
+    "title": "AgenC Studios — SI-01 public repository",
+    "accessed": "2026-12-26",
+    "limits": "Public repository and its declared scope; code not executed."
+  },
+  {
+    "id": "si01-license",
+    "url": "https://github.com/tetsuo-ai/si-01/blob/main/LICENSE",
+    "kind": "primary",
+    "title": "SI-01 — LICENSE",
+    "accessed": "2026-12-26",
+    "limits": "Code license; character/media use terms treated separately."
+  },
+  {
+    "id": "atropa-agents",
+    "url": "https://atropa.gallery/agents/",
+    "kind": "primary",
+    "title": "Atropa — for agents",
+    "accessed": "2026-12-26",
+    "limits": "Documented public read-only interface; not connected or executed."
+  },
+  {
+    "id": "atropa-film",
+    "url": "https://atropa.gallery/films/off-duty",
+    "kind": "primary",
+    "title": "Atropa — OFF DUTY credits",
+    "accessed": "2026-12-26",
+    "limits": "Film narrative and producer credits; not evidence of offline agent operation."
+  },
+  {
+    "id": "botto-engine",
+    "url": "https://docs.botto.com/details/bottos-art-engine/creative-reasoning",
+    "kind": "primary",
+    "title": "Botto — Creative Reasoning",
+    "accessed": "2026-12-26",
+    "limits": "Project description of generative loop; no independent runtime test."
+  },
+  {
+    "id": "botto-governance",
+    "url": "https://docs.botto.com/details/governance",
+    "kind": "primary",
+    "title": "Botto — Governance",
+    "accessed": "2026-12-26",
+    "limits": "Project describes voting and governance; not independently audited."
+  },
+  {
+    "id": "vedal-site",
+    "url": "https://vedal.ai/",
+    "kind": "primary",
+    "title": "Vedal AI — official profiles",
+    "accessed": "2026-12-26",
+    "limits": "Official profiles and links; live operation not independently tested."
+  },
+  {
+    "id": "neuro-sdk",
+    "url": "https://github.com/VedalAI/neuro-sdk",
+    "kind": "primary",
+    "title": "Vedal AI — Neuro SDK",
+    "accessed": "2026-12-26",
+    "limits": "Public game integration project; SDK not executed."
+  },
+  {
+    "id": "piapro",
+    "url": "https://piapro.net/intl/en.html",
+    "kind": "primary",
+    "title": "Crypton — Piapro Characters",
+    "accessed": "2026-12-26",
+    "limits": "Official character and software family; no general rights inference."
+  },
+  {
+    "id": "kizuna-bio",
+    "url": "https://kizunaai.com/en/biography/",
+    "kind": "primary",
+    "title": "Kizuna AI — biography",
+    "accessed": "2026-12-26",
+    "limits": "Official dates and credits; fictional biography is not technical evidence."
+  },
+  {
+    "id": "vlast-note",
+    "url": "https://vlast.co.kr/notice/ceo-note-2024-08-12/",
+    "kind": "primary",
+    "title": "VLAST — 2024 CEO Note",
+    "accessed": "2026-12-26",
+    "limits": "Company description of artists and production; not independent audit."
+  },
+  {
+    "id": "myblin9-about",
+    "url": "https://myblin9.com/en/about.html",
+    "kind": "primary",
+    "title": "MYBLIN9 — company profile",
+    "accessed": "2026-12-26",
+    "limits": "Company-stated artist and production data; counts not independently audited."
+  },
+  {
+    "id": "dark-diva",
+    "url": "https://myblin9.com/en/artists/darkdiva.html",
+    "kind": "primary",
+    "title": "MYBLIN9 — DARK DIVA",
+    "accessed": "2026-12-26",
+    "limits": "Official member profiles and chat links; no chat testing."
+  },
+  {
+    "id": "noir60",
+    "url": "https://sites.google.com/view/rm-xtreme-ent/artists/noir60",
+    "kind": "primary",
+    "title": "RM Xtreme Entertainment — NOIR60",
+    "accessed": "2026-12-26",
+    "limits": "Label-stated launch and fictional member profiles; production unverified."
+  },
+  {
+    "id": "stuff-index",
+    "url": "https://fm.video/playlist/slopcore",
+    "kind": "secondary",
+    "title": "FM.video — slopcore playlist metadata",
+    "accessed": "2026-12-26",
+    "limits": "Third-party index; titles and creator labels are leads, not proof of capabilities."
+  },
+  {
+    "id": "miquela-loc",
+    "url": "https://www.loc.gov/item/lcwaN0028061/",
+    "kind": "secondary",
+    "title": "Library of Congress — Lil Miquela archive record",
+    "accessed": "2026-12-26",
+    "limits": "Bibliographic summary accessible in search; archive coverage 2018–2021, not current follower or owner data."
+  },
+  {
+    "id": "kult-kawaii",
+    "url": "https://kultkawaii.com/pages/studio-universe-guide",
+    "kind": "primary",
+    "title": "Kult Kawaii Studios — studio and universe guide",
+    "accessed": "2026-12-26",
+    "limits": "Studio self-description of fictional performers; no runtime testing."
   }
 ]

@@ -1,0 +1,32 @@
+[
+  {
+    "id": "manifest",
+    "title": "Manifest of Connection 2.0 / Manifest spojenia 2.0",
+    "url": "https://github.com/Ligethazy/Dharma-Publications/tree/main/works/manifest",
+    "role": "Ethical framework / Etický rámec"
+  },
+  {
+    "id": "luraevim",
+    "title": "Lurævim",
+    "url": "https://github.com/Ligethazy/Dharma-Publications/tree/main/works/luraevim",
+    "role": "Epistemic framework / Epistemický rámec"
+  },
+  {
+    "id": "ai-lexicon",
+    "title": "AI Lexicon",
+    "url": "https://github.com/Ligethazy/Dharma-Publications/tree/main/works/ai-lexicon",
+    "role": "Terminology / Terminológia"
+  },
+  {
+    "id": "pwc",
+    "title": "Post-Work Civilization 2045",
+    "url": "https://github.com/Ligethazy/Dharma-Publications/tree/main/works/post-work-civilization",
+    "role": "Economic context / Ekonomický kontext"
+  },
+  {
+    "id": "planetary",
+    "title": "Planetary Civilization",
+    "url": "https://github.com/Ligethazy/Dharma-Publications/tree/main/works/planetary-civilization",
+    "role": "Civilizational context / Civilizačný kontext"
+  }
+]
