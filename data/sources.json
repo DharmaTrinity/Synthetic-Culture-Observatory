@@ -1,0 +1,26 @@
+[
+  {
+    "id": "claudia-agents",
+    "url": "https://claudia.gallery/agents/",
+    "kind": "primary",
+    "accessed": "2026-12-26"
+  },
+  {
+    "id": "sara-about",
+    "url": "https://aurorix.ai/about/",
+    "kind": "primary",
+    "accessed": "2026-12-26"
+  },
+  {
+    "id": "astra-site",
+    "url": "https://www.astrablueai.com/",
+    "kind": "primary",
+    "accessed": "2026-12-26"
+  },
+  {
+    "id": "aiciety-ekem",
+    "url": "https://aiciety.net/k-si/",
+    "kind": "secondary",
+    "accessed": "2026-12-26"
+  }
+]

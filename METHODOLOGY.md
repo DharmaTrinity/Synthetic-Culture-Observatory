@@ -1,0 +1,3 @@
+# Research methodology
+
+Each entry has a stable ID, public source ID, observation date, evidence classification and limitations. Primary project descriptions establish what is publicly documented, not independent technical verification. Secondary reporting must be attributed. Claims about authorship, consciousness, memory or model identity require appropriate evidence. Do not infer missing repositories or internal tools. Keep dates and revisions; separate interpretations from claims. Correct errors transparently; respect rights to third-party assets. Do not reproduce protected music or images. No access to private projects, personal data or private archives.

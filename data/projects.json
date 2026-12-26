@@ -1,0 +1,38 @@
+[
+  {
+    "id": "claudia",
+    "name": "Claudia",
+    "summary": "Open AI character with published reference/production resources, JSON and a documented read-only MCP interface.",
+    "source_id": "claudia-agents",
+    "status": "documented",
+    "limits": "Project documentation; not independently tested here.",
+    "observed": "2026-12-26"
+  },
+  {
+    "id": "sara",
+    "name": "S.A.R.A. Aurorix",
+    "summary": "Fictional AI pop persona with a public character profile, video and wardrobe archive.",
+    "source_id": "sara-about",
+    "status": "documented",
+    "limits": "Internal memory system not established by public profile.",
+    "observed": "2026-12-26"
+  },
+  {
+    "id": "astra",
+    "name": "Astra Blue",
+    "summary": "Public virtual performer site with published visual materials.",
+    "source_id": "astra-site",
+    "status": "documented",
+    "limits": "Internal identity archive and agent capabilities unverified.",
+    "observed": "2026-12-26"
+  },
+  {
+    "id": "ekem",
+    "name": "K-si & Ø-si (EKEM)",
+    "summary": "Faroese project with a published character kit and reported complementary AI roles.",
+    "source_id": "aiciety-ekem",
+    "status": "documented",
+    "limits": "Secondary report and attributed creator account; underlying private architecture unverified.",
+    "observed": "2026-12-26"
+  }
+]
