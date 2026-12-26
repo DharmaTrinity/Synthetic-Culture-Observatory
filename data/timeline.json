@@ -58,5 +58,75 @@
     "source_id": "sara-replacement",
     "en": "Studio dates the release of The Replacement.",
     "sk": "Štúdio datuje vydanie The Replacement."
+  },
+  {
+    "id": "jill-watson-public-report",
+    "project_id": "jill-watson",
+    "date": "2016-05-09",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "jill-watson-2016",
+    "en": "University publishes its first report on the course assistant and disclosure to students.",
+    "sk": "Univerzita zverejňuje správu o kurzovej asistentke a informovaní študentov."
+  },
+  {
+    "id": "ignacy-avatar-presentation",
+    "project_id": "ignacy-lukasiewicz-avatar",
+    "date": "2023-01-13",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "lukasiewicz-avatar",
+    "en": "Institution announces public presentation at Warsaw's Royal Castle.",
+    "sk": "Inštitúcia oznamuje verejné predstavenie na Kráľovskom zámku vo Varšave."
+  },
+  {
+    "id": "coscientist-announcement",
+    "project_id": "google-coscientist",
+    "date": "2025-02-19",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "google-coscientist-blog",
+    "en": "Google Research announces its co-scientist architecture.",
+    "sk": "Google Research oznamuje architektúru AI co-scientist."
+  },
+  {
+    "id": "synthetic-summit-congress",
+    "project_id": "synthetic-summit",
+    "date": "2025-03-01",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "synthetic-summit-program",
+    "en": "Date of the congress at Kunsthal Aarhus.",
+    "sk": "Dátum kongresu v Kunsthal Aarhus."
+  },
+  {
+    "id": "futurehouse-platform-launch",
+    "project_id": "futurehouse-robin",
+    "date": "2025-05-01",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "futurehouse-platform",
+    "en": "Original FutureHouse platform launch announcement.",
+    "sk": "Pôvodné oznámenie spustenia platformy FutureHouse."
+  },
+  {
+    "id": "robin-publication-update",
+    "project_id": "futurehouse-robin",
+    "date": "2026-05-19",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "futurehouse-robin",
+    "en": "Developer update links Robin's Nature study.",
+    "sk": "Aktualizácia tvorcu odkazuje na štúdiu Robin v Nature."
+  },
+  {
+    "id": "coscientist-nature-issue",
+    "project_id": "google-coscientist",
+    "date": "2026-07-09",
+    "precision": "day",
+    "evidence": "documented",
+    "source_id": "google-coscientist-paper",
+    "en": "Date of the Nature issue containing the methods article.",
+    "sk": "Dátum vydania čísla Nature s metodickým článkom."
   }
 ]

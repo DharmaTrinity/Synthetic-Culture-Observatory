@@ -45,3 +45,9 @@ Generated from data/projects.json. Evidence labels are not certifications.
 - [DotFiles](dotfiles.md) — Creative project indexed by a third party · catalogued
 - [SlopRevolt](sloprevolt.md) — Creative project indexed by a third party · catalogued
 - [wilppuse](wilppuse.md) — Creative project indexed by a third party · catalogued
+- [FutureHouse / Robin](futurehouse-robin.md) — Scientific research agent or workflow · documented
+- [Google Co-Scientist](google-coscientist.md) — Scientific research agent or workflow · documented
+- [Jill Watson (Georgia Tech)](jill-watson.md) — AI educational assistant · documented
+- [Synthetic Summit (Aarhus)](synthetic-summit.md) — Civic or political AI experiment · documented
+- [Ignacy Łukasiewicz — digital avatar](ignacy-lukasiewicz-avatar.md) — Historical conversational reconstruction · documented
+- [Dimensions in Testimony (USC Shoah Foundation)](dimensions-in-testimony.md) — Interactive testimony archive · documented

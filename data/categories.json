@@ -34,5 +34,25 @@
   "indexed-creative-project": {
     "en": "Creative project indexed by a third party",
     "sk": "Tvorivý projekt evidovaný externým registrom"
+  },
+  "scientific-research-agent": {
+    "en": "Scientific research agent or workflow",
+    "sk": "Vedecký výskumný agent alebo workflow"
+  },
+  "educational-assistant": {
+    "en": "AI educational assistant",
+    "sk": "AI asistent vo vzdelávaní"
+  },
+  "civic-political-ai-experiment": {
+    "en": "Civic or political AI experiment",
+    "sk": "Občiansky alebo politický experiment s AI"
+  },
+  "historical-reconstruction": {
+    "en": "Historical conversational reconstruction",
+    "sk": "Konverzačná rekonštrukcia historickej osobnosti"
+  },
+  "interactive-testimony-archive": {
+    "en": "Interactive testimony archive",
+    "sk": "Interaktívny archív svedectiev"
   }
 }

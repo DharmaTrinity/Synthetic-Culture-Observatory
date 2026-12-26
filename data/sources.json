@@ -486,5 +486,101 @@
     "title": "Saindra — agent documentation",
     "accessed": "2026-12-26",
     "limits": "Public documentation describes a stateless read-only interface and resources. No connection or runtime test performed."
+  },
+  {
+    "id": "futurehouse-platform",
+    "url": "https://www.futurehouse.org/news/launching-futurehouse-platform-ai-agents",
+    "kind": "primary",
+    "title": "FutureHouse — platform announcement (1 May 2025)",
+    "accessed": "2026-12-26",
+    "limits": "Developer documentation; product announcement, not independent benchmarking. Updated notice says platform moved to Edison Scientific."
+  },
+  {
+    "id": "futurehouse-robin",
+    "url": "https://www.futurehouse.org/research/demonstrating-end-to-end-scientific-discovery-with-robin-a-multi-agent-system",
+    "kind": "primary",
+    "title": "FutureHouse — Robin study and update",
+    "accessed": "2026-12-26",
+    "limits": "Developer study summary with 19 May 2026 update linking the Nature paper, plus 20 May 2025 original announcement; humans carried out physical experiments."
+  },
+  {
+    "id": "futurehouse-about",
+    "url": "https://www.futurehouse.org/about",
+    "kind": "primary",
+    "title": "FutureHouse — organization and platform transition",
+    "accessed": "2026-12-26",
+    "limits": "Current institutional self-description. Does not establish licensing or availability of all commercial services."
+  },
+  {
+    "id": "google-coscientist-blog",
+    "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+    "kind": "primary",
+    "title": "Google Research — AI co-scientist (19 February 2025)",
+    "accessed": "2026-12-26",
+    "limits": "Developer description and experimental results; study-specific evidence, not an independent replication."
+  },
+  {
+    "id": "google-coscientist-paper",
+    "url": "https://www.nature.com/articles/s41586-026-10644-y.pdf#page=1",
+    "kind": "primary",
+    "title": "Gottweis et al. — Accelerating scientific discovery with Co-Scientist",
+    "accessed": "2026-12-26",
+    "limits": "Peer-reviewed 2026 research article, PDF. Methods document compute-local state and scientist supervision; results limited to evaluated settings; no local execution."
+  },
+  {
+    "id": "jill-watson-2016",
+    "url": "https://news.gatech.edu/news/2016/05/09/artificial-intelligence-course-creates-ai-teaching-assistant",
+    "kind": "primary",
+    "title": "Georgia Tech — Artificial Intelligence Course Creates AI Teaching Assistant",
+    "accessed": "2026-12-26",
+    "limits": "University's contemporaneous report about its own course experiment; not an independent learning-outcome evaluation."
+  },
+  {
+    "id": "jill-watson-2017",
+    "url": "https://news.gatech.edu/news/2017/01/09/jill-watson-round-three",
+    "kind": "primary",
+    "title": "Georgia Tech — Jill Watson, Round Three",
+    "accessed": "2026-12-26",
+    "limits": "University report on later variants and limitations; historical architecture, not current product specifications."
+  },
+  {
+    "id": "synthetic-summit-program",
+    "url": "https://cc.au.dk/en/aiim/events/view/artikel/synthetic-summit-the-first-world-congress-for-political-ai",
+    "kind": "primary",
+    "title": "Aarhus University — Synthetic Summit congress programme",
+    "accessed": "2026-12-26",
+    "limits": "Organizer's event schedule; identifies planned contributions and shared AI tool, not verified autonomous operation or election results."
+  },
+  {
+    "id": "synthetic-summit-project",
+    "url": "https://pure.au.dk/portal/en/projects/synthetic-summits/",
+    "kind": "primary",
+    "title": "Aarhus University — Synthetic Summits research project",
+    "accessed": "2026-12-26",
+    "limits": "Institutional retrospective project record indexed by search; full webpage could not be opened. Confirms the artistic research context and congress date."
+  },
+  {
+    "id": "lukasiewicz-avatar",
+    "url": "https://lukasiewicz.gov.pl/awatar-lukasiewicza/",
+    "kind": "primary",
+    "title": "Łukasiewicz Research Network — historical avatar launch (13 January 2023)",
+    "accessed": "2026-12-26",
+    "limits": "Polish-language institutional announcement and creators' attributed technical description. No direct historical testimony, accuracy audit, or current service entitlement implied."
+  },
+  {
+    "id": "dit-project",
+    "url": "https://sfi.usc.edu/dit",
+    "kind": "primary",
+    "title": "USC Shoah Foundation — Dimensions in Testimony",
+    "accessed": "2026-12-26",
+    "limits": "Institutional description and access information; no interview media copied or executed."
+  },
+  {
+    "id": "dit-methodology",
+    "url": "https://sfi.usc.edu/dit/faq",
+    "kind": "primary",
+    "title": "USC Shoah Foundation — Dimensions in Testimony FAQ",
+    "accessed": "2026-12-26",
+    "limits": "Institutional technical and ethical process documentation; no interaction logs, recordings, or independent accuracy evaluation accessed."
   }
 ]

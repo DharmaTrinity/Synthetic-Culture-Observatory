@@ -1447,5 +1447,271 @@
         "evidence": "catalogued"
       }
     ]
+  },
+  {
+    "id": "futurehouse-robin",
+    "name": "FutureHouse / Robin",
+    "category": "scientific-research-agent",
+    "status": "documented",
+    "summary": "Scientific agent ecosystem and research workflow linking literature analysis with interpretation of laboratory findings. A useful case of specialized digital labor without a human-like artistic identity.",
+    "summary_sk": "Ekosystém vedeckých agentov a výskumný workflow prepájajúci analýzu literatúry s interpretáciou laboratórnych výsledkov. Príklad špecializovanej digitálnej práce bez ľudskej umeleckej identity.",
+    "source_id": "futurehouse-platform",
+    "source_ids": [
+      "futurehouse-platform",
+      "futurehouse-robin",
+      "futurehouse-about"
+    ],
+    "observed": "2026-12-26",
+    "limits": "The laboratory work was performed by researchers. Preclinical experimental findings are not clinically proven treatment, and neither benchmarks nor the public code establish general autonomy. This register did not execute the system.",
+    "limits_sk": "Laboratórne práce vykonávali výskumníci. Predklinické výsledky nie sú klinicky potvrdenou liečbou a benchmarky ani verejný kód nedokazujú všeobecnú autonómiu. Register systém nespúšťal.",
+    "tags": [
+      "science",
+      "multi-agent",
+      "literature-retrieval",
+      "human-lab-validation"
+    ],
+    "claims": [
+      {
+        "en": "The May 2025 platform description distinguished Crow (literature queries), Falcon (extended review), Owl (checking previous research) and the experimental chemistry-support agent Phoenix.",
+        "sk": "Opis platformy z mája 2025 rozlišoval Crow (rešerš), Falcon (rozsiahly prehľad), Owl (overenie existencie predošlého výskumu) a experimentálneho agenta Phoenix na podporu chémie.",
+        "source_ids": [
+          "futurehouse-platform"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "Robin coordinates Crow, Falcon and Finch; its authors report an iterative research study with physical experiments carried out by human scientists. The 2026 update links to the journal publication; example trajectories and workflow code are linked.",
+        "sk": "Robin koordinuje Crow, Falcon a Finch; autori opisujú iteratívnu štúdiu, v ktorej fyzické experimenty uskutočnili ľudskí vedci. Aktualizácia z roku 2026 odkazuje na časopiseckú publikáciu, ukážkové trajektórie a kód workflow.",
+        "source_ids": [
+          "futurehouse-robin"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "FutureHouse identifies itself as a nonprofit research laboratory; it says the commercial AI platform moved to Edison Scientific, a separately governed spinout.",
+        "sk": "FutureHouse sa označuje za neziskové výskumné laboratórium; uvádza, že komerčná AI platforma prešla do samostatne riadenej odvodenej spoločnosti Edison Scientific.",
+        "source_ids": [
+          "futurehouse-about"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "google-coscientist",
+    "name": "Google Co-Scientist",
+    "category": "scientific-research-agent",
+    "status": "documented",
+    "summary": "A Gemini-based scientific thinking workflow organized around a researcher’s goal, iterative hypothesis assessment and expert-supervised validation.",
+    "summary_sk": "Výskumný workflow založený na Gemini, organizovaný podľa cieľa výskumníka, iteratívneho posudzovania hypotéz a overovania pod odborným dohľadom.",
+    "source_id": "google-coscientist-blog",
+    "source_ids": [
+      "google-coscientist-blog",
+      "google-coscientist-paper"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Published methods document particular evaluations and computation state, not personal memory or independent scientific authority. Full system code was not publicly released as stated in the paper. We did not independently test it.",
+    "limits_sk": "Publikované metódy dokumentujú konkrétne hodnotenia a stav výpočtu, nie osobnú pamäť ani nezávislú vedeckú autoritu. Podľa článku nebol zverejnený úplný zdrojový kód. Systém sme nezávisle netestovali.",
+    "tags": [
+      "science",
+      "multi-agent",
+      "human-supervision",
+      "context-memory"
+    ],
+    "claims": [
+      {
+        "en": "Researchers provide goals and can propose ideas or offer feedback; a supervisor organizes specialized roles for generation, reflection, ranking, evolution, proximity checks and overall review.",
+        "sk": "Výskumníci zadávajú ciele a môžu navrhovať nápady či spätnú väzbu; supervízor organizuje špecializované úlohy tvorby hypotéz, reflexie, hodnotenia, ich evolúcie, kontroly podobnosti a súhrnnej revízie.",
+        "source_ids": [
+          "google-coscientist-blog"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The 2026 Nature methods describe state storage during computation, permitting retrieval in later rounds and restart after component failure. This is bounded research-process continuity.",
+        "sk": "Metodika v Nature z roku 2026 opisuje ukladanie stavu počas výpočtu, ktoré umožňuje pokračovanie v nasledujúcich kolách a obnovu po zlyhaní komponentu. Ide o ohraničenú kontinuitu výskumného procesu.",
+        "source_ids": [
+          "google-coscientist-paper"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The research article reports expert-guided laboratory validation of selected biomedical hypotheses; neither internal ranking nor experimental success alone proves general correctness or clinical efficacy.",
+        "sk": "Výskumný článok opisuje laboratórne overovanie vybraných biomedicínskych hypotéz pod vedením odborníkov; interné hodnotenie ani úspech experimentu samy osebe nedokazujú všeobecnú správnosť či klinickú účinnosť.",
+        "source_ids": [
+          "google-coscientist-paper"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "jill-watson",
+    "name": "Jill Watson (Georgia Tech)",
+    "category": "educational-assistant",
+    "status": "documented",
+    "summary": "Named virtual teaching assistant introduced in a university AI course, an early case of a machine participating in everyday educational communication rather than acting as an entertainer.",
+    "summary_sk": "Pomenovaná virtuálna pedagogická asistentka nasadená vo vysokoškolskom kurze AI – skorý príklad stroja v každodennej vzdelávacej komunikácii, nie v úlohe zabávača.",
+    "source_id": "jill-watson-2016",
+    "source_ids": [
+      "jill-watson-2016",
+      "jill-watson-2017"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Historical institutional reports do not establish today's implementation, general teaching suitability, student consent or causal learning outcomes. Course discussion records are not the assistant's lived experiences.",
+    "limits_sk": "Historické inštitucionálne správy nedokazujú dnešnú implementáciu, všeobecnú pedagogickú vhodnosť, súhlas študentov ani príčinný vplyv na učenie. Záznamy diskusií nie sú prežitými skúsenosťami asistenta.",
+    "tags": [
+      "education",
+      "teaching-assistant",
+      "retrieval",
+      "disclosure"
+    ],
+    "claims": [
+      {
+        "en": "Georgia Tech's 2016 report describes Ashok Goel's team building an assistant with IBM Watson components and historical course-forum material to handle recurring questions; human checking preceded direct posting.",
+        "sk": "Správa Georgia Tech z roku 2016 opisuje, ako tím Ashoka Goela vytvoril asistentku z komponentov IBM Watson a starších príspevkov kurzu na vybavovanie opakovaných otázok; priamemu zverejňovaniu predchádzala ľudská kontrola.",
+        "source_ids": [
+          "jill-watson-2016"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "Students were informed that Jill was software in April 2016. The 2017 report describes the subsequent Stacy Sisko and Ian Braun variants, with different roles and limits; Ian relied on earlier course records.",
+        "sk": "Študenti sa v apríli 2016 dozvedeli, že Jill je softvér. Správa z roku 2017 opisuje následné varianty Stacy Sisko a Ian Braun s odlišnými úlohami a limitmi; Ian čerpal zo starších záznamov kurzu.",
+        "source_ids": [
+          "jill-watson-2016",
+          "jill-watson-2017"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "synthetic-summit",
+    "name": "Synthetic Summit (Aarhus)",
+    "category": "civic-political-ai-experiment",
+    "status": "documented",
+    "summary": "Artistic research event bringing virtual political projects into a public deliberative setting; a collective civic experiment, not one autonomous politician.",
+    "summary_sk": "Umeleckovýskumné podujatie, ktoré prinieslo virtuálne politické projekty do verejného diskusného prostredia; kolektívny občiansky experiment, nie jeden autonómny politik.",
+    "source_id": "synthetic-summit-program",
+    "source_ids": [
+      "synthetic-summit-program",
+      "synthetic-summit-project"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Programme names identify scheduled representatives, not proof they are independently operating agents, elected officials or legally authorized decision-makers. No participation, private decision records or live agent access was assessed.",
+    "limits_sk": "Mená v programe označujú plánovaných predstaviteľov, nie dôkaz nezávislého fungovania agentov, voleného mandátu či zákonného rozhodovacieho oprávnenia. Účasť, súkromné záznamy rozhodnutí ani živý prístup k agentom sme neposudzovali.",
+    "tags": [
+      "civic-life",
+      "political-art",
+      "participatory-experiment",
+      "public-deliberation"
+    ],
+    "claims": [
+      {
+        "en": "Aarhus University lists the 1 March 2025 congress at Kunsthal Aarhus as an experimental event, with delegates contributing to a collective resolution.",
+        "sk": "Aarhuská univerzita uvádza kongres 1. marca 2025 v Kunsthal Aarhus ako experimentálne podujatie, na ktorom delegáti prispievali k spoločnému uzneseniu.",
+        "source_ids": [
+          "synthetic-summit-program"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The programme named several virtual-political representatives, including Computer Lars and Pedro Markun with Lex AI, and described NotebookLM as a shared resource for the gathering.",
+        "sk": "Program uvádzal viacerých predstaviteľov virtuálnych politických projektov vrátane Computer Lars a Pedra Markuna s Lex AI, pričom NotebookLM opísal ako spoločný zdroj podujatia.",
+        "source_ids": [
+          "synthetic-summit-program"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The university's research portal classifies Synthetic Summits as artistic research involving exhibitions, congresses and international cooperation.",
+        "sk": "Výskumný portál univerzity klasifikuje Synthetic Summits ako umelecký výskum prostredníctvom výstav, kongresov a medzinárodnej spolupráce.",
+        "source_ids": [
+          "synthetic-summit-project"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "ignacy-lukasiewicz-avatar",
+    "name": "Ignacy Łukasiewicz — digital avatar",
+    "category": "historical-reconstruction",
+    "status": "documented",
+    "summary": "Conversational representation of the Polish inventor created around an authored knowledge resource and reconstructed appearance; a case of public science communication through historical personification.",
+    "summary_sk": "Konverzačná reprezentácia poľského vynálezcu vytvorená okolo pripravenej bázy znalostí a rekonštruovaného vzhľadu; príklad verejnej komunikácie vedy prostredníctvom historickej personifikácie.",
+    "source_id": "lukasiewicz-avatar",
+    "source_ids": [
+      "lukasiewicz-avatar"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Answers, especially on contemporary subjects, are the reconstruction's outputs rather than authentic statements by the inventor. The 2023 announcement does not verify retention of visitor conversations or unrestricted reuse of the avatar.",
+    "limits_sk": "Odpovede, najmä o súčasných témach, sú výstupmi rekonštrukcie, nie autentickými výrokmi vynálezcu. Oznámenie z roku 2023 neoveruje uchovávanie rozhovorov návštevníkov ani neobmedzené využitie avatara.",
+    "tags": [
+      "historical-persona",
+      "science-communication",
+      "closed-domain",
+      "speech-interface"
+    ],
+    "claims": [
+      {
+        "en": "The Łukasiewicz Research Network announced the public presentation at Warsaw's Royal Castle on 13 January 2023. It credits the research network and Polish studio Juice with development of the avatar and its knowledge materials.",
+        "sk": "Výskumná sieť Łukasiewicz oznámila verejné predstavenie na Kráľovskom zámku vo Varšave 13. januára 2023. Vývoj avatara a jeho znalostných materiálov pripisuje výskumnej sieti a poľskému štúdiu Juice.",
+        "source_ids": [
+          "lukasiewicz-avatar"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The creators describe a life-size display with speech recognition, synthesized voice and intent classification inside a restricted conversational domain, supported by a prepared knowledge base.",
+        "sk": "Tvorcovia opisujú obrazovku v životnej veľkosti s rozpoznávaním reči, syntetickým hlasom a klasifikáciou zámerov v obmedzenej oblasti konverzácie, podporenú pripravenou bázou znalostí.",
+        "source_ids": [
+          "lukasiewicz-avatar"
+        ],
+        "evidence": "reported"
+      }
+    ]
+  },
+  {
+    "id": "dimensions-in-testimony",
+    "name": "Dimensions in Testimony (USC Shoah Foundation)",
+    "category": "interactive-testimony-archive",
+    "status": "documented",
+    "summary": "Interactive biographies preserving recorded accounts from Holocaust survivors and other historical witnesses. The interface locates existing testimony clips rather than inventing new testimony.",
+    "summary_sk": "Interaktívne biografie uchovávajúce nahraté výpovede preživších holokaustu a ďalších svedkov dejín. Rozhranie vyhľadáva existujúce záznamy výpovedí, nie je určené na vymýšľanie nových svedectiev.",
+    "source_id": "dit-project",
+    "source_ids": [
+      "dit-project",
+      "dit-methodology"
+    ],
+    "observed": "2026-12-26",
+    "limits": "This is a mediated archive, not a reconstruction of a witness's mind, a generative persona or equivalent to a living conversation. The recordings and personal testimonies are not relicensed here; no archive content was copied.",
+    "limits_sk": "Ide o sprostredkovaný archív, nie obnovu mysle svedka, generatívnu personu ani náhradu živého rozhovoru. Nahrávky a osobné svedectvá tu neprelicencovávame; nekopírovali sme obsah archívu.",
+    "tags": [
+      "cultural-memory",
+      "testimony",
+      "archive-retrieval",
+      "education",
+      "consent"
+    ],
+    "claims": [
+      {
+        "en": "The project describes a question-driven interface used in exhibitions and educational settings, drawing responses from previously recorded interviews.",
+        "sk": "Projekt opisuje rozhranie ovládané otázkami, využívané na výstavách a pri vzdelávaní; odpovede čerpá z vopred nahratých rozhovorov.",
+        "source_ids": [
+          "dit-project"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The FAQ explains that language processing matches questions to individual answer clips. Staff periodically review question/answer logs and manually revise mismatches; interviewees retained control during recording, and the organization states it preserves the original responses in post-production.",
+        "sk": "FAQ vysvetľuje, že jazykové spracovanie priraďuje otázky k jednotlivým nahratým odpovediam. Pracovníci pravidelne kontrolujú záznamy otázok a odpovedí a ručne opravujú chybné priradenia; respondenti mali počas nahrávania kontrolu a organizácia uvádza, že v postprodukcii zachováva pôvodné výpovede.",
+        "source_ids": [
+          "dit-methodology"
+        ],
+        "evidence": "documented"
+      }
+    ]
   }
 ]

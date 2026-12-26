@@ -126,5 +126,47 @@
     "status": "open",
     "en": "Look for creator-confirmed persistence, retrieval, model/session boundaries, write permissions and export procedures. Never infer from title or fictional dialogue.",
     "sk": "Hľadať autorsky potvrdenú perzistenciu, vyhľadávanie, hranice modelu/relácie, oprávnenia zápisu a export. Nevyvodzovať z názvu ani fikčného dialógu."
+  },
+  {
+    "id": "science-state-and-replication",
+    "project_ids": [
+      "futurehouse-robin",
+      "google-coscientist"
+    ],
+    "status": "open",
+    "source_ids": [
+      "futurehouse-robin",
+      "google-coscientist-paper"
+    ],
+    "en": "Which results replicate across independent labs, and how are intermediate states retained, exported, resumed and governed between research runs? Do not equate state persistence with personhood or scientific authority.",
+    "sk": "Ktoré výsledky sa zopakujú v nezávislých laboratóriách a ako sa medzistavy uchovávajú, exportujú, obnovujú a spravujú medzi výskumnými úlohami? Perzistenciu stavu nestotožňujme s osobnosťou ani vedeckou autoritou."
+  },
+  {
+    "id": "education-and-civic-accountability",
+    "project_ids": [
+      "jill-watson",
+      "synthetic-summit"
+    ],
+    "status": "open",
+    "source_ids": [
+      "jill-watson-2016",
+      "synthetic-summit-program"
+    ],
+    "en": "Which disclosures, human review and contestability mechanisms apply in later implementations? Which decisions remain with instructors and authorized civic institutions?",
+    "sk": "Aké pravidlá transparentnosti, ľudskej kontroly a možnosti námietky platia v neskorších implementáciách? Ktoré rozhodnutia zostávajú v rukách pedagógov a oprávnených občianskych inštitúcií?"
+  },
+  {
+    "id": "historical-representation-provenance",
+    "project_ids": [
+      "ignacy-lukasiewicz-avatar",
+      "dimensions-in-testimony"
+    ],
+    "status": "open",
+    "source_ids": [
+      "lukasiewicz-avatar",
+      "dit-methodology"
+    ],
+    "en": "How can interfaces visibly distinguish original testimony from authored reconstruction, expose uncertainty or no matching answer, and honor permission and withdrawal rules?",
+    "sk": "Ako môžu rozhrania zreteľne odlišovať pôvodné svedectvo od autorsky pripravenej rekonštrukcie, priznávať neistotu či neexistenciu vhodnej odpovede a rešpektovať súhlas a pravidlá jeho odvolania?"
   }
 ]

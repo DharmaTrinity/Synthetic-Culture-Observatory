@@ -2,14 +2,17 @@
 
 **Independent public research register / Nezávislý verejný výskumný register**
 
-We map virtual performers, AI-assisted artistic personas, character kits, interactive agents and creative ecosystems. The register separates public documentation, creator claims, secondary metadata and open questions.
+We map virtual performers, AI-assisted artistic personas, character kits, interactive agents and creative ecosystems, as well as scientific workflows, educational assistance, civic experiments and interactive cultural memory. The register separates public documentation, creator claims, secondary metadata and open questions.
 
-Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych agentov a tvorivé ekosystémy. Odlišujeme verejnú dokumentáciu od autorských tvrdení a neoverených stôp.
+Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych agentov a tvorivé ekosystémy, ako aj vedecké workflow, vzdelávaciu asistenciu, občianske experimenty a interaktívnu kultúrnu pamäť. Odlišujeme verejnú dokumentáciu od autorských tvrdení a neoverených stôp.
 
 ## Explore / Preskúmaj
 
+[Public DharmaTrinity portal / Verejné portfólio DharmaTrinity](https://dharmatrinity.lonesorbet512.chatgpt.site)
+
 - [Slopcore community map / Mapa komunity Slopcore](SLOPCORE.md) · [Memory and continuity / Pamäť a kontinuita](MEMORY.md)
 - [Bilingual Markdown profiles / Dvojjazyčné profily](profiles/README.md)
+- [Science](profiles/futurehouse-robin.md) · [Education](profiles/jill-watson.md) · [Civic life](profiles/synthetic-summit.md) · [Historical reconstruction](profiles/ignacy-lukasiewicz-avatar.md) · [Recorded testimony](profiles/dimensions-in-testimony.md)
 - [Project registry (JSON)](data/projects.json) · [Sources](data/sources.json)
 - [Comparative categories](data/categories.json) · [Relationships](data/relationships.json) · [Timeline](data/timeline.json)
 - [Technical comparison / Technické porovnanie](COMPARISON.md) · [Technical evidence JSON](data/technical_evidence.json)

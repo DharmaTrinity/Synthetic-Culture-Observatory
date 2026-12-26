@@ -150,5 +150,77 @@
     "evidence": "documented",
     "en": "Stateless read-only MCP, ZIP skill, llms.txt and JSON API described.",
     "sk": "Opísané bezstavové read-only MCP, ZIP skill, llms.txt a JSON API."
+  },
+  {
+    "project_id": "futurehouse-robin",
+    "dimension": "action-interface",
+    "source_id": "futurehouse-robin",
+    "evidence": "documented",
+    "en": "Software workflow proposes and interprets experiments; researchers perform physical laboratory tasks.",
+    "sk": "Softvérový workflow navrhuje a interpretuje experimenty; fyzické laboratórne úkony vykonávajú výskumníci."
+  },
+  {
+    "project_id": "futurehouse-robin",
+    "dimension": "data-interface",
+    "source_id": "futurehouse-platform",
+    "evidence": "documented",
+    "en": "Platform historically described an API and web interface; current service entitlement not verified.",
+    "sk": "Platforma historicky opisovala API a webové rozhranie; aktuálny nárok na službu sme neoverili."
+  },
+  {
+    "project_id": "google-coscientist",
+    "dimension": "decision-governance",
+    "source_id": "google-coscientist-blog",
+    "evidence": "documented",
+    "en": "Human research goals and feedback steer supervisor-managed specialized agents.",
+    "sk": "Ľudské výskumné ciele a spätná väzba usmerňujú špecializovaných agentov koordinovaných supervízorom."
+  },
+  {
+    "project_id": "google-coscientist",
+    "dimension": "continuity-mechanism",
+    "source_id": "google-coscientist-paper",
+    "evidence": "documented",
+    "en": "Computational state is written and read during a research run, supporting iterations and restarts.",
+    "sk": "Stav výpočtu sa počas výskumnej úlohy ukladá a obnovuje, čo podporuje iterácie a reštarty."
+  },
+  {
+    "project_id": "jill-watson",
+    "dimension": "decision-governance",
+    "source_id": "jill-watson-2016",
+    "evidence": "documented",
+    "en": "Human teaching assistants initially reviewed replies before direct posting under a confidence criterion.",
+    "sk": "Ľudskí asistenti najskôr kontrolovali odpovede, kým systém začal odpovedať priamo podľa kritéria istoty."
+  },
+  {
+    "project_id": "synthetic-summit",
+    "dimension": "interaction-link",
+    "source_id": "synthetic-summit-program",
+    "evidence": "documented",
+    "en": "Programme describes shared NotebookLM use and participant contributions to an experimental resolution.",
+    "sk": "Program opisuje spoločné využitie NotebookLM a príspevky účastníkov k experimentálnemu uzneseniu."
+  },
+  {
+    "project_id": "ignacy-lukasiewicz-avatar",
+    "dimension": "interaction-link",
+    "source_id": "lukasiewicz-avatar",
+    "evidence": "reported",
+    "en": "Speech processing, dialogue intent recognition and synthesized responses are described by creators.",
+    "sk": "Tvorcovia opisujú spracovanie reči, rozpoznávanie zámeru dialógu a syntetizované odpovede."
+  },
+  {
+    "project_id": "dimensions-in-testimony",
+    "dimension": "data-interface",
+    "source_id": "dit-methodology",
+    "evidence": "documented",
+    "en": "Natural-language question matching selects archived clips rather than generating witness testimony.",
+    "sk": "Priraďovanie otázok v prirodzenom jazyku vyberá archívne klipy namiesto generovania svedectiev."
+  },
+  {
+    "project_id": "dimensions-in-testimony",
+    "dimension": "decision-governance",
+    "source_id": "dit-methodology",
+    "evidence": "documented",
+    "en": "Staff review logs and correct matching; interviewees could stop filming.",
+    "sk": "Pracovníci kontrolujú logy a opravujú priradenie; respondenti mohli zastaviť nahrávanie."
   }
 ]

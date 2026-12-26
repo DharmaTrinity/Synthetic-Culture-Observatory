@@ -567,5 +567,84 @@
     "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
     "persistence_verified": false,
     "independent_test": false
+  },
+  {
+    "project_id": "futurehouse-robin",
+    "mechanism": "workflow-state-and-research-artifacts",
+    "scope": "research-run",
+    "source_ids": [
+      "futurehouse-robin"
+    ],
+    "evidence": "documented",
+    "en": "Research context is carried between hypothesis generation, experiments and data interpretation in the documented Robin workflow; code and example trajectories are linked. Independent retention, restart or cross-user tests were not performed.",
+    "sk": "Výskumný kontext prechádza medzi tvorbou hypotéz, experimentmi a interpretáciou dát v dokumentovanom workflow Robin; dostupné sú odkazy na kód a ukážkové trajektórie. Nevykonali sme nezávislé testy retencie, reštartu ani medzi používateľmi.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "google-coscientist",
+    "mechanism": "persistent-computation-state",
+    "scope": "research-run",
+    "source_ids": [
+      "google-coscientist-paper"
+    ],
+    "evidence": "documented",
+    "en": "The paper documents storing and retrieving computational states and supervisor statistics across iterative steps and restarts. Not a claim of autobiographical or user memory; no independent repeat test.",
+    "sk": "Článok dokumentuje ukladanie a obnovu stavov výpočtu aj štatistík supervízora pri iteráciách a reštartoch. Nejde o tvrdenie o autobiografickej či používateľskej pamäti; bez nezávislého testu.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "jill-watson",
+    "mechanism": "historical-course-records",
+    "scope": "course-context",
+    "source_ids": [
+      "jill-watson-2016",
+      "jill-watson-2017"
+    ],
+    "evidence": "documented",
+    "en": "The original assistant drew on historical forum questions and answers, and the later Ian variant referenced previous course offerings. This is curated course knowledge, not personal recollection or a tested retention policy.",
+    "sk": "Pôvodná asistentka čerpala zo starších otázok a odpovedí fóra a neskorší variant Ian využíval údaje z predchádzajúcich kurzov. Ide o kurátorované znalosti kurzu, nie osobné spomienky či testované retenčné pravidlá.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "synthetic-summit",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "synthetic-summit-program"
+    ],
+    "evidence": "unknown",
+    "en": "The programme describes a common NotebookLM resource for the event. No memory mechanism for individual political representations or enduring cross-system persistence was established.",
+    "sk": "Program opisuje spoločný zdroj NotebookLM pre podujatie. Nedokladá mechanizmus pamäti konkrétnych politických reprezentácií ani trvalú perzistenciu naprieč systémami.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "ignacy-lukasiewicz-avatar",
+    "mechanism": "prepared-knowledge-base",
+    "scope": "character-knowledge",
+    "source_ids": [
+      "lukasiewicz-avatar"
+    ],
+    "evidence": "reported",
+    "en": "An authored knowledge base and recognition of user intent support dialogue in the specified domain. Retention of visitors' sessions and individual history are unknown.",
+    "sk": "Pripravená báza znalostí a rozpoznávanie zámeru používateľa podporujú dialóg vo vymedzenej oblasti. Uchovávanie relácií návštevníkov a individuálnej histórie je neznáme.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "dimensions-in-testimony",
+    "mechanism": "recorded-testimony-retrieval",
+    "scope": "historical-archive",
+    "source_ids": [
+      "dit-methodology"
+    ],
+    "evidence": "documented",
+    "en": "Recorded answer clips and human-curated matching preserve source provenance; system logs support staff corrections of retrieval. No new autobiographical memories are synthesized; log retention policy is not established by this register.",
+    "sk": "Nahraté odpovede a človekom kurátorované priraďovanie zachovávajú pôvod svedectiev; systémové záznamy pomáhajú pracovníkom opravovať vyhľadávanie. Nevytvárajú sa nové autobiografické spomienky; pravidlá uchovávania logov register neoveril.",
+    "persistence_verified": false,
+    "independent_test": false
   }
 ]
