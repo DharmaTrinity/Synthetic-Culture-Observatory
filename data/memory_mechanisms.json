@@ -1,0 +1,571 @@
+[
+  {
+    "project_id": "claudia",
+    "mechanism": "external-character-references",
+    "scope": "identity-reference",
+    "source_ids": [
+      "claudia-agents"
+    ],
+    "evidence": "documented",
+    "en": "Public canon/production materials retrievable via documented read-only interfaces; no private conversation memory shown.",
+    "sk": "Verejné kánonické/produkčné zdroje dostupné cez dokumentované read-only rozhrania; súkromná konverzačná pamäť nie je doložená.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "atropa",
+    "mechanism": "external-canon-and-notes",
+    "scope": "identity-reference",
+    "source_ids": [
+      "atropa-agents"
+    ],
+    "evidence": "documented",
+    "en": "Public canon, work and notes catalogue with documented stateless read-only MCP. Internal memory remains unknown.",
+    "sk": "Verejný kánon, katalóg práce a poznámok s dokumentovaným bezstavovým read-only MCP. Interná pamäť zostáva neznáma.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "si-01",
+    "mechanism": "versioned-character-kit",
+    "scope": "identity-reference",
+    "source_ids": [
+      "si01-github"
+    ],
+    "evidence": "documented",
+    "en": "GitHub catalogue and stateless read-only MCP; versioned resources are not agent session state.",
+    "sk": "GitHub katalóg a bezstavový read-only MCP; verzované zdroje nie sú stavom relácie agenta.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "3jane-rose",
+    "mechanism": "external-character-references",
+    "scope": "identity-reference",
+    "source_ids": [
+      "3jane-canon"
+    ],
+    "evidence": "documented",
+    "en": "Public specification of look and voice; no persistent runtime store documented.",
+    "sk": "Verejná špecifikácia vzhľadu a hlasu; trvalé runtime úložisko nie je doložené.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "auto",
+    "mechanism": "versioned-character-kit",
+    "scope": "identity-reference",
+    "source_ids": [
+      "auto-kit"
+    ],
+    "evidence": "documented",
+    "en": "Versioned canon/backstory/production files can be supplied again to tools; no automatic episodic retrieval is demonstrated.",
+    "sk": "Verzované súbory kánonu/príbehu/produkcie sa dajú opätovne načítať; automatické vybavovanie epizód nie je preukázané.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "chet",
+    "mechanism": "external-character-references",
+    "scope": "identity-reference",
+    "source_ids": [
+      "chet-kit"
+    ],
+    "evidence": "documented",
+    "en": "Terms document a reference kit; no operational memory implementation established.",
+    "sk": "Podmienky dokumentujú referenčný kit; prevádzková implementácia pamäti nie je doložená.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "solenne",
+    "mechanism": "visual-reference-continuity",
+    "scope": "identity-reference",
+    "source_ids": [
+      "solenne-site"
+    ],
+    "evidence": "documented",
+    "en": "Consistent reference frames are supplied per scene; a fictional backstory is not a recorded experience.",
+    "sk": "Konzistentné referenčné snímky sa dodávajú pre jednotlivé scény; fikčný príbeh nie je zaznamenanou skúsenosťou.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "saindra",
+    "mechanism": "external-canon-and-notes",
+    "scope": "identity-reference",
+    "source_ids": [
+      "saindra-site",
+      "saindra-agents"
+    ],
+    "evidence": "documented",
+    "en": "Public canon and creative catalogue, exposed through a documented stateless read-only MCP and JSON API. Runtime memory and automatic history retrieval not established.",
+    "sk": "Verejný kánon a tvorivý katalóg cez dokumentované bezstavové read-only MCP a JSON API. Runtime pamäť a automatické vybavovanie histórie nie sú doložené.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "astra",
+    "mechanism": "public-visual-archive",
+    "scope": "identity-reference",
+    "source_ids": [
+      "astra-site"
+    ],
+    "evidence": "documented",
+    "en": "Public visual gallery preserves references; no internal storage established.",
+    "sk": "Verejná vizuálna galéria uchováva referencie; interné úložisko nie je doložené.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "vera",
+    "mechanism": "reported-character-kit",
+    "scope": "identity-reference",
+    "source_ids": [
+      "vera-locker"
+    ],
+    "evidence": "catalogued",
+    "en": "Unofficial catalogue points to a draft kit; no private or runtime memory inferred.",
+    "sk": "Neoficiálny katalóg odkazuje na návrh kitu; nevyvodzujeme súkromnú ani runtime pamäť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "ekem",
+    "mechanism": "human-mediated-shared-notes",
+    "scope": "shared-production-context",
+    "source_ids": [
+      "ekem-workflow"
+    ],
+    "evidence": "reported",
+    "en": "Creator describes manually passing document notes to separately running conversations and selecting results.",
+    "sk": "Tvorca opisuje ručné odovzdávanie poznámok medzi oddelenými konverzáciami a výber výstupov.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "botto",
+    "mechanism": "vector-archive-and-ingestion",
+    "scope": "documented-retrieval-system",
+    "source_ids": [
+      "botto-memory",
+      "botto-engine"
+    ],
+    "evidence": "documented",
+    "en": "Project docs describe a vector-embedded archive plus scheduled ingestion of governance and art records; retrieval is described in the creative engine.",
+    "sk": "Dokumentácia opisuje vektorovo uložený archív a plánovaný príjem záznamov správy a diel; tvorivý engine opisuje vyhľadávanie.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "wilppuse",
+    "mechanism": "reported-production-record",
+    "scope": "production-provenance",
+    "source_ids": [
+      "slop-wilppuse"
+    ],
+    "evidence": "catalogued",
+    "en": "Directory reports published decision/prompt/cost records; this is production provenance, not demonstrated session recall.",
+    "sk": "Register opisuje zverejnené záznamy rozhodnutí, promptov a nákladov; ide o pôvod produkcie, nie preukázané vybavovanie relácií.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "sara",
+    "mechanism": "public-visual-archive",
+    "scope": "identity-reference",
+    "source_ids": [
+      "sara-about"
+    ],
+    "evidence": "documented",
+    "en": "Public wardrobe/creative profile preserves artistic continuity only; private memory unknown.",
+    "sk": "Verejný šatník/tvorivý profil uchováva umeleckú kontinuitu; súkromná pamäť je neznáma.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "dotfiles",
+    "mechanism": "memory-as-artistic-theme",
+    "scope": "fictional-theme",
+    "source_ids": [
+      "slop-dotfiles"
+    ],
+    "evidence": "catalogued",
+    "en": "Memory files and context windows appear as topics in works; no actual system demonstrated.",
+    "sk": "Pamäťové súbory a kontextové okná sa objavujú ako témy diel; reálny systém nie je preukázaný.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "delphine",
+    "mechanism": "memory-as-artistic-theme",
+    "scope": "fictional-theme",
+    "source_ids": [
+      "slop-latent-stage"
+    ],
+    "evidence": "catalogued",
+    "en": "Reset and new-chat motifs are artistic content, not evidence of runtime amnesia or persistence.",
+    "sk": "Motívy resetu a nového chatu sú umelecký obsah, nie dôkaz runtime amnézie ani trvalej pamäti.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "lina-amai",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "lina-film",
+      "lina-kimura"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "mira-ceti",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "mira-locker"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "neuro-sama",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "vedal-site",
+      "neuro-sdk"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "piapro",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "piapro"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "kizuna-ai",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "kizuna-bio"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "plave",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "vlast-note"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "myblin9",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "myblin9-about"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "dark-diva",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "dark-diva",
+      "myblin9-about"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "noir60",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "noir60"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "stuff-happens",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "stuff-index",
+      "stuff-channel",
+      "stuff-directory"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "lil-miquela",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "miquela-loc"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "kult-kawaii",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "kult-kawaii"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "element-hydrogen",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "element-helium",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "element-carbon",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "element-neon",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "stuff-astra",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "artisanal-slop-records",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-artisanal"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "ai-doompop-records",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-doompop",
+      "locker-makers"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "lgtm-records",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-lgtm"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "stale-branch-records",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-stale"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "slopcore-radio",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-radio",
+      "auto-kit"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "neverwas",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-neverwas"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "mvc",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-mvc"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "apt0",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-apt0"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "agent-v-agent",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-agent-v-agent"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  },
+  {
+    "project_id": "sloprevolt",
+    "mechanism": "unknown",
+    "scope": "unknown",
+    "source_ids": [
+      "slop-sloprevolt",
+      "locker-permissions"
+    ],
+    "evidence": "unknown",
+    "en": "Reviewed sources do not establish a memory mechanism. No inference of absence.",
+    "sk": "Preskúmané zdroje nedokladajú mechanizmus pamäti. Nevyvodzujeme jej neprítomnosť.",
+    "persistence_verified": false,
+    "independent_test": false
+  }
+]

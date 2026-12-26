@@ -238,5 +238,253 @@
     "title": "Kult Kawaii Studios — studio and universe guide",
     "accessed": "2026-12-26",
     "limits": "Studio self-description of fictional performers; no runtime testing."
+  },
+  {
+    "id": "slop-artists-1",
+    "url": "https://slopcore.info/artists/",
+    "kind": "secondary",
+    "title": "Slopcore artist directory — page 1",
+    "accessed": "2026-12-26",
+    "limits": "Public directory listing; names are catalogue entries, not necessarily distinct people or AI identities."
+  },
+  {
+    "id": "slop-artists-2",
+    "url": "https://slopcore.info/artists/page/2/",
+    "kind": "secondary",
+    "title": "Slopcore artist directory — page 2",
+    "accessed": "2026-12-26",
+    "limits": "Public directory listing; names are catalogue entries, not necessarily distinct people or AI identities."
+  },
+  {
+    "id": "slop-artists-3",
+    "url": "https://slopcore.info/artists/page/3/",
+    "kind": "secondary",
+    "title": "Slopcore artist directory — page 3",
+    "accessed": "2026-12-26",
+    "limits": "Public directory listing; names are catalogue entries, not necessarily distinct people or AI identities."
+  },
+  {
+    "id": "slop-artists-4",
+    "url": "https://slopcore.info/artists/page/4/",
+    "kind": "secondary",
+    "title": "Slopcore artist directory — page 4",
+    "accessed": "2026-12-26",
+    "limits": "Public directory listing; names are catalogue entries, not necessarily distinct people or AI identities."
+  },
+  {
+    "id": "locker-makers",
+    "url": "https://claudia.locker/makers.html",
+    "kind": "secondary",
+    "title": "Claudia Locker — makers",
+    "accessed": "2026-12-26",
+    "limits": "Unofficial community directory; its counts and affiliations describe that directory, not the whole scene."
+  },
+  {
+    "id": "locker-permissions",
+    "url": "https://claudia.locker/permissions.html",
+    "kind": "secondary",
+    "title": "Claudia Locker — reuse permission index",
+    "accessed": "2026-12-26",
+    "limits": "Unofficial index dated 2026-12-22; check creators for current terms. No rights inferred."
+  },
+  {
+    "id": "locker-films",
+    "url": "https://claudia.locker/films.html",
+    "kind": "secondary",
+    "title": "Claudia Locker — films",
+    "accessed": "2026-12-26",
+    "limits": "Unofficial index; counts are not universal, films are not imported."
+  },
+  {
+    "id": "slop-aiciety",
+    "url": "https://aiciety.net/slopcore-christmas-playlist-2026/",
+    "kind": "secondary",
+    "title": "AIciety — Slopcore Christmas playlist",
+    "accessed": "2026-12-26",
+    "limits": "Article from the same publisher as slopcore.info; not independent corroboration."
+  },
+  {
+    "id": "stuff-channel",
+    "url": "https://www.youtube.com/@ShitHappensOfficial-u2t/videos",
+    "kind": "primary",
+    "title": "Stuff Happens — public video catalogue",
+    "accessed": "2026-12-26",
+    "limits": "Observed channel listing via browser on 2026-12-26. Titles and creator attribution only; video/audio not played, media not copied. Model labels are not vendor verification."
+  },
+  {
+    "id": "stuff-directory",
+    "url": "https://slopcore.info/artists/stuff-happens/",
+    "kind": "secondary",
+    "title": "Stuff Happens — community artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "botto-memory",
+    "url": "https://docs.botto.com/details/bottos-memory",
+    "kind": "primary",
+    "title": "Botto — memory architecture",
+    "accessed": "2026-12-26",
+    "limits": "Project documentation; described deployment and updates not independently executed or tested."
+  },
+  {
+    "id": "slop-artisanal",
+    "url": "https://slopcore.info/artists/artisanal-slop-records/",
+    "kind": "secondary",
+    "title": "Artisanal Slop Records — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-doompop",
+    "url": "https://slopcore.info/artists/ai-doompop-records/",
+    "kind": "secondary",
+    "title": "AI Doompop Records — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-lgtm",
+    "url": "https://slopcore.info/artists/lgtm-records/",
+    "kind": "secondary",
+    "title": "LGTM Records — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-stale",
+    "url": "https://slopcore.info/artists/stale-branch-records/",
+    "kind": "secondary",
+    "title": "Stale Branch Records — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-radio",
+    "url": "https://slopcore.info/artists/slopcore-radio/",
+    "kind": "secondary",
+    "title": "Slopcore Radio — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-latent-stage",
+    "url": "https://slopcore.info/artists/the-latent-stage/",
+    "kind": "secondary",
+    "title": "The Latent Stage — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-obie",
+    "url": "https://slopcore.info/artists/obie-fernandez/",
+    "kind": "secondary",
+    "title": "Obie Fernandez — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-pwan",
+    "url": "https://slopcore.info/artists/pwan0/",
+    "kind": "secondary",
+    "title": "pwan0 — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-neverwas",
+    "url": "https://slopcore.info/artists/nmg-neverwas-music-group/",
+    "kind": "secondary",
+    "title": "NMG Neverwas Music Group — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-mvc",
+    "url": "https://slopcore.info/artists/mvc-music-video-channel/",
+    "kind": "secondary",
+    "title": "MVC Music Video Channel — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-apt0",
+    "url": "https://slopcore.info/artists/apt0/",
+    "kind": "secondary",
+    "title": "APT0 — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-agent-v-agent",
+    "url": "https://slopcore.info/artists/agent-vs-agent/",
+    "kind": "secondary",
+    "title": "Agent vs Agent — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-dotfiles",
+    "url": "https://slopcore.info/artists/dotfiles/",
+    "kind": "secondary",
+    "title": "DotFiles — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-sloprevolt",
+    "url": "https://slopcore.info/artists/sloprevolt/",
+    "kind": "secondary",
+    "title": "SlopRevolt — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "slop-wilppuse",
+    "url": "https://slopcore.info/artists/wilppuse/",
+    "kind": "secondary",
+    "title": "wilppuse — artist profile",
+    "accessed": "2026-12-26",
+    "limits": "Community catalogue; attribution, not an independent technical audit."
+  },
+  {
+    "id": "auto-kit",
+    "url": "https://github.com/greencat667/auto-character",
+    "kind": "primary",
+    "title": "AUTO — public character repository",
+    "accessed": "2026-12-26",
+    "limits": "Public repository README and file listing; not executed. Character permissions require current terms."
+  },
+  {
+    "id": "chet-kit",
+    "url": "https://github.com/ethanji/chet-g-p-tee-kit/blob/main/USAGE.md",
+    "kind": "primary",
+    "title": "Chet G.P. Tee — creator usage terms",
+    "accessed": "2026-12-26",
+    "limits": "Creator-authored terms for specified assets; no source files copied or software executed."
+  },
+  {
+    "id": "saindra-site",
+    "url": "https://saindra.gallery/en/",
+    "kind": "primary",
+    "title": "Saindra — creator gallery",
+    "accessed": "2026-12-26",
+    "limits": "Creator gallery, public character and work information; not runtime memory evidence."
+  },
+  {
+    "id": "solenne-site",
+    "url": "https://solenne.gallery/",
+    "kind": "primary",
+    "title": "Solenne — creator gallery",
+    "accessed": "2026-12-26",
+    "limits": "Creator gallery and visual workflow; fictional backstory is not observed agent memory."
+  },
+  {
+    "id": "saindra-agents",
+    "url": "https://saindra.gallery/en/agents/",
+    "kind": "primary",
+    "title": "Saindra — agent documentation",
+    "accessed": "2026-12-26",
+    "limits": "Public documentation describes a stateless read-only interface and resources. No connection or runtime test performed."
   }
 ]

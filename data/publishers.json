@@ -1,0 +1,248 @@
+[
+  {
+    "id": "stuff-happens-brand",
+    "name": "Stuff Happens",
+    "kind": "creator-channel",
+    "project_ids": [
+      "stuff-happens",
+      "stuff-astra",
+      "element-hydrogen",
+      "element-helium",
+      "element-carbon",
+      "element-neon"
+    ],
+    "roster": [
+      "Hydrogen",
+      "Helium",
+      "Carbon",
+      "Neon",
+      "GPT-6.3 Astra",
+      "Concordia",
+      "Dot"
+    ],
+    "source_ids": [
+      "stuff-channel",
+      "stuff-directory"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Named creative credits, not formal signed artists or vendor affiliations."
+  },
+  {
+    "id": "radio-brand",
+    "name": "Slopcore Radio",
+    "kind": "station-brand",
+    "project_ids": [
+      "slopcore-radio",
+      "auto"
+    ],
+    "roster": [
+      "AUTO",
+      "MANUAL",
+      "PLEASE REMAIN",
+      "MERCY"
+    ],
+    "source_ids": [
+      "slop-radio",
+      "auto-kit"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Projects and roles mixed; not a legal label roster."
+  },
+  {
+    "id": "artisanal-brand",
+    "name": "Artisanal Slop Records",
+    "kind": "label-brand",
+    "project_ids": [
+      "artisanal-slop-records"
+    ],
+    "roster": [
+      "Judith",
+      "Tonton Georges",
+      "Le Jardinier"
+    ],
+    "source_ids": [
+      "slop-artisanal"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Directory-reported roster; legal label status unverified."
+  },
+  {
+    "id": "doompop-brand",
+    "name": "AI Doompop Records",
+    "kind": "label-brand",
+    "project_ids": [
+      "ai-doompop-records"
+    ],
+    "roster": [
+      "C-3 (Candidate 3)",
+      "Iris",
+      "Lina",
+      "Ora Tallis",
+      "The Director",
+      "The Model"
+    ],
+    "source_ids": [
+      "slop-doompop",
+      "locker-makers"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Directory character records, not independent artists; Lina is not identified with Lina Amai."
+  },
+  {
+    "id": "lgtm-brand",
+    "name": "LGTM Records",
+    "kind": "label-brand",
+    "project_ids": [
+      "lgtm-records"
+    ],
+    "roster": [],
+    "source_ids": [
+      "slop-lgtm"
+    ],
+    "observed": "2026-12-26",
+    "limits": "A creator brand; no roster or legal status established."
+  },
+  {
+    "id": "stale-brand",
+    "name": "Stale Branch Records",
+    "kind": "label-brand",
+    "project_ids": [
+      "stale-branch-records"
+    ],
+    "roster": [],
+    "source_ids": [
+      "slop-stale"
+    ],
+    "observed": "2026-12-26",
+    "limits": "A creator brand; no roster or legal status established."
+  },
+  {
+    "id": "neverwas-brand",
+    "name": "NMG Neverwas Music Group",
+    "kind": "fictional-label-project",
+    "project_ids": [
+      "neverwas"
+    ],
+    "roster": [],
+    "source_ids": [
+      "slop-neverwas"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Explicitly fictional music history; legal label status not established."
+  },
+  {
+    "id": "mvc-brand",
+    "name": "MVC Music Video Channel",
+    "kind": "creator-channel",
+    "project_ids": [
+      "mvc"
+    ],
+    "roster": [],
+    "source_ids": [
+      "slop-mvc"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Fictional roster described, names not established in this source."
+  },
+  {
+    "id": "latent-brand",
+    "name": "The Latent Stage",
+    "kind": "creator-channel",
+    "project_ids": [
+      "delphine"
+    ],
+    "roster": [
+      "Delphine"
+    ],
+    "source_ids": [
+      "slop-latent-stage"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Reported performer; fictional themes do not establish persistent memory."
+  },
+  {
+    "id": "pwan-brand",
+    "name": "pwan0",
+    "kind": "creator-channel",
+    "project_ids": [
+      "atropa"
+    ],
+    "roster": [
+      "Atropa"
+    ],
+    "source_ids": [
+      "slop-pwan",
+      "atropa-agents"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Producer credit; not corporate label status."
+  },
+  {
+    "id": "obie-brand",
+    "name": "Obie Fernandez",
+    "kind": "individual-creator",
+    "project_ids": [
+      "saindra"
+    ],
+    "roster": [
+      "Saindra"
+    ],
+    "source_ids": [
+      "slop-obie",
+      "saindra-site"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Creator credit; fictional collaborator credits recorded separately."
+  },
+  {
+    "id": "anabology-brand",
+    "name": "anabology",
+    "kind": "individual-creator",
+    "project_ids": [
+      "claudia"
+    ],
+    "roster": [
+      "Claudia"
+    ],
+    "source_ids": [
+      "claudia-agents",
+      "claudia-use"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Original persona authorship, not ownership of all adaptations."
+  },
+  {
+    "id": "ekem-brand",
+    "name": "EKEM / K-si & Ø-si",
+    "kind": "creator-workflow",
+    "project_ids": [
+      "ekem"
+    ],
+    "roster": [
+      "K-si",
+      "Ø-si"
+    ],
+    "source_ids": [
+      "ekem-workflow",
+      "aiciety-ekem"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Documented role separation, oversight reported; not legal entity verification."
+  },
+  {
+    "id": "agenc-brand",
+    "name": "AgenC Studios",
+    "kind": "studio-brand",
+    "project_ids": [
+      "si-01"
+    ],
+    "roster": [
+      "SI-01"
+    ],
+    "source_ids": [
+      "si01-github"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public repository identifies studio; corporate status not assessed."
+  }
+]

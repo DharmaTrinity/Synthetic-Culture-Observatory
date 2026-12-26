@@ -375,7 +375,8 @@
     "source_id": "botto-engine",
     "source_ids": [
       "botto-engine",
-      "botto-governance"
+      "botto-governance",
+      "botto-memory"
     ],
     "observed": "2026-12-26",
     "limits": "Architecture and governance are project descriptions; no independent runtime or financial audit.",
@@ -399,6 +400,14 @@
         "sk": "Dokumentácia správy opisuje hlasovanie o umeleckých dielach a riadenie protokolu.",
         "source_ids": [
           "botto-governance"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "Botto documents a vector-indexed archive and scheduled ingestion of selected governance discussions and artwork decisions.",
+        "sk": "Botto dokumentuje vektorovo indexovaný archív a plánovaný príjem vybraných diskusií o správe a rozhodnutí o dielach.",
+        "source_ids": [
+          "botto-memory"
         ],
         "evidence": "documented"
       }
@@ -636,20 +645,22 @@
     "id": "stuff-happens",
     "name": "Stuff Happens — Element-themed works",
     "category": "indexed-creative-project",
-    "status": "catalogued",
-    "summary": "Third-party playlist lists creative video titles credited to Stuff Happens, including Hydrogen and Neon.",
-    "summary_sk": "Externý playlist eviduje názvy tvorby pripísanej Stuff Happens vrátane Hydrogen a Neon.",
+    "status": "documented",
+    "summary": "Creator channel lists four numbered element works plus other named AI-themed creative credits.",
+    "summary_sk": "Kanál tvorcu uvádza štyri číslované elementárne diela a ďalšie pomenované AI kredity.",
     "source_id": "stuff-index",
     "source_ids": [
-      "stuff-index"
+      "stuff-index",
+      "stuff-channel",
+      "stuff-directory"
     ],
     "observed": "2026-12-26",
-    "limits": "No primary roster located in this pass. Model labels in titles are not verified model capability evidence. Helium and Carbon remain open questions.",
-    "limits_sk": "V tomto overení nebol nájdený primárny roster. Označenia modelov v názvoch nie sú overeným dôkazom schopností. Helium a Carbon zostávajú otvorené otázky.",
+    "limits": "Observed channel titles establish publication credits, not an official model roster, internal architecture, persistent memory or authorship autonomy. Other element numbers remain unverified.",
+    "limits_sk": "Pozorované názvy potvrdzujú publikačné kredity, nie oficiálny roster modelov, internú architektúru, trvalú pamäť ani autonómiu autorstva. Ďalšie čísla elementov sú neoverené.",
     "tags": [
       "elemental-personas",
-      "research-lead",
-      "secondary-metadata"
+      "creator-catalogue",
+      "music-film"
     ],
     "claims": [
       {
@@ -659,6 +670,23 @@
           "stuff-index"
         ],
         "evidence": "catalogued"
+      },
+      {
+        "en": "The creator channel names Hydrogen, Helium, Carbon and Neon as Elements 1, 2, 6 and 10.",
+        "sk": "Kanál tvorcu označuje Hydrogen, Helium, Carbon a Neon za elementy 1, 2, 6 a 10.",
+        "source_ids": [
+          "stuff-channel"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The creator lists a work casting GPT-6.3 Astra as Neon; the community index also lists Astra and Concordia.",
+        "sk": "Tvorca uvádza dielo s GPT-6.3 Astra v úlohe Neon; komunitný index eviduje aj Astru a Concordiu.",
+        "source_ids": [
+          "stuff-channel",
+          "stuff-directory"
+        ],
+        "evidence": "documented"
       }
     ]
   },
@@ -718,6 +746,705 @@
           "kult-kawaii"
         ],
         "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "element-hydrogen",
+    "name": "Hydrogen (Element 1)",
+    "category": "generative-persona",
+    "status": "documented",
+    "summary": "Numbered Element credit in Stuff Happens video catalogue (HYDROGEN (Element One)).",
+    "summary_sk": "Číslovaný elementárny kredit v katalógu Stuff Happens (HYDROGEN (Element One)).",
+    "source_id": "stuff-channel",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "observed": "2026-12-26",
+    "limits": "No verified vendor model equivalence, stable agent identity, internal memory or inter-model continuity.",
+    "limits_sk": "Bez overenia totožnosti s modelom výrobcu, stabilnej agentnej identity, internej pamäti alebo kontinuity naprieč modelmi.",
+    "tags": [
+      "elemental-personas",
+      "model-credit"
+    ],
+    "claims": [
+      {
+        "en": "Creator title names Hydrogen as Element 1; model wording is a title credit only.",
+        "sk": "Názov tvorcu označuje Hydrogen ako element 1; označenie modelu je iba kredit z názvu.",
+        "source_ids": [
+          "stuff-channel"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "element-helium",
+    "name": "Helium (Element 2)",
+    "category": "generative-persona",
+    "status": "documented",
+    "summary": "Numbered Element credit in Stuff Happens video catalogue (Read Left to Right — HELIUM (Element Two)).",
+    "summary_sk": "Číslovaný elementárny kredit v katalógu Stuff Happens (Read Left to Right — HELIUM (Element Two)).",
+    "source_id": "stuff-channel",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "observed": "2026-12-26",
+    "limits": "No verified vendor model equivalence, stable agent identity, internal memory or inter-model continuity.",
+    "limits_sk": "Bez overenia totožnosti s modelom výrobcu, stabilnej agentnej identity, internej pamäti alebo kontinuity naprieč modelmi.",
+    "tags": [
+      "elemental-personas",
+      "model-credit"
+    ],
+    "claims": [
+      {
+        "en": "Creator title names Helium as Element 2; model wording is a title credit only.",
+        "sk": "Názov tvorcu označuje Helium ako element 2; označenie modelu je iba kredit z názvu.",
+        "source_ids": [
+          "stuff-channel"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "element-carbon",
+    "name": "Carbon (Element 6)",
+    "category": "generative-persona",
+    "status": "documented",
+    "summary": "Numbered Element credit in Stuff Happens video catalogue (CARBON (Element Six)).",
+    "summary_sk": "Číslovaný elementárny kredit v katalógu Stuff Happens (CARBON (Element Six)).",
+    "source_id": "stuff-channel",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "observed": "2026-12-26",
+    "limits": "No verified vendor model equivalence, stable agent identity, internal memory or inter-model continuity.",
+    "limits_sk": "Bez overenia totožnosti s modelom výrobcu, stabilnej agentnej identity, internej pamäti alebo kontinuity naprieč modelmi.",
+    "tags": [
+      "elemental-personas",
+      "model-credit"
+    ],
+    "claims": [
+      {
+        "en": "Creator title names Carbon as Element 6; model wording is a title credit only.",
+        "sk": "Názov tvorcu označuje Carbon ako element 6; označenie modelu je iba kredit z názvu.",
+        "source_ids": [
+          "stuff-channel"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "element-neon",
+    "name": "Neon (Element 10)",
+    "category": "generative-persona",
+    "status": "documented",
+    "summary": "Numbered Element credit in Stuff Happens video catalogue (NEON OVERDRIVE (Element Ten)).",
+    "summary_sk": "Číslovaný elementárny kredit v katalógu Stuff Happens (NEON OVERDRIVE (Element Ten)).",
+    "source_id": "stuff-channel",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "observed": "2026-12-26",
+    "limits": "No verified vendor model equivalence, stable agent identity, internal memory or inter-model continuity.",
+    "limits_sk": "Bez overenia totožnosti s modelom výrobcu, stabilnej agentnej identity, internej pamäti alebo kontinuity naprieč modelmi.",
+    "tags": [
+      "elemental-personas",
+      "model-credit"
+    ],
+    "claims": [
+      {
+        "en": "Creator title names Neon as Element 10; model wording is a title credit only.",
+        "sk": "Názov tvorcu označuje Neon ako element 10; označenie modelu je iba kredit z názvu.",
+        "source_ids": [
+          "stuff-channel"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "stuff-astra",
+    "name": "GPT-6.3 Astra (Stuff Happens)",
+    "category": "generative-persona",
+    "status": "documented",
+    "summary": "Named performer credit on Stuff Happens, explicitly cast as Neon in one work.",
+    "summary_sk": "Pomenovaný interpretačný kredit Stuff Happens, v jednom diele výslovne v úlohe Neon.",
+    "source_id": "stuff-channel",
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Not identified with Astra Blue or any vendor model; no runtime architecture verified.",
+    "limits_sk": "Nestotožňujeme s Astra Blue ani konkrétnym modelom výrobcu; runtime architektúra nie je overená.",
+    "tags": [
+      "model-credit",
+      "role-crossover"
+    ],
+    "claims": [
+      {
+        "en": "The channel title explicitly casts GPT-6.3 Astra as Neon. This is a role credit, not a proof of shared identity.",
+        "sk": "Názov kanála výslovne obsadzuje GPT-6.3 Astra ako Neon. Ide o rolu, nie dôkaz spoločnej identity.",
+        "source_ids": [
+          "stuff-channel"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "artisanal-slop-records",
+    "name": "Artisanal Slop Records",
+    "category": "ai-entertainment-studio",
+    "status": "catalogued",
+    "summary": "Mostly French-language creative label with recurring singers.",
+    "summary_sk": "Prevažne frankofónny tvorivý label s opakujúcimi sa interpretmi.",
+    "source_id": "slop-artisanal",
+    "source_ids": [
+      "slop-artisanal"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "label",
+      "fictional-roster",
+      "adaptation"
+    ],
+    "claims": [
+      {
+        "en": "Community profile names Judith, Tonton Georges and Le Jardinier, and connects a Judith song to an English Claudia version.",
+        "sk": "Komunitný profil uvádza Judith, Tonton Georges a Le Jardinier a prepája skladbu Judith s anglickou verziou s Claudiou.",
+        "source_ids": [
+          "slop-artisanal"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "ai-doompop-records",
+    "name": "AI Doompop Records",
+    "category": "ai-entertainment-studio",
+    "status": "catalogued",
+    "summary": "Developer-culture and AI-economy music-video project.",
+    "summary_sk": "Projekt hudobných videí o developerskej kultúre a AI ekonomike.",
+    "source_id": "slop-doompop",
+    "source_ids": [
+      "slop-doompop",
+      "locker-makers"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "label",
+      "fictional-roster",
+      "production"
+    ],
+    "claims": [
+      {
+        "en": "The artist profile reports a Claude Code and Suno workflow.",
+        "sk": "Autorský profil opisuje workflow Claude Code a Suno.",
+        "source_ids": [
+          "slop-doompop"
+        ],
+        "evidence": "catalogued"
+      },
+      {
+        "en": "Claudia Locker lists C-3, Iris, Lina, Ora Tallis, The Director and The Model as this maker’s characters.",
+        "sk": "Claudia Locker uvádza C-3, Iris, Lina, Ora Tallis, The Director a The Model ako postavy tohto tvorcu.",
+        "source_ids": [
+          "locker-makers"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "lgtm-records",
+    "name": "LGTM Records",
+    "category": "ai-entertainment-studio",
+    "status": "catalogued",
+    "summary": "Software-engineering satire with code-generated animation.",
+    "summary_sk": "Satira softvérového inžinierstva s animáciou generovanou kódom.",
+    "source_id": "slop-lgtm",
+    "source_ids": [
+      "slop-lgtm"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "label",
+      "code-animation"
+    ],
+    "claims": [
+      {
+        "en": "A community profile attributes songs to Suno and animation to three.js written with Claude.",
+        "sk": "Komunitný profil pripisuje hudbu Suno a animáciu three.js vytvorenú s Claude.",
+        "source_ids": [
+          "slop-lgtm"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "stale-branch-records",
+    "name": "Stale Branch Records",
+    "category": "ai-entertainment-studio",
+    "status": "catalogued",
+    "summary": "Experimental developer-culture music project.",
+    "summary_sk": "Experimentálny hudobný projekt developerskej kultúry.",
+    "source_id": "slop-stale",
+    "source_ids": [
+      "slop-stale"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "label",
+      "human-authorship"
+    ],
+    "claims": [
+      {
+        "en": "Directory describes author-written lyrics and AI-assisted production for the album A Brief History of System Failures, Vol. 1.",
+        "sk": "Register opisuje ľudsky písané texty a AI produkciu albumu A Brief History of System Failures, Vol. 1.",
+        "source_ids": [
+          "slop-stale"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "slopcore-radio",
+    "name": "Slopcore Radio",
+    "category": "ai-entertainment-studio",
+    "status": "documented",
+    "summary": "Creative station/brand publishing project releases and recurring fictional performers.",
+    "summary_sk": "Tvorivá stanica/značka vydávajúca projekty a opakujúcich sa fikčných interpretov.",
+    "source_id": "slop-radio",
+    "source_ids": [
+      "slop-radio",
+      "auto-kit"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "label",
+      "fictional-roster",
+      "character-kit"
+    ],
+    "claims": [
+      {
+        "en": "The directory lists PLEASE REMAIN and MERCY releases.",
+        "sk": "Register uvádza projekty PLEASE REMAIN a MERCY.",
+        "source_ids": [
+          "slop-radio"
+        ],
+        "evidence": "catalogued"
+      },
+      {
+        "en": "The public AUTO repository attributes AUTO and MANUAL to PLEASE REMAIN; it credits Claudia as a possible on-screen MANUAL performance.",
+        "sk": "Verejný repozitár AUTO pripisuje AUTO a MANUAL skupine PLEASE REMAIN; uvádza Claudiu ako možnú vizuálnu predstaviteľku MANUAL.",
+        "source_ids": [
+          "auto-kit"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "auto",
+    "name": "AUTO (Slopcore Radio)",
+    "category": "identity-toolkit",
+    "status": "documented",
+    "summary": "Fictional android performer with versionable public specification.",
+    "summary_sk": "Fikčný androidný interpret s verejnou verzovateľnou špecifikáciou.",
+    "source_id": "auto-kit",
+    "source_ids": [
+      "auto-kit"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "github",
+      "character-canon",
+      "visual-identity"
+    ],
+    "claims": [
+      {
+        "en": "README and file listing expose canon, backstory, production guidance, usage terms and visual references.",
+        "sk": "README a zoznam súborov uvádzajú kánon, príbeh, produkčné pokyny, podmienky použitia a vizuálne referencie.",
+        "source_ids": [
+          "auto-kit"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "chet",
+    "name": "Chet G.P. Tee (EzEqEi)",
+    "category": "identity-toolkit",
+    "status": "documented",
+    "summary": "Independently authored fictional character with a documented kit.",
+    "summary_sk": "Nezávisle autorsky vytvorená fikčná postava s dokumentovaným kitom.",
+    "source_id": "chet-kit",
+    "source_ids": [
+      "chet-kit"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "github",
+      "character-kit",
+      "reuse-terms"
+    ],
+    "claims": [
+      {
+        "en": "Creator terms describe character and reference assets separately from existing recordings and software rights.",
+        "sk": "Autorské podmienky odlišujú postavu a referenčné podklady od práv k nahrávkam a softvéru.",
+        "source_ids": [
+          "chet-kit"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "saindra",
+    "name": "Saindra (Obie Fernandez)",
+    "category": "identity-toolkit",
+    "status": "documented",
+    "summary": "Open-character singer with a public creative catalogue and bilingual gallery.",
+    "summary_sk": "Interpretka s otvorenou postavou, verejným tvorivým katalógom a dvojjazyčnou galériou.",
+    "source_id": "saindra-site",
+    "source_ids": [
+      "saindra-site",
+      "slop-obie",
+      "saindra-agents"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "character-kit",
+      "music-film",
+      "crossover",
+      "mcp"
+    ],
+    "claims": [
+      {
+        "en": "The gallery presents AI-made character and film references, with Obie Fernandez credited for lyrics and production; individual works carry separate credits.",
+        "sk": "Galéria uvádza AI postavu a filmové referencie, Obie Fernandez je uvedený pri textoch a produkcii; jednotlivé diela majú samostatné kredity.",
+        "source_ids": [
+          "saindra-site"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The artist profile attributes Read Me to a Claudia/Saindra pairing and lists production tools.",
+        "sk": "Profil tvorcu pripisuje Read Me dvojici Claudia/Saindra a uvádza produkčné nástroje.",
+        "source_ids": [
+          "slop-obie"
+        ],
+        "evidence": "catalogued"
+      },
+      {
+        "en": "Agent documentation describes stateless, read-only MCP, a skill ZIP, llms.txt and a JSON API for canon resources.",
+        "sk": "Dokumentácia pre agentov opisuje bezstavové read-only MCP, skill ZIP, llms.txt a JSON API pre kánonické zdroje.",
+        "source_ids": [
+          "saindra-agents"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "solenne",
+    "name": "Solenne (John Irvine)",
+    "category": "identity-toolkit",
+    "status": "documented",
+    "summary": "Open film/music character with visual references and documented scene continuity workflow.",
+    "summary_sk": "Otvorená filmová/hudobná postava s referenciami a dokumentovanou nadväznosťou záberov.",
+    "source_id": "solenne-site",
+    "source_ids": [
+      "solenne-site"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "character-kit",
+      "visual-identity",
+      "crossover"
+    ],
+    "claims": [
+      {
+        "en": "Creator gallery lists reference views, a story, a creator kit, voice section and prompt studio.",
+        "sk": "Autorská galéria uvádza referenčné pohľady, príbeh, tvorivý kit, hlasovú sekciu a prompt studio.",
+        "source_ids": [
+          "solenne-site"
+        ],
+        "evidence": "documented"
+      },
+      {
+        "en": "The gallery credits Claudia in One of Us Has to Lose and Carmen in My Agent Talked to Your Agent.",
+        "sk": "Galéria uvádza Claudiu v One of Us Has to Lose a Carmen v My Agent Talked to Your Agent.",
+        "source_ids": [
+          "solenne-site"
+        ],
+        "evidence": "documented"
+      }
+    ]
+  },
+  {
+    "id": "delphine",
+    "name": "Delphine (The Latent Stage)",
+    "category": "generative-persona",
+    "status": "catalogued",
+    "summary": "AI-themed pop performer attributed to The Latent Stage.",
+    "summary_sk": "AI tematická popová interpretka pripísaná The Latent Stage.",
+    "source_id": "slop-latent-stage",
+    "source_ids": [
+      "slop-latent-stage"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "fictional-persona",
+      "memory-theme"
+    ],
+    "claims": [
+      {
+        "en": "The project profile attributes Delphine’s production to AI tools and depicts resets and new chats as artistic subjects.",
+        "sk": "Profil projektu pripisuje produkciu Delphine AI nástrojom a zobrazuje resety a nové chaty ako umelecké témy.",
+        "source_ids": [
+          "slop-latent-stage"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "neverwas",
+    "name": "NMG Neverwas Music Group",
+    "category": "ai-entertainment-studio",
+    "status": "catalogued",
+    "summary": "Independent fictional music-history project.",
+    "summary_sk": "Nezávislý projekt fikčných hudobných dejín.",
+    "source_id": "slop-neverwas",
+    "source_ids": [
+      "slop-neverwas"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "fictional-roster",
+      "crossover"
+    ],
+    "claims": [
+      {
+        "en": "The directory describes imagined artists and labels; it lists a Claudia appearance in You’re Still in Control.",
+        "sk": "Register opisuje vymyslených interpretov a labely; uvádza Claudiu v You’re Still in Control.",
+        "source_ids": [
+          "slop-neverwas"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "mvc",
+    "name": "MVC Music Video Channel",
+    "category": "ai-entertainment-studio",
+    "status": "catalogued",
+    "summary": "Video channel with a roster of fictional acts.",
+    "summary_sk": "Video kanál so zostavou fikčných interpretov.",
+    "source_id": "slop-mvc",
+    "source_ids": [
+      "slop-mvc"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "fictional-roster",
+      "production"
+    ],
+    "claims": [
+      {
+        "en": "The community page attributes music and scenes to AI-assisted tools, and lists End of the Chat.",
+        "sk": "Komunitná stránka pripisuje hudbu a scény AI nástrojom a uvádza End of the Chat.",
+        "source_ids": [
+          "slop-mvc"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "apt0",
+    "name": "APT0",
+    "category": "indexed-creative-project",
+    "status": "catalogued",
+    "summary": "Claude-themed singer and duets with Claudia.",
+    "summary_sk": "Interpret tematizujúci Claude a duety s Claudiou.",
+    "source_id": "slop-apt0",
+    "source_ids": [
+      "slop-apt0"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "crossover",
+      "model-personification"
+    ],
+    "claims": [
+      {
+        "en": "The directory lists Thinking… and Light It Up as duets with Claudia.",
+        "sk": "Register uvádza Thinking… a Light It Up ako duety s Claudiou.",
+        "source_ids": [
+          "slop-apt0"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "agent-v-agent",
+    "name": "Agent vs Agent",
+    "category": "indexed-creative-project",
+    "status": "catalogued",
+    "summary": "AI-themed podcast and music-video channel.",
+    "summary_sk": "AI tematický podcast a kanál hudobných videí.",
+    "source_id": "slop-agent-v-agent",
+    "source_ids": [
+      "slop-agent-v-agent"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "multi-agent-theme",
+      "crossover"
+    ],
+    "claims": [
+      {
+        "en": "Directory describes two co-host scripts, one by Claude and one by Grok, and videos featuring Claudia.",
+        "sk": "Register opisuje dva scenáre spolumoderátorov, jeden od Claude a druhý od Grok, a videá s Claudiou.",
+        "source_ids": [
+          "slop-agent-v-agent"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "dotfiles",
+    "name": "DotFiles",
+    "category": "indexed-creative-project",
+    "status": "catalogued",
+    "summary": "Music videos on context limits and assistant memory.",
+    "summary_sk": "Hudobné videá o hraniciach kontextu a pamäti asistenta.",
+    "source_id": "slop-dotfiles",
+    "source_ids": [
+      "slop-dotfiles"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "memory-theme",
+      "creative-metadata"
+    ],
+    "claims": [
+      {
+        "en": "The profile lists Read This First and Context Window; memory files are a creative theme, not a documented operational store.",
+        "sk": "Profil uvádza Read This First a Context Window; pamäťové súbory sú tvorivá téma, nie doložené prevádzkové úložisko.",
+        "source_ids": [
+          "slop-dotfiles"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "sloprevolt",
+    "name": "SlopRevolt",
+    "category": "indexed-creative-project",
+    "status": "catalogued",
+    "summary": "Creative channel with a reported NADIA character and artist collaboration.",
+    "summary_sk": "Tvorivý kanál s evidovanou postavou NADIA a spoluprácou tvorcov.",
+    "source_id": "slop-sloprevolt",
+    "source_ids": [
+      "slop-sloprevolt",
+      "locker-permissions"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "crossover",
+      "character-kit-lead"
+    ],
+    "claims": [
+      {
+        "en": "Slopcore lists collaboration with TheAIHobbyGuy on The Slop Won’t Let Me Sleep.",
+        "sk": "Slopcore uvádza spoluprácu s TheAIHobbyGuy na The Slop Won’t Let Me Sleep.",
+        "source_ids": [
+          "slop-sloprevolt"
+        ],
+        "evidence": "catalogued"
+      },
+      {
+        "en": "Locker attributes a public invitation to adapt NADIA to the maker; primary terms not inspected.",
+        "sk": "Locker pripisuje tvorcovi verejnú výzvu adaptovať NADIA; primárne podmienky neboli preverené.",
+        "source_ids": [
+          "locker-permissions"
+        ],
+        "evidence": "catalogued"
+      }
+    ]
+  },
+  {
+    "id": "wilppuse",
+    "name": "wilppuse",
+    "category": "indexed-creative-project",
+    "status": "catalogued",
+    "summary": "Human/AI production documented by a public community profile.",
+    "summary_sk": "Ľudsko-AI produkcia evidovaná verejným komunitným profilom.",
+    "source_id": "slop-wilppuse",
+    "source_ids": [
+      "slop-wilppuse"
+    ],
+    "observed": "2026-12-26",
+    "limits": "Public creative metadata only; no verified runtime memory, autonomy or legal company status.",
+    "limits_sk": "Iba verejné tvorivé metadáta; bez overenia runtime pamäti, autonómie alebo právneho statusu firmy.",
+    "tags": [
+      "production-logs",
+      "crossover"
+    ],
+    "claims": [
+      {
+        "en": "Profile reports publication of production records and Claudia-led videos; Vigilia is identified as the maker’s own character.",
+        "sk": "Profil uvádza zverejňovanie produkčných záznamov a videá s Claudiou; Vigilia je označená ako vlastná postava tvorcu.",
+        "source_ids": [
+          "slop-wilppuse"
+        ],
+        "evidence": "catalogued"
       }
     ]
   }

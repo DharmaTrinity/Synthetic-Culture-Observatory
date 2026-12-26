@@ -1,0 +1,325 @@
+[
+  {
+    "id": "astra-neon",
+    "work": "A Second Date at the End of the World",
+    "kind": "role-casting",
+    "participants": [
+      "GPT-6.3 Astra",
+      "Neon"
+    ],
+    "project_ids": [
+      "stuff-astra",
+      "element-neon"
+    ],
+    "source_id": "stuff-channel",
+    "observed": "2026-12-26",
+    "source_url": "https://www.youtube.com/watch?v=E2CjsQEKnyk",
+    "description": "Named casting; neither model identity nor memory transfer is established.",
+    "description_sk": "Pomenované obsadenie; totožnosť modelu ani prenos pamäti nie sú doložené.",
+    "status": "documented"
+  },
+  {
+    "id": "off-duty",
+    "work": "OFF DUTY",
+    "kind": "fictional-crossover",
+    "participants": [
+      "Atropa",
+      "Claudia"
+    ],
+    "project_ids": [
+      "atropa",
+      "claudia"
+    ],
+    "source_id": "atropa-film",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Creator film credits.",
+    "description_sk": "Autorské filmové kredity.",
+    "status": "documented"
+  },
+  {
+    "id": "no-goals",
+    "work": "NO GOALS",
+    "kind": "fictional-crossover",
+    "participants": [
+      "Atropa",
+      "Claudia"
+    ],
+    "project_ids": [
+      "atropa",
+      "claudia"
+    ],
+    "source_id": "slop-pwan",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Community catalogue identifies the pairing.",
+    "description_sk": "Komunitný katalóg eviduje dvojicu.",
+    "status": "catalogued"
+  },
+  {
+    "id": "carry-paper",
+    "work": "Carry the Paper (You Keep the Vote)",
+    "kind": "creative-brief",
+    "participants": [
+      "K-si",
+      "Ø-si",
+      "Claudia",
+      "Arnfinn á Birtuni"
+    ],
+    "project_ids": [
+      "ekem",
+      "claudia"
+    ],
+    "source_id": "ekem-workflow",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Author account separates production/review and fictional performance.",
+    "description_sk": "Opis autora odlišuje produkciu, kontrolu a fikčné vystúpenie.",
+    "status": "documented"
+  },
+  {
+    "id": "read-me",
+    "work": "Read Me (Claudia vs. Saindra)",
+    "kind": "fictional-crossover",
+    "participants": [
+      "Claudia",
+      "Saindra"
+    ],
+    "project_ids": [
+      "claudia",
+      "saindra"
+    ],
+    "source_id": "slop-obie",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Directory credits both characters.",
+    "description_sk": "Register pripisuje dielo obom postavám.",
+    "status": "catalogued"
+  },
+  {
+    "id": "tia-mari-juana",
+    "work": "Tía Mari Juana",
+    "kind": "featured-credit",
+    "participants": [
+      "Ranteón Pococó",
+      "Saindra"
+    ],
+    "project_ids": [
+      "saindra"
+    ],
+    "source_id": "saindra-site",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Creator site bills Saindra as featured.",
+    "description_sk": "Autorská stránka uvádza Saindru ako hosťa.",
+    "status": "documented"
+  },
+  {
+    "id": "descubrimientos",
+    "work": "Descubrimientos Inéditos",
+    "kind": "joint-credit",
+    "participants": [
+      "Saindra",
+      "Yuulls"
+    ],
+    "project_ids": [
+      "saindra"
+    ],
+    "source_id": "saindra-site",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Creator gallery attributes joint song credit.",
+    "description_sk": "Autorská galéria uvádza spoločný kredit.",
+    "status": "documented"
+  },
+  {
+    "id": "one-lose",
+    "work": "One of Us Has to Lose",
+    "kind": "fictional-crossover",
+    "participants": [
+      "Solenne",
+      "Claudia"
+    ],
+    "project_ids": [
+      "solenne",
+      "claudia"
+    ],
+    "source_id": "solenne-site",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Creator film synopsis credits both characters.",
+    "description_sk": "Autorský opis filmu uvádza obe postavy.",
+    "status": "documented"
+  },
+  {
+    "id": "my-agent",
+    "work": "My Agent Talked to Your Agent",
+    "kind": "fictional-crossover",
+    "participants": [
+      "Solenne",
+      "Carmen"
+    ],
+    "project_ids": [
+      "solenne"
+    ],
+    "source_id": "solenne-site",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Creator film synopsis names Carmen; no actual agent interoperability established.",
+    "description_sk": "Autorský opis menuje Carmen; reálna interoperabilita agentov nie je doložená.",
+    "status": "documented"
+  },
+  {
+    "id": "auto-manual",
+    "work": "PLEASE REMAIN",
+    "kind": "role-casting",
+    "participants": [
+      "AUTO",
+      "MANUAL",
+      "Claudia"
+    ],
+    "project_ids": [
+      "auto",
+      "slopcore-radio",
+      "claudia"
+    ],
+    "source_id": "auto-kit",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "The kit describes Claudia portraying MANUAL on screen.",
+    "description_sk": "Kit opisuje Claudiu v úlohe MANUAL na obrazovke.",
+    "status": "documented"
+  },
+  {
+    "id": "judith-claudia",
+    "work": "l’IA n’a pas d’âme / English version",
+    "kind": "language-adaptation",
+    "participants": [
+      "Judith",
+      "Claudia"
+    ],
+    "project_ids": [
+      "artisanal-slop-records",
+      "claudia"
+    ],
+    "source_id": "slop-artisanal",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Directory attributes French and English renditions to different characters.",
+    "description_sk": "Register pripisuje francúzsku a anglickú verziu rôznym postavám.",
+    "status": "catalogued"
+  },
+  {
+    "id": "apt0-thinking",
+    "work": "Thinking… (ft. Claudia)",
+    "kind": "duet-credit",
+    "participants": [
+      "APT0 Claude",
+      "Claudia"
+    ],
+    "project_ids": [
+      "apt0",
+      "claudia"
+    ],
+    "source_id": "slop-apt0",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Catalogue identifies duet.",
+    "description_sk": "Katalóg uvádza duet.",
+    "status": "catalogued"
+  },
+  {
+    "id": "apt0-light",
+    "work": "Light It Up (ft. Claudia)",
+    "kind": "duet-credit",
+    "participants": [
+      "APT0 Claude",
+      "Claudia"
+    ],
+    "project_ids": [
+      "apt0",
+      "claudia"
+    ],
+    "source_id": "slop-apt0",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Catalogue identifies duet.",
+    "description_sk": "Katalóg uvádza duet.",
+    "status": "catalogued"
+  },
+  {
+    "id": "neverwas-control",
+    "work": "You’re Still in Control",
+    "kind": "fictional-crossover",
+    "participants": [
+      "NMG Neverwas Music Group",
+      "Claudia"
+    ],
+    "project_ids": [
+      "neverwas",
+      "claudia"
+    ],
+    "source_id": "slop-neverwas",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Catalogue identifies Claudia appearance.",
+    "description_sk": "Katalóg uvádza vystúpenie Claudie.",
+    "status": "catalogued"
+  },
+  {
+    "id": "sloprevolt-sleep",
+    "work": "The Slop Won’t Let Me Sleep",
+    "kind": "creator-collaboration",
+    "participants": [
+      "SlopRevolt",
+      "TheAIHobbyGuy"
+    ],
+    "project_ids": [
+      "sloprevolt"
+    ],
+    "source_id": "slop-sloprevolt",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Reported creator collaboration; not evidence of shared AI memory.",
+    "description_sk": "Evidovaná spolupráca tvorcov; nie dôkaz zdieľanej AI pamäti.",
+    "status": "catalogued"
+  },
+  {
+    "id": "wilppuse-only",
+    "work": "Only What I Said",
+    "kind": "fictional-crossover",
+    "participants": [
+      "wilppuse",
+      "Claudia"
+    ],
+    "project_ids": [
+      "wilppuse",
+      "claudia"
+    ],
+    "source_id": "slop-wilppuse",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Directory attributes the film’s lead to Claudia.",
+    "description_sk": "Register pripisuje hlavnú úlohu Claudii.",
+    "status": "catalogued"
+  },
+  {
+    "id": "the-replacement",
+    "work": "The Replacement",
+    "kind": "fictional-crossover",
+    "participants": [
+      "Sara Aurorix",
+      "Claudia"
+    ],
+    "project_ids": [
+      "sara",
+      "claudia"
+    ],
+    "source_id": "sara-replacement",
+    "observed": "2026-12-26",
+    "source_url": null,
+    "description": "Creator film credits a Claudia adaptation.",
+    "description_sk": "Autorské filmové kredity uvádzajú adaptáciu Claudie.",
+    "status": "documented"
+  }
+]

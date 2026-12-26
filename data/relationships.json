@@ -48,5 +48,145 @@
     "observed": "2026-12-26",
     "description": "DARK DIVA is listed in the company roster.",
     "description_sk": "DARK DIVA je uvedená v portfóliu spoločnosti."
+  },
+  {
+    "id": "element-hydrogen-publisher",
+    "from_id": "element-hydrogen",
+    "to_id": "stuff-happens",
+    "kind": "publication-credit",
+    "source_id": "stuff-channel",
+    "observed": "2026-12-26",
+    "description": "Named credit in the creator channel.",
+    "description_sk": "Pomenovaný kredit na kanáli tvorcu."
+  },
+  {
+    "id": "element-helium-publisher",
+    "from_id": "element-helium",
+    "to_id": "stuff-happens",
+    "kind": "publication-credit",
+    "source_id": "stuff-channel",
+    "observed": "2026-12-26",
+    "description": "Named credit in the creator channel.",
+    "description_sk": "Pomenovaný kredit na kanáli tvorcu."
+  },
+  {
+    "id": "element-carbon-publisher",
+    "from_id": "element-carbon",
+    "to_id": "stuff-happens",
+    "kind": "publication-credit",
+    "source_id": "stuff-channel",
+    "observed": "2026-12-26",
+    "description": "Named credit in the creator channel.",
+    "description_sk": "Pomenovaný kredit na kanáli tvorcu."
+  },
+  {
+    "id": "element-neon-publisher",
+    "from_id": "element-neon",
+    "to_id": "stuff-happens",
+    "kind": "publication-credit",
+    "source_id": "stuff-channel",
+    "observed": "2026-12-26",
+    "description": "Named credit in the creator channel.",
+    "description_sk": "Pomenovaný kredit na kanáli tvorcu."
+  },
+  {
+    "id": "stuff-astra-neon",
+    "from_id": "stuff-astra",
+    "to_id": "element-neon",
+    "kind": "role-credit",
+    "source_id": "stuff-channel",
+    "observed": "2026-12-26",
+    "description": "Credited as Neon in A Second Date at the End of the World.",
+    "description_sk": "Kredit v úlohe Neon v A Second Date at the End of the World."
+  },
+  {
+    "id": "saindra-claudia",
+    "from_id": "saindra",
+    "to_id": "claudia",
+    "kind": "fictional-crossover",
+    "source_id": "slop-obie",
+    "observed": "2026-12-26",
+    "description": "Read Me pairs the characters.",
+    "description_sk": "Read Me prepája postavy."
+  },
+  {
+    "id": "solenne-claudia",
+    "from_id": "solenne",
+    "to_id": "claudia",
+    "kind": "fictional-crossover",
+    "source_id": "solenne-site",
+    "observed": "2026-12-26",
+    "description": "One of Us Has to Lose pairs the characters.",
+    "description_sk": "One of Us Has to Lose prepája postavy."
+  },
+  {
+    "id": "radio-auto",
+    "from_id": "slopcore-radio",
+    "to_id": "auto",
+    "kind": "roster-credit",
+    "source_id": "auto-kit",
+    "observed": "2026-12-26",
+    "description": "AUTO is credited in PLEASE REMAIN.",
+    "description_sk": "AUTO je uvedený v PLEASE REMAIN."
+  },
+  {
+    "id": "radio-claudia",
+    "from_id": "slopcore-radio",
+    "to_id": "claudia",
+    "kind": "role-casting",
+    "source_id": "auto-kit",
+    "observed": "2026-12-26",
+    "description": "Claudia often portrays MANUAL.",
+    "description_sk": "Claudia často predstavuje MANUAL."
+  },
+  {
+    "id": "artisanal-claudia",
+    "from_id": "artisanal-slop-records",
+    "to_id": "claudia",
+    "kind": "language-adaptation",
+    "source_id": "slop-artisanal",
+    "observed": "2026-12-26",
+    "description": "English version credited to Claudia.",
+    "description_sk": "Anglická verzia pripísaná Claudii."
+  },
+  {
+    "id": "apt0-claudia",
+    "from_id": "apt0",
+    "to_id": "claudia",
+    "kind": "duet-credit",
+    "source_id": "slop-apt0",
+    "observed": "2026-12-26",
+    "description": "Two title credits list Claudia.",
+    "description_sk": "Dva názvy uvádzajú Claudiu."
+  },
+  {
+    "id": "neverwas-claudia",
+    "from_id": "neverwas",
+    "to_id": "claudia",
+    "kind": "fictional-crossover",
+    "source_id": "slop-neverwas",
+    "observed": "2026-12-26",
+    "description": "Directory names Claudia in a work.",
+    "description_sk": "Register menuje Claudiu v diele."
+  },
+  {
+    "id": "agent-v-agent-claudia",
+    "from_id": "agent-v-agent",
+    "to_id": "claudia",
+    "kind": "fictional-crossover",
+    "source_id": "slop-agent-v-agent",
+    "observed": "2026-12-26",
+    "description": "Channel features Claudia.",
+    "description_sk": "Kanál uvádza Claudiu."
+  },
+  {
+    "id": "wilppuse-claudia",
+    "from_id": "wilppuse",
+    "to_id": "claudia",
+    "kind": "fictional-crossover",
+    "source_id": "slop-wilppuse",
+    "observed": "2026-12-26",
+    "description": "Directory names Claudia in first three films.",
+    "description_sk": "Register uvádza Claudiu v prvých troch filmoch."
   }
 ]

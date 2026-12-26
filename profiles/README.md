@@ -20,6 +20,28 @@ Generated from data/projects.json. Evidence labels are not certifications.
 - [MYBLIN9](myblin9.md) — AI-assisted entertainment studio or label · documented
 - [DARK DIVA](dark-diva.md) — Generative artistic persona · documented
 - [NOIR60](noir60.md) — Generative artistic persona · reported
-- [Stuff Happens — Element-themed works](stuff-happens.md) — Creative project indexed by a third party · catalogued
+- [Stuff Happens — Element-themed works](stuff-happens.md) — Creative project indexed by a third party · documented
 - [Lil Miquela](lil-miquela.md) — Human-mediated virtual performer or avatar · catalogued
 - [Kult Kawaii Studios](kult-kawaii.md) — AI-assisted entertainment studio or label · documented
+- [Hydrogen (Element 1)](element-hydrogen.md) — Generative artistic persona · documented
+- [Helium (Element 2)](element-helium.md) — Generative artistic persona · documented
+- [Carbon (Element 6)](element-carbon.md) — Generative artistic persona · documented
+- [Neon (Element 10)](element-neon.md) — Generative artistic persona · documented
+- [GPT-6.3 Astra (Stuff Happens)](stuff-astra.md) — Generative artistic persona · documented
+- [Artisanal Slop Records](artisanal-slop-records.md) — AI-assisted entertainment studio or label · catalogued
+- [AI Doompop Records](ai-doompop-records.md) — AI-assisted entertainment studio or label · catalogued
+- [LGTM Records](lgtm-records.md) — AI-assisted entertainment studio or label · catalogued
+- [Stale Branch Records](stale-branch-records.md) — AI-assisted entertainment studio or label · catalogued
+- [Slopcore Radio](slopcore-radio.md) — AI-assisted entertainment studio or label · documented
+- [AUTO (Slopcore Radio)](auto.md) — Persona with published production/identity toolkit · documented
+- [Chet G.P. Tee (EzEqEi)](chet.md) — Persona with published production/identity toolkit · documented
+- [Saindra (Obie Fernandez)](saindra.md) — Persona with published production/identity toolkit · documented
+- [Solenne (John Irvine)](solenne.md) — Persona with published production/identity toolkit · documented
+- [Delphine (The Latent Stage)](delphine.md) — Generative artistic persona · catalogued
+- [NMG Neverwas Music Group](neverwas.md) — AI-assisted entertainment studio or label · catalogued
+- [MVC Music Video Channel](mvc.md) — AI-assisted entertainment studio or label · catalogued
+- [APT0](apt0.md) — Creative project indexed by a third party · catalogued
+- [Agent vs Agent](agent-v-agent.md) — Creative project indexed by a third party · catalogued
+- [DotFiles](dotfiles.md) — Creative project indexed by a third party · catalogued
+- [SlopRevolt](sloprevolt.md) — Creative project indexed by a third party · catalogued
+- [wilppuse](wilppuse.md) — Creative project indexed by a third party · catalogued

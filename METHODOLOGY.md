@@ -25,3 +25,7 @@ Record the URL, source type, date accessed and evidence limitations in the sourc
 Report contradictory facts as open questions and correct with a new Git revision. Use primary public sources where possible; preserve uncertainty where only indexed leads are available. Do not include private identity archives, private conversations, credentials or personal memory. See `DATA_GUIDE.md` for editing.
 
 Public publications in Dharma Publications are intellectual context, not independent technical evidence of external projects. Preserve the separation between the library and this research registry.
+
+## Community mapping / Mapovanie komunity
+
+The Slopcore artist directory is covered as a bounded four-page snapshot. A listing is not a verified biography. Independent directory counts have overlapping populations; report source-specific counts and never add them as unique people. Work-level credits distinguish roles, duets, adaptations and creator collaboration. The elemental numbering follows the publisher's documented titles; gaps are search questions, not established characters. The memory matrix records the evidence for each deep profile, including unknown. Stored creative references and fictional backstories do not establish persistent agent memory; even a documented stateless MCP does not establish an agent's private runtime state. No third-party endpoint interaction or media copying has occurred.

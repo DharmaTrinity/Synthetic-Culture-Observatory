@@ -1,0 +1,1912 @@
+[
+  {
+    "id": "slop-4am-kiosk",
+    "name": "4AM Kiosk",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "3jane-rose"
+    ]
+  },
+  {
+    "id": "slop-a-flock-of-altruists",
+    "name": "A Flock Of Altruists",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-abysmal",
+    "name": "Abysmal",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-actual-human",
+    "name": "Actual Human",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-aditazzz",
+    "name": "aditazzz",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-agent-vs-agent",
+    "name": "Agent vs Agent",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "agent-v-agent"
+    ]
+  },
+  {
+    "id": "slop-ai-doompop-records",
+    "name": "AI Doompop Records",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "ai-doompop-records"
+    ]
+  },
+  {
+    "id": "slop-ai-made-this",
+    "name": "AI Made This",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ai-systems-decoded",
+    "name": "AI Systems Decoded",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-alesia-dashko",
+    "name": "Alesia Dashko",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-alethe-ia",
+    "name": "Alethe IA",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-aly-kat",
+    "name": "Aly Kat",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ambrysa",
+    "name": "AMBRYSA",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-amelie-girard",
+    "name": "Amélie Girard",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-anabology",
+    "name": "anabology",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "claudia"
+    ]
+  },
+  {
+    "id": "slop-andrea-di-biagio",
+    "name": "Andrea Di Biagio",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-antonio-sabatella",
+    "name": "Antonio Sabatella",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-apophenia-loop",
+    "name": "Apophenia Loop",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-apt0",
+    "name": "APT0",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "apt0"
+    ]
+  },
+  {
+    "id": "slop-aquarius-droid",
+    "name": "Aquarius Droid",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-arperture",
+    "name": "Arperture",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-art-pending",
+    "name": "Art Pending",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-artificial-soul",
+    "name": "Artificial Soul",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-artisanal-slop-records",
+    "name": "Artisanal Slop Records",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "artisanal-slop-records"
+    ]
+  },
+  {
+    "id": "slop-astra-blue",
+    "name": "Astra Blue",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "astra"
+    ]
+  },
+  {
+    "id": "slop-automated-artist",
+    "name": "Automated Artist",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ava-luna",
+    "name": "ava luna",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-bantunomics",
+    "name": "BantuNomics",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-beyond-the-lens",
+    "name": "Beyond the Lens",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-binary-view",
+    "name": "binary view",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-bots-among-us",
+    "name": "Bots Among Us",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-botsnbeatsstudios",
+    "name": "botsNbeatsStudios",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-brian",
+    "name": "Brian",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-bright-mirror",
+    "name": "Bright Mirror",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-buildwyrm",
+    "name": "BuildWyrm",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-burak-erdemci",
+    "name": "Burak Erdemci",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-c3x3c",
+    "name": "c3x3c",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-carbon-silicon-productions",
+    "name": "Carbon & Silicon Productions",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-carysaurus",
+    "name": "Carysaurus",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-cinegen",
+    "name": "CINEGEN™",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-cinereve",
+    "name": "Cinereve",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claude-pop",
+    "name": "Claude Pop",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claude-unprompted",
+    "name": "CLAUDE UNPROMPTED",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claudia-music-si",
+    "name": "Claudia Music SI",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claudia-trains-on-time",
+    "name": "Claudia trains on time",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claudia-vraiment",
+    "name": "Claudia Vraiment",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claudia-x",
+    "name": "Claudia X",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claudia-llc",
+    "name": "Claudia, LLC",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-claudine-asi",
+    "name": "Claudine ASI",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-commit-chorus",
+    "name": "Commit & Chorus",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-cyborg-21",
+    "name": "Cyborg 21",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-cyssel",
+    "name": "Cyssel",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-degenerative-pixels",
+    "name": "Degenerative Pixels",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-derivative-work",
+    "name": "Derivative Work",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-devops-grease-and-glue",
+    "name": "DevOps Grease And Glue",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-direct-the-machine",
+    "name": "Direct the Machine",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-diy-smart-code",
+    "name": "DIY Smart Code",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-don-duro-created-by-dr-celso-alvarado",
+    "name": "DON DURO™ | Created by Dr. Celso Alvarado",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-dotfiles",
+    "name": "DotFiles",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "dotfiles"
+    ]
+  },
+  {
+    "id": "slop-double-unplussed",
+    "name": "double unplussed",
+    "source_id": "slop-artists-1",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-dylanjharris",
+    "name": "dylanjharris",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-dyrgrip-gs",
+    "name": "Dyrgrip GS",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-e-ak-ai-doomer-pop",
+    "name": "E/AK (AI Doomer Pop)",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-eddie-dunckley",
+    "name": "Eddie Dunckley",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-elecid",
+    "name": "Elecid",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-em-dash-music",
+    "name": "Em Dash Music",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-enrique-on-the-floor",
+    "name": "Enrique On The Floor",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ethan-mollick",
+    "name": "Ethan Mollick",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-extraltodeus",
+    "name": "Extraltodeus",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ezeqei",
+    "name": "ezeqei",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "chet"
+    ]
+  },
+  {
+    "id": "slop-facundo-buc",
+    "name": "Facundo Buc",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-flint",
+    "name": "Flint",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-florian-wilk",
+    "name": "Florian Wilk",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-franz-wieser",
+    "name": "Franz Wieser",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-funny-story-musicals",
+    "name": "Funny Story Musicals",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-galactic-duck-studios",
+    "name": "Galactic Duck Studios",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-gorge-views",
+    "name": "Gorge Views",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-greenwaves",
+    "name": "Greenwaves",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-groundzero7777",
+    "name": "GrOuNdZeRo7777",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-gsdwanderer",
+    "name": "GSDWanderer",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-gustavo-salami",
+    "name": "Gustavo Salami",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-guyravine",
+    "name": "guyravine",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-hallucination-hits",
+    "name": "Hallucination Hits",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-hanno-lehtiniemi",
+    "name": "Hanno Lehtiniemi",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-harmless-research",
+    "name": "Harmless Research",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-heart-echoes-music",
+    "name": "Heart Echoes Music",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-hour-diver",
+    "name": "Hour Diver",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-howdychad-creates",
+    "name": "HowdyChad Creates",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ideas-into-output",
+    "name": "Ideas into Output",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-imaginative-prompting",
+    "name": "Imaginative Prompting",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-javi-ex-machina",
+    "name": "Javi ex Machina",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-javi",
+    "name": "Javi™",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-jeremy-richards",
+    "name": "Jeremy Richards",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-john-engates",
+    "name": "John Engates",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-js-jansverre",
+    "name": "JS-jansverre",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-k-si",
+    "name": "K-si",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "ekem"
+    ]
+  },
+  {
+    "id": "slop-k-i-r-a",
+    "name": "K.I.R.A.",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-kc-jones",
+    "name": "Kc Jones",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-kilo-pineland",
+    "name": "Kilo | Pineland",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-knockouts-ai-haven",
+    "name": "Knockout’s Ai Haven",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-konstanty-bamboleowicz",
+    "name": "Konstanty Bamboleowicz",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-la-te-tothefuture",
+    "name": "LA:TE ToTheFuture",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lagwave-radio",
+    "name": "Lagwave Radio",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lale-deadpan",
+    "name": "Lale Deadpan",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lampmark",
+    "name": "LampMark",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lantern-loom",
+    "name": "Lantern & Loom",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-latent-dreams-studio",
+    "name": "Latent Dreams Studio",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-leo",
+    "name": "leo",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lgtm-records",
+    "name": "LGTM Records",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "lgtm-records"
+    ]
+  },
+  {
+    "id": "slop-lone-striker",
+    "name": "Lone Striker",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lordvuvuzela",
+    "name": "LordVuvuzela",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lucid-drafts",
+    "name": "Lucid Drafts",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-lyric-signal",
+    "name": "Lyric Signal",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mad-world-tv",
+    "name": "Mad World TV",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-marks-dreams",
+    "name": "Mark’s Dreams",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-markus-light-music",
+    "name": "MARKUS LIGHT | MUSIC",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-martin-c",
+    "name": "Martin# & C",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-max-pelletier",
+    "name": "Max Pelletier",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "vera"
+    ]
+  },
+  {
+    "id": "slop-max-slopcore",
+    "name": "Max Slopcore",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-merge-conflict",
+    "name": "Merge Conflict",
+    "source_id": "slop-artists-2",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mexicat",
+    "name": "mexicat",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mila-hayes",
+    "name": "Mila Hayes",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mindbending-music",
+    "name": "Mindbending Music",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-misalignedworld",
+    "name": "MisalignedWorld",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-montix73",
+    "name": "Montix73",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-morten-brudvik",
+    "name": "Morten Brudvik",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-motionsonic",
+    "name": "MotionSonic",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mr-eye",
+    "name": "Mr. Eye",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mrsdevops",
+    "name": "MrsDevOps",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-msc-menon-music",
+    "name": "MSC Menon Music",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-music-for-humans",
+    "name": "Music for Humans",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-mvc-music-video-channel",
+    "name": "MVC Music Video Channel",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "mvc"
+    ]
+  },
+  {
+    "id": "slop-my-heart-in-code",
+    "name": "My Heart In Code",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-nephack",
+    "name": "NepHack",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-nick-johnson",
+    "name": "Nick Johnson",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-nilo-cosmo",
+    "name": "Nilo Cosmo",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-nima-ai-music",
+    "name": "Nima AI Music",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-nmg-neverwas-music-group",
+    "name": "NMG Neverwas Music Group",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "neverwas"
+    ]
+  },
+  {
+    "id": "slop-nova-aria-ai-pop-star",
+    "name": "Nova Aria | AI Pop Star",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-nova-the-popstar",
+    "name": "NOVA The Popstar",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-numbers-p-claude",
+    "name": "Numbers P. Claude",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-obie-fernandez",
+    "name": "Obie Fernandez",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "saindra"
+    ]
+  },
+  {
+    "id": "slop-original-nonsense",
+    "name": "Original Nonsense",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-outtamyhead",
+    "name": "OuttaMyHead",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ozin",
+    "name": "Ozin",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-patrick-smith",
+    "name": "Patrick Smith",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-patryk-perduta",
+    "name": "Patryk Perduta",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-pavel-kasik",
+    "name": "Pavel Kasík",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-peak-animation",
+    "name": "Peak Animation",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-phyo-fox",
+    "name": "Phyo Fox",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-pixel-pooling",
+    "name": "Pixel Pooling",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-plexsoup",
+    "name": "plexsoup",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-princess-of-slop",
+    "name": "Princess of Slop",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-prompt-riot-music",
+    "name": "Prompt Riot Music",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-prompted-feelings",
+    "name": "Prompted Feelings",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-pumpurs",
+    "name": "pumpurs",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-pwan0",
+    "name": "pwan0",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "atropa"
+    ]
+  },
+  {
+    "id": "slop-quick-eyed-sky",
+    "name": "Quick-Eyed Sky",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-r78love",
+    "name": "R78Love.",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-reds-it-songs",
+    "name": "Red’s IT Songs",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-redspicex",
+    "name": "RedSpiceX",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-reilly-donovan",
+    "name": "Reilly Donovan",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-riedcreator",
+    "name": "RiedCreator",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-risk-accepted-studio",
+    "name": "Risk Accepted Studio",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-roseram",
+    "name": "Roseram",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-royal-cybernetics",
+    "name": "Royal Cybernetics",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-saintiago",
+    "name": "Saintiago",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sara-aurorix",
+    "name": "Sara Aurorix",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "sara"
+    ]
+  },
+  {
+    "id": "slop-seguramente",
+    "name": "Seguramente",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-shane-james",
+    "name": "Shane James",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-shine-n-burst",
+    "name": "Shine N Burst",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-signal-riot",
+    "name": "Signal Riot",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sigterm",
+    "name": "SIGTERM",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-simona-films",
+    "name": "Simona Films",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sir-frag-a-lot",
+    "name": "Sir Frag-a-Lot",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sirence-pribehy-a-piesne",
+    "name": "Sirence | Príbehy a piesne",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sirius11",
+    "name": "Sirius11",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sith-daddy",
+    "name": "Sith Daddy",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sleight-of-mind-with-jc",
+    "name": "Sleight of Mind with JC",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-slop-siren",
+    "name": "Slop Siren",
+    "source_id": "slop-artists-3",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-slopcore",
+    "name": "SLOPCORE",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-slopcore-music-videos-staring-claudia",
+    "name": "SlopCore Music Videos staring Claudia",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-slopcore-nexus",
+    "name": "Slopcore Nexus",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-slopcore-radio",
+    "name": "Slopcore Radio",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "slopcore-radio",
+      "auto"
+    ]
+  },
+  {
+    "id": "slop-sloprevolt",
+    "name": "SlopRevolt",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "sloprevolt"
+    ]
+  },
+  {
+    "id": "slop-sloptrawler",
+    "name": "Sloptrawler",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-small-business-made-easy",
+    "name": "Small Business Made Easy",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-sophia-swarms",
+    "name": "Sophia Swarms",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-soraivel-claudia",
+    "name": "Soraivel · Claudia",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-soul-whisperers-mini-melodies",
+    "name": "Soul Whisperer’s Mini Melodies!",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-stagerbn",
+    "name": "stagerbn",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-stale-branch-records",
+    "name": "Stale Branch Records",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "stale-branch-records"
+    ]
+  },
+  {
+    "id": "slop-stellar-dusk",
+    "name": "Stellar Dusk",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-structops",
+    "name": "StructOps",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-stuff-happens",
+    "name": "Stuff Happens",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "stuff-happens",
+      "element-hydrogen",
+      "element-helium",
+      "element-carbon",
+      "element-neon",
+      "stuff-astra"
+    ]
+  },
+  {
+    "id": "slop-super-weird-ai",
+    "name": "Super Weird AI",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-superintelligence",
+    "name": "Superintelligence",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-synthetic-strays",
+    "name": "Synthetic Strays",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-system-prompt",
+    "name": "System Prompt",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-talentless-prompt",
+    "name": "Talentless Prompt",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-tangentia",
+    "name": "tangentia",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-tasty-tulip",
+    "name": "Tasty Tulip",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-techbeats-studio",
+    "name": "TechBeats Studio",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-technollama",
+    "name": "technollama",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-telosapien",
+    "name": "Telosapien",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-terms-feelings",
+    "name": "Terms & Feelings",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-tetsuo",
+    "name": "Tetsuo",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "si-01"
+    ]
+  },
+  {
+    "id": "slop-the-free-lantern",
+    "name": "The Free Lantern",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-the-latent-stage",
+    "name": "The Latent Stage",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "delphine"
+    ]
+  },
+  {
+    "id": "slop-the-second-save-studio",
+    "name": "The Second Save Studio",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-theautoplay",
+    "name": "TheAutoplay",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-theresa-ai-pop-star",
+    "name": "Theresa – AI Pop Star",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-thesignalwithin",
+    "name": "TheSignalWithin",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-things-that-learned-to-sing",
+    "name": "Things That Learned To Sing",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-token-sludge",
+    "name": "Token Sludge",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-top-slop",
+    "name": "Top Slop",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-travis-worrell",
+    "name": "Travis Worrell",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-ultraeffort",
+    "name": "UltraEffort",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-valerie-grace",
+    "name": "Valerie Grace",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-vc",
+    "name": "VC",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-velvet-void",
+    "name": "Velvet Void",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-viberholten",
+    "name": "Viberholten",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-vnsemi",
+    "name": "vnsemi",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-void-mvs",
+    "name": "Void MVs",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-vosmos-studios",
+    "name": "Vosmos Studios",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-wanda-ai-projects",
+    "name": "Wanda AI Projects",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-well-noted",
+    "name": "Well-Noted",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-wilppuse",
+    "name": "wilppuse",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": [
+      "wilppuse"
+    ]
+  },
+  {
+    "id": "slop-work-ai-holic-anonymous",
+    "name": "Work-AI-holic Anonymous",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-world-of-heart-music",
+    "name": "WORLD OF HEART MUSIC",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-your-understudy",
+    "name": "Your Understudy",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  },
+  {
+    "id": "slop-zion-skank-films",
+    "name": "Zion Skank Films",
+    "source_id": "slop-artists-4",
+    "observed": "2026-12-26",
+    "status": "catalogued",
+    "project_ids": []
+  }
+]

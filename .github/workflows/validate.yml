@@ -17,5 +17,5 @@ jobs:
           persist-credentials: false
       - run: python3 tools/check.py
       - run: python3 tools/build.py
-      - run: git diff --exit-code -- index.html profiles RESEARCH.md COMPARISON.md
-      - run: test -z "$(git status --porcelain -- index.html profiles RESEARCH.md COMPARISON.md)"
+      - run: git diff --exit-code -- index.html profiles RESEARCH.md COMPARISON.md SLOPCORE.md MEMORY.md
+      - run: test -z "$(git status --porcelain -- index.html profiles RESEARCH.md COMPARISON.md SLOPCORE.md MEMORY.md)"

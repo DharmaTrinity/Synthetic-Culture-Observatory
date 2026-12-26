@@ -87,3 +87,59 @@ for r in technical:
  dual(r,['en','sk'])
 print('OK:',len(technical),'technical observations (no runtime tests)')
 print('OK:',len(projects),'projects;',len(sources),'sources;',sum(len(p['claims']) for p in projects.values()),'claims;',len(relationships),'relationships;',len(timeline),'events;',len(questions),'research questions')
+
+# Slopcore community data is a separate evidence layer. Every cross-reference
+# must resolve to a public source or a researched project; unknown is explicit.
+creators=index(read('community_creators.json'))
+snapshots=index(read('directory_snapshots.json'))
+elements=index(read('elements.json'))
+publishers=index(read('publishers.json'))
+crossovers=index(read('crossovers.json'))
+memory=read('memory_mechanisms.json')
+for c in creators.values():
+ dual(c,['name'])
+ assert c['status']=='catalogued' and c['source_id'] in sources
+ dated(c['observed'])
+ assert isinstance(c['project_ids'],list) and len(set(c['project_ids']))==len(c['project_ids']) and set(c['project_ids'])<=projects.keys()
+for s in snapshots.values():
+ refs(s['source_ids'],sources); dated(s['observed'])
+ if s['as_of'] is not None: dated(s['as_of'])
+ dual(s,['limits'])
+ assert s['metrics'] and all(valid_id(x.replace('_','-')) and type(v)==int and v>=0 for x,v in s['metrics'].items())
+directory=snapshots['slopcore-four-pages']
+assert len(creators)==directory['metrics']['artist_entries']
+assert len(directory['source_ids'])==directory['metrics']['pages']
+assert all(c['source_id'] in directory['source_ids'] for c in creators.values())
+from collections import Counter
+assert Counter(c['source_id'] for c in creators.values())=={'slop-artists-1':60,'slop-artists-2':60,'slop-artists-3':60,'slop-artists-4':52}
+assert len({r['number'] for r in elements.values()})==len(elements)
+for e in elements.values():
+ dated(e['observed']);dual(e,['name'])
+ assert type(e['number'])==int and 1<=e['number']<=118 and e['source_id'] in sources and e['publisher_id'] in projects and e['runtime_memory']=='unknown'
+ assert e['status'] in {'documented','open'}
+ if e['status']=='documented':
+  assert e['project_id'] in projects and e['source_id'] in projects[e['project_id']]['source_ids']
+  assert nonempty(e['work']) and nonempty(e['model_credit']) and https(e['work_url'])
+ else:
+  assert all(e[k] is None for k in ['project_id','model_credit','work','work_url'])
+for p in publishers.values():
+ refs(p['project_ids'],projects);refs(p['source_ids'],sources)
+ dated(p['observed']);dual(p,['name','limits'])
+ assert valid_id(p['kind'])
+ assert isinstance(p['roster'],list) and len(set(p['roster']))==len(p['roster']) and all(nonempty(x) for x in p['roster'])
+for r in crossovers.values():
+ refs(r['project_ids'],projects);dated(r['observed']);dual(r,['work','description','description_sk'])
+ assert r['source_id'] in sources and r['status'] in evidence and valid_id(r['kind'])
+ assert len(r['participants'])>=2 and len(set(r['participants']))==len(r['participants']) and all(nonempty(x) for x in r['participants'])
+ assert r['source_url'] is None or https(r['source_url'])
+ if r['status']=='documented':assert sources[r['source_id']]['kind']=='primary'
+assert len(memory)==len(projects) and {r['project_id'] for r in memory}==projects.keys()
+for r in memory:
+ refs(r['source_ids'],sources)
+ assert set(r['source_ids'])<=set(projects[r['project_id']]['source_ids'])
+ assert r['evidence'] in evidence|{'unknown'} and valid_id(r['mechanism']) and valid_id(r['scope'])
+ assert r['independent_test'] is False and r['persistence_verified'] is False
+ if r['evidence']=='unknown':assert r['mechanism']==r['scope']=='unknown'
+ if r['evidence']=='documented':assert any(sources[s]['kind']=='primary' for s in r['source_ids'])
+ dual(r,['en','sk'])
+print('OK:',len(creators),'directory entries;',len(publishers),'publisher/creator profiles;',len(crossovers),'work crossovers;',len(elements),'element positions;',len(memory),'memory assessments')

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "slopcore-four-pages",
+    "source_ids": [
+      "slop-artists-1",
+      "slop-artists-2",
+      "slop-artists-3",
+      "slop-artists-4"
+    ],
+    "observed": "2026-12-26",
+    "as_of": "2026-12-26",
+    "metrics": {
+      "artist_entries": 232,
+      "pages": 4
+    },
+    "limits": "All listed names on four directory pages, not an exhaustive census of the scene or unique identities."
+  },
+  {
+    "id": "locker-makers-snapshot",
+    "source_ids": [
+      "locker-makers"
+    ],
+    "observed": "2026-12-26",
+    "as_of": null,
+    "metrics": {
+      "makers": 130,
+      "lockers": 209
+    },
+    "limits": "Source-reported directory counts, overlap with Slopcore not deduplicated."
+  },
+  {
+    "id": "locker-permissions-snapshot",
+    "source_ids": [
+      "locker-permissions"
+    ],
+    "observed": "2026-12-26",
+    "as_of": "2026-12-22",
+    "metrics": {
+      "records": 225,
+      "creator_terms": 8,
+      "base_character_only": 84,
+      "restrictions": 7,
+      "ask_maker": 126
+    },
+    "limits": "Source-reported records, not licenses granted by this register."
+  },
+  {
+    "id": "locker-films-snapshot",
+    "source_ids": [
+      "locker-films"
+    ],
+    "observed": "2026-12-26",
+    "as_of": null,
+    "metrics": {
+      "titles": 979,
+      "with_locker": 888,
+      "without_locker": 91
+    },
+    "limits": "Source-reported title count; no films copied."
+  },
+  {
+    "id": "aiciety-video-snapshot",
+    "source_ids": [
+      "slop-aiciety"
+    ],
+    "observed": "2026-12-26",
+    "as_of": "2026-12-22",
+    "metrics": {
+      "videos_more_than": 1000
+    },
+    "limits": "Publisher-reported lower bound, same publisher as slopcore.info. Not independently counted."
+  }
+]

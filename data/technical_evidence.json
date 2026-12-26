@@ -74,9 +74,9 @@
   {
     "project_id": "botto",
     "dimension": "continuity-mechanism",
-    "en": "The creative-engine description refers to retrieval from system memory.",
-    "sk": "Opis tvorivého enginu odkazuje na získavanie údajov zo systémovej pamäti.",
-    "source_id": "botto-engine",
+    "en": "Documented vector-based archive and automated ingestion pipeline.",
+    "sk": "Dokumentovaný vektorový archív a automatizovaný príjem vybraných dát.",
+    "source_id": "botto-memory",
     "evidence": "documented"
   },
   {
@@ -102,5 +102,53 @@
     "sk": "Oficiálne profily členiek odkazujú na chat s postavami.",
     "source_id": "dark-diva",
     "evidence": "documented"
+  },
+  {
+    "project_id": "auto",
+    "dimension": "identity-resources",
+    "source_id": "auto-kit",
+    "evidence": "documented",
+    "en": "Versioned canon, fictional backstory and production guidance.",
+    "sk": "Verzovaný kánon, fikčný príbeh a produkčné pokyny."
+  },
+  {
+    "project_id": "chet",
+    "dimension": "identity-resources",
+    "source_id": "chet-kit",
+    "evidence": "documented",
+    "en": "Creator terms identify character and reference kit.",
+    "sk": "Autorské podmienky identifikujú postavu a referenčný kit."
+  },
+  {
+    "project_id": "solenne",
+    "dimension": "identity-resources",
+    "source_id": "solenne-site",
+    "evidence": "documented",
+    "en": "Public character, view references, creator kit and voice section.",
+    "sk": "Verejná postava, referenčné pohľady, tvorivý kit a hlasová sekcia."
+  },
+  {
+    "project_id": "solenne",
+    "dimension": "continuity-mechanism",
+    "source_id": "solenne-site",
+    "evidence": "documented",
+    "en": "Scene continuity using consistent image references; not episodic memory.",
+    "sk": "Nadväznosť scén pomocou konzistentných obrazových referencií; nie epizodická pamäť."
+  },
+  {
+    "project_id": "saindra",
+    "dimension": "identity-resources",
+    "source_id": "saindra-site",
+    "evidence": "documented",
+    "en": "Public character gallery and documented creative catalogue.",
+    "sk": "Verejná galéria postavy a dokumentovaný tvorivý katalóg."
+  },
+  {
+    "project_id": "saindra",
+    "dimension": "data-interface",
+    "source_id": "saindra-agents",
+    "evidence": "documented",
+    "en": "Stateless read-only MCP, ZIP skill, llms.txt and JSON API described.",
+    "sk": "Opísané bezstavové read-only MCP, ZIP skill, llms.txt a JSON API."
   }
 ]

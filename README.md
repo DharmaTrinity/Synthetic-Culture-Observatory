@@ -8,6 +8,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Explore / Preskúmaj
 
+- [Slopcore community map / Mapa komunity Slopcore](SLOPCORE.md) · [Memory and continuity / Pamäť a kontinuita](MEMORY.md)
 - [Bilingual Markdown profiles / Dvojjazyčné profily](profiles/README.md)
 - [Project registry (JSON)](data/projects.json) · [Sources](data/sources.json)
 - [Comparative categories](data/categories.json) · [Relationships](data/relationships.json) · [Timeline](data/timeline.json)

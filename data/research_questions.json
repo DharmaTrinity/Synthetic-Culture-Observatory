@@ -2,14 +2,17 @@
   {
     "id": "helium-carbon",
     "project_ids": [
-      "stuff-happens"
+      "stuff-happens",
+      "element-helium",
+      "element-carbon"
     ],
-    "status": "open",
+    "status": "resolved",
     "source_ids": [
-      "stuff-index"
+      "stuff-index",
+      "stuff-channel"
     ],
-    "en": "Locate a primary creator page and establish whether Helium and Carbon belong to the same project; do not infer a complete roster.",
-    "sk": "Nájsť primárnu stránku tvorcu a overiť, či Helium a Carbon patria k rovnakému projektu; nepredpokladať úplnosť rosteru."
+    "en": "Resolved: the public creator catalogue credits Helium as Element Two and Carbon as Element Six; the full numbered roster is still unknown.",
+    "sk": "Vyriešené: verejný katalóg tvorcu uvádza Helium ako element 2 a Carbon ako element 6; kompletná číslovaná zostava zostáva neznáma."
   },
   {
     "id": "interface-tests",
@@ -88,5 +91,40 @@
     ],
     "en": "Map additional labels, fictional rosters and creative communities across regions.",
     "sk": "Mapovať ďalšie vydavateľstvá, fikčné zostavy a kreatívne komunity v rôznych regiónoch."
+  },
+  {
+    "id": "element-number-gaps",
+    "project_ids": [
+      "stuff-happens"
+    ],
+    "source_ids": [
+      "stuff-channel"
+    ],
+    "status": "open",
+    "en": "Find creator credits for other numbered elements, if they exist; distinguish official model names from creative aliases and verify continuity separately.",
+    "sk": "Nájsť autorské kredity ďalších číslovaných elementov, ak existujú; odlíšiť oficiálne názvy modelov od tvorivých aliasov a kontinuitu overovať zvlášť."
+  },
+  {
+    "id": "individual-memory-architecture",
+    "project_ids": [
+      "element-helium",
+      "element-carbon",
+      "element-neon",
+      "element-hydrogen",
+      "delphine",
+      "auto",
+      "saindra",
+      "solenne"
+    ],
+    "source_ids": [
+      "stuff-channel",
+      "slop-latent-stage",
+      "auto-kit",
+      "saindra-site",
+      "solenne-site"
+    ],
+    "status": "open",
+    "en": "Look for creator-confirmed persistence, retrieval, model/session boundaries, write permissions and export procedures. Never infer from title or fictional dialogue.",
+    "sk": "Hľadať autorsky potvrdenú perzistenciu, vyhľadávanie, hranice modelu/relácie, oprávnenia zápisu a export. Nevyvodzovať z názvu ani fikčného dialógu."
   }
 ]
