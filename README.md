@@ -8,7 +8,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Explore / Preskúmaj
 
-- [Versioned research reports / Samostatné výskumné štúdie](research/README.md) · R03–R07 (five public studies / päť verejných štúdií)
+- [Versioned research reports / Samostatné výskumné štúdie](research/README.md) · R03–R08 (six public studies / šesť verejných štúdií)
 
 [Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site) · [Unified public JSON index / Spoločný verejný JSON index](https://github.com/luraevim/Dharma-Publications/blob/main/portal/public-index.json)
 
