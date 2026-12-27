@@ -7,5 +7,6 @@ Nezávislé verzované verejné výskumné štúdie. [Observatory](../README.md)
 | Study / Štúdia | Edition / Vydanie | Formats / Formáty |
 |---|---|---|
 | R03 · From Slop to Culture / Od slopu ku kultúre | v1.0 · 2026-12-27 · exploratory / exploračná | [EN PDF](r03-from-slop-to-culture/v1.0/en.pdf) · [EN Markdown](r03-from-slop-to-culture/v1.0/en.md) · [SK PDF](r03-from-slop-to-culture/v1.0/sk.pdf) · [SK Markdown](r03-from-slop-to-culture/v1.0/sk.md) · [Methods & data / Metóda a dáta](r03-from-slop-to-culture/v1.0/README.md) |
+| R06 · The Architecture of Digital Memory / Architektúra digitálnej pamäti | v1.0 · 2026-12-27 · exploratory evidence audit / exploračný audit dôkazov | [EN PDF](r06-digital-memory/v1.0/en.pdf) · [EN Markdown](r06-digital-memory/v1.0/en.md) · [SK PDF](r06-digital-memory/v1.0/sk.pdf) · [SK Markdown](r06-digital-memory/v1.0/sk.md) · [Methods & data / Metóda a dáta](r06-digital-memory/v1.0/README.md) |
 
 Research numbers identify studies; numbering is not a claim that every earlier number has been publicly released. / Čísla identifikujú štúdie; neznamenajú, že všetky predchádzajúce čísla boli verejne vydané.

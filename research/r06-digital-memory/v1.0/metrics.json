@@ -1,0 +1,143 @@
+{
+  "input_sha256": {
+    "memory_mechanisms.json": "fa12421ec7ea10dbf176854ac87c6eb7c5189a95b984f5fdbcb1a176357d4d08",
+    "projects.json": "3876f65fcc7343275d446452a4b5219ab8ea43a10923e6ab43e35bed356ae30e",
+    "technical_evidence.json": "d7e92b8fe6937e83615a42c594fb5daa5da8985ac23ec895ecf19c380c0a5e78",
+    "sources.json": "16003a851a600edb6febfb6bcdb4364ce6a4b8e96a39b3331c96f1e3a986f392"
+  },
+  "profile_count": 49,
+  "source_registry_entries": 127,
+  "evidence": {
+    "catalogued": 4,
+    "documented": 15,
+    "reported": 2,
+    "unknown": 28
+  },
+  "scope": {
+    "character-knowledge": 1,
+    "course-context": 1,
+    "documented-retrieval-system": 1,
+    "fictional-theme": 2,
+    "historical-archive": 1,
+    "identity-reference": 11,
+    "production-provenance": 1,
+    "research-run": 2,
+    "shared-production-context": 1,
+    "unknown": 28
+  },
+  "mechanisms": {
+    "external-canon-and-notes": 2,
+    "external-character-references": 3,
+    "historical-course-records": 1,
+    "human-mediated-shared-notes": 1,
+    "memory-as-artistic-theme": 2,
+    "persistent-computation-state": 1,
+    "prepared-knowledge-base": 1,
+    "public-visual-archive": 2,
+    "recorded-testimony-retrieval": 1,
+    "reported-character-kit": 1,
+    "reported-production-record": 1,
+    "unknown": 28,
+    "vector-archive-and-ingestion": 1,
+    "versioned-character-kit": 2,
+    "visual-reference-continuity": 1,
+    "workflow-state-and-research-artifacts": 1
+  },
+  "scope_by_evidence": {
+    "character-knowledge": {
+      "reported": 1
+    },
+    "course-context": {
+      "documented": 1
+    },
+    "documented-retrieval-system": {
+      "documented": 1
+    },
+    "fictional-theme": {
+      "catalogued": 2
+    },
+    "historical-archive": {
+      "documented": 1
+    },
+    "identity-reference": {
+      "catalogued": 1,
+      "documented": 10
+    },
+    "production-provenance": {
+      "catalogued": 1
+    },
+    "research-run": {
+      "documented": 2
+    },
+    "shared-production-context": {
+      "reported": 1
+    },
+    "unknown": {
+      "unknown": 28
+    }
+  },
+  "category_by_evidence": {
+    "agentic-art-system": {
+      "documented": 1
+    },
+    "ai-entertainment-studio": {
+      "unknown": 9
+    },
+    "civic-political-ai-experiment": {
+      "unknown": 1
+    },
+    "educational-assistant": {
+      "documented": 1
+    },
+    "generative-persona": {
+      "catalogued": 2,
+      "documented": 2,
+      "unknown": 9
+    },
+    "historical-reconstruction": {
+      "reported": 1
+    },
+    "identity-toolkit": {
+      "documented": 8
+    },
+    "indexed-creative-project": {
+      "catalogued": 2,
+      "unknown": 4
+    },
+    "interactive-ai-performer": {
+      "unknown": 1
+    },
+    "interactive-testimony-archive": {
+      "documented": 1
+    },
+    "multi-agent-workflow": {
+      "reported": 1
+    },
+    "scientific-research-agent": {
+      "documented": 2
+    },
+    "virtual-performer": {
+      "unknown": 3
+    },
+    "voicebank-culture": {
+      "unknown": 1
+    }
+  },
+  "persistence_verified": 0,
+  "independent_test": 0,
+  "non_unknown_non_fictional_scopes": 19,
+  "documented_identity_toolkit_profiles": 8,
+  "identity_toolkit_profiles": 8,
+  "continuity_technical_rows": 4,
+  "continuity_technical_distinct_projects": 4,
+  "continuity_technical_evidence": {
+    "documented": 3,
+    "reported": 1
+  },
+  "continuity_technical_scopes": {
+    "documented-retrieval-system": 1,
+    "identity-reference": 1,
+    "research-run": 1,
+    "shared-production-context": 1
+  }
+}
