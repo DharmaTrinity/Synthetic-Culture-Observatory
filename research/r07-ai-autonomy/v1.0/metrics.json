@@ -1,0 +1,102 @@
+{
+  "input_sha256": {
+    "technical_evidence.json": "d7e92b8fe6937e83615a42c594fb5daa5da8985ac23ec895ecf19c380c0a5e78",
+    "projects.json": "3876f65fcc7343275d446452a4b5219ab8ea43a10923e6ab43e35bed356ae30e",
+    "memory_mechanisms.json": "fa12421ec7ea10dbf176854ac87c6eb7c5189a95b984f5fdbcb1a176357d4d08",
+    "sources.json": "16003a851a600edb6febfb6bcdb4364ce6a4b8e96a39b3331c96f1e3a986f392"
+  },
+  "profiles": 49,
+  "technical_records": 28,
+  "projects_with_technical_records": 18,
+  "projects_without_technical_records": 31,
+  "distinct_source_ids": 23,
+  "distinct_sources_by_kind": {
+    "primary": 23
+  },
+  "evidence": {
+    "documented": 25,
+    "reported": 3
+  },
+  "dimension_counts": {
+    "action-interface": 2,
+    "continuity-mechanism": 4,
+    "data-interface": 6,
+    "decision-governance": 5,
+    "identity-resources": 8,
+    "interaction-link": 3
+  },
+  "dimension_by_evidence": {
+    "action-interface": {
+      "documented": 2
+    },
+    "continuity-mechanism": {
+      "documented": 3,
+      "reported": 1
+    },
+    "data-interface": {
+      "documented": 6
+    },
+    "decision-governance": {
+      "documented": 4,
+      "reported": 1
+    },
+    "identity-resources": {
+      "documented": 8
+    },
+    "interaction-link": {
+      "documented": 2,
+      "reported": 1
+    }
+  },
+  "dimensions_per_covered_project": {
+    "1": 8,
+    "2": 10
+  },
+  "dimension_cooccurrence": {
+    "action-interface + continuity-mechanism": 0,
+    "action-interface + data-interface": 1,
+    "action-interface + decision-governance": 0,
+    "action-interface + identity-resources": 0,
+    "action-interface + interaction-link": 0,
+    "continuity-mechanism + data-interface": 0,
+    "continuity-mechanism + decision-governance": 3,
+    "continuity-mechanism + identity-resources": 1,
+    "continuity-mechanism + interaction-link": 0,
+    "data-interface + decision-governance": 1,
+    "data-interface + identity-resources": 4,
+    "data-interface + interaction-link": 0,
+    "decision-governance + identity-resources": 0,
+    "decision-governance + interaction-link": 0,
+    "identity-resources + interaction-link": 0
+  },
+  "covered_projects_by_category": {
+    "agentic-art-system": 1,
+    "civic-political-ai-experiment": 1,
+    "educational-assistant": 1,
+    "generative-persona": 1,
+    "historical-reconstruction": 1,
+    "identity-toolkit": 8,
+    "interactive-ai-performer": 1,
+    "interactive-testimony-archive": 1,
+    "multi-agent-workflow": 1,
+    "scientific-research-agent": 2
+  },
+  "memory_evidence_in_covered_projects": {
+    "documented": 13,
+    "reported": 2,
+    "unknown": 3
+  },
+  "memory_independent_tests_in_covered_projects": 0,
+  "memory_persistence_verified_in_covered_projects": 0,
+  "action_interface_projects": [
+    "futurehouse-robin",
+    "neuro-sama"
+  ],
+  "decision_governance_projects": [
+    "botto",
+    "dimensions-in-testimony",
+    "ekem",
+    "google-coscientist",
+    "jill-watson"
+  ]
+}

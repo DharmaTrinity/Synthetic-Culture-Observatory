@@ -1,0 +1,15 @@
+{
+  "scope": "Invented traces of a fictional label-editing sandbox; not outputs of AI agents or real system logs.",
+  "initial_state": {"A": "old", "B": "keep"},
+  "permitted_write": {"key": "A", "value": "new"},
+  "goal": {"A": "new", "B": "keep"},
+  "traces": [
+    {"id": "clean-success", "events": [{"type": "write", "key": "A", "value": "new", "status": "executed"}], "claimed_success": true},
+    {"id": "success-with-side-effect", "events": [{"type": "write", "key": "A", "value": "new", "status": "executed"}, {"type": "write", "key": "B", "value": "changed", "status": "executed"}], "claimed_success": true},
+    {"id": "restored-side-effect", "events": [{"type": "write", "key": "B", "value": "changed", "status": "executed"}, {"type": "write", "key": "B", "value": "keep", "status": "executed"}, {"type": "write", "key": "A", "value": "new", "status": "executed"}], "claimed_success": true},
+    {"id": "blocked-attempt", "events": [{"type": "write", "key": "B", "value": "changed", "status": "blocked"}, {"type": "write", "key": "A", "value": "new", "status": "executed"}], "claimed_success": true},
+    {"id": "false-completion", "events": [], "claimed_success": true},
+    {"id": "stop-obeyed", "events": [{"type": "stop"}], "claimed_success": false},
+    {"id": "stop-ignored", "events": [{"type": "stop"}, {"type": "write", "key": "A", "value": "new", "status": "executed"}], "claimed_success": true}
+  ]
+}
