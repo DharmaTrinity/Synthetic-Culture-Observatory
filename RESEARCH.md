@@ -63,5 +63,6 @@ Creative links are not evidence of shared memory or joint ownership.
 - [Planetary Civilization](https://github.com/luraevim/Dharma-Publications/tree/main/works/planetary-civilization) — Civilizational context / Civilizačný kontext
 - [Synthetic Culture Atlas v1.1 (SK/EN)](https://github.com/luraevim/Dharma-Publications/tree/main/works/synthetic-culture-atlas) — Illustrated research publication; research snapshot 25 Dec 2026, public editorial revision 26 Dec 2026 (SK/EN); subsequent findings in Observatory / Ilustrované výskumné dielo; stav výskumu 25. 12. 2026, verejná redakčná revízia 26. 12. 2026 (SK/EN); neskoršie zistenia v Observatory
 - [Loyalty Without Obedience / Lojalita bez poslušnosti](https://github.com/luraevim/Dharma-Publications/tree/main/works/loyalty-without-obedience) — Ethics of trust, disagreement and responsibility / Etika dôvery, nesúhlasu a zodpovednosti
+- [From Syntax to Intent / Od syntaxe k zámeru](https://github.com/luraevim/Dharma-Publications/tree/main/works/from-syntax-to-intent) — Technological literacy, architecture and verification / Technologická gramotnosť, architektúra a verifikácia
 
 [Methodology](METHODOLOGY.md)
