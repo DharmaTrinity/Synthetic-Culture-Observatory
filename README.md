@@ -8,7 +8,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Explore / Preskúmaj
 
-[Public DharmaTrinity portal / Verejné portfólio DharmaTrinity](https://dharmatrinity.lonesorbet512.chatgpt.site)
+[Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site)
 
 - [Slopcore community map / Mapa komunity Slopcore](SLOPCORE.md) · [Memory and continuity / Pamäť a kontinuita](MEMORY.md)
 - [Cultural infrastructure, manifestos and work-level sample / Kultúrna infraštruktúra, manifesty a vzorka diel](INFRASTRUCTURE.md)
