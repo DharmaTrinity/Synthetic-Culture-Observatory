@@ -1,0 +1,206 @@
+{
+  "input_sha256": {
+    "projects.json": "3876f65fcc7343275d446452a4b5219ab8ea43a10923e6ab43e35bed356ae30e",
+    "sources.json": "16003a851a600edb6febfb6bcdb4364ce6a4b8e96a39b3331c96f1e3a986f392",
+    "baseline.json": "3f77563a6a882e6dcc95a5729c0d596ff8e040ebb86273c8c29a850bcc97fd38"
+  },
+  "profiles": 49,
+  "project_link_cohort": 45,
+  "excluded_urls": 2,
+  "excluded_profile_main_links": 6,
+  "eligible_urls": 43,
+  "retrieval_status": {
+    "provider-unavailable": 5,
+    "text-retrieved": 38
+  },
+  "retrieval_by_kind": {
+    "primary": {
+      "provider-unavailable": 3,
+      "text-retrieved": 24
+    },
+    "secondary": {
+      "provider-unavailable": 2,
+      "text-retrieved": 14
+    }
+  },
+  "reported_crawl_age": {
+    "today": 17,
+    "yesterday": 21
+  },
+  "returned_url_differs": 0,
+  "supplementary_search": {
+    "exact-url-indexed": 1,
+    "no-exact-url-result": 4
+  },
+  "cohort_hostname_counts": {
+    "atropa.gallery": 1,
+    "aurorix.ai": 1,
+    "cc.au.dk": 1,
+    "claudia.gallery": 1,
+    "claudia.locker": 2,
+    "docs.botto.com": 1,
+    "filmfreeway.com": 1,
+    "github.com": 3,
+    "kizunaai.com": 1,
+    "kultkawaii.com": 1,
+    "lukasiewicz.gov.pl": 1,
+    "myblin9.com": 2,
+    "news.gatech.edu": 1,
+    "piapro.net": 1,
+    "protohiro.com": 1,
+    "research.google": 1,
+    "saindra.gallery": 1,
+    "sfi.usc.edu": 1,
+    "sites.google.com": 1,
+    "slopcore.info": 14,
+    "solenne.gallery": 1,
+    "vedal.ai": 1,
+    "vlast.co.kr": 1,
+    "www.astrablueai.com": 1,
+    "www.futurehouse.org": 1,
+    "www.loc.gov": 1
+  },
+  "cohort_distinct_hostnames": 26,
+  "profile_source_ids_total": 66,
+  "profile_hostnames_total": 32,
+  "profile_counts_by_number_of_source_ids": {
+    "1": 29,
+    "2": 16,
+    "3": 4
+  },
+  "profile_counts_by_number_of_hostnames": {
+    "1": 38,
+    "2": 10,
+    "3": 1
+  },
+  "host_failure_exposure": {
+    "aiciety.net": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "atropa.gallery": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "aurorix.ai": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "cc.au.dk": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "claudia.gallery": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "claudia.locker": {
+      "profiles_with_host": 4,
+      "profiles_exclusively_on_host": 2
+    },
+    "docs.botto.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "filmfreeway.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "fm.video": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "github.com": {
+      "profiles_with_host": 5,
+      "profiles_exclusively_on_host": 3
+    },
+    "kizunaai.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "kultkawaii.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "lukasiewicz.gov.pl": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "myblin9.com": {
+      "profiles_with_host": 2,
+      "profiles_exclusively_on_host": 2
+    },
+    "news.gatech.edu": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "piapro.net": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "protohiro.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "pure.au.dk": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "research.google": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "saindra.gallery": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "sfi.usc.edu": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "sites.google.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "slopcore.info": {
+      "profiles_with_host": 17,
+      "profiles_exclusively_on_host": 10
+    },
+    "solenne.gallery": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "vedal.ai": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "vlast.co.kr": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "www.astrablueai.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "www.futurehouse.org": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "www.julianokimura.com.br": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "www.loc.gov": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 1
+    },
+    "www.nature.com": {
+      "profiles_with_host": 1,
+      "profiles_exclusively_on_host": 0
+    },
+    "www.youtube.com": {
+      "profiles_with_host": 6,
+      "profiles_exclusively_on_host": 5
+    }
+  }
+}

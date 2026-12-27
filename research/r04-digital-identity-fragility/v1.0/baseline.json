@@ -1,0 +1,1007 @@
+{
+  "schema_version": 1,
+  "observed": "2026-12-27",
+  "input_commit": "41007a8aee6d33c58b55991f5092c73ff6b7e0af",
+  "method": "One fixed project source_id per profile, deduplicate identical source IDs; exclude two media catalogue/playlist URLs. Attempted direct text retrieval through ChatGPT web search open; returned crawl age and URL when available. Not direct HTTP status, current live test, or verification of content integrity; no media downloaded.",
+  "cohort": [
+    {
+      "id": "claudia-agents",
+      "url": "https://claudia.gallery/agents/",
+      "kind": "primary",
+      "project_ids": [
+        "claudia"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "sara-about",
+      "url": "https://aurorix.ai/about/",
+      "kind": "primary",
+      "project_ids": [
+        "sara"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "astra-site",
+      "url": "https://www.astrablueai.com/",
+      "kind": "primary",
+      "project_ids": [
+        "astra"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "ekem-workflow",
+      "url": "https://slopcore.info/how2/two-agents-at-the-directors-table/",
+      "kind": "primary",
+      "project_ids": [
+        "ekem"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "3jane-canon",
+      "url": "https://protohiro.com/3janerose/",
+      "kind": "primary",
+      "project_ids": [
+        "3jane-rose"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "lina-film",
+      "url": "https://filmfreeway.com/LinaAmai",
+      "kind": "primary",
+      "project_ids": [
+        "lina-amai"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "vera-locker",
+      "url": "https://claudia.locker/locker/vera-max-pelletier.html",
+      "kind": "secondary",
+      "project_ids": [
+        "vera"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "mira-locker",
+      "url": "https://claudia.locker/locker/mira-mira-ceti.html",
+      "kind": "secondary",
+      "project_ids": [
+        "mira-ceti"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "si01-github",
+      "url": "https://github.com/tetsuo-ai/si-01",
+      "kind": "primary",
+      "project_ids": [
+        "si-01"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "atropa-agents",
+      "url": "https://atropa.gallery/agents/",
+      "kind": "primary",
+      "project_ids": [
+        "atropa"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "botto-engine",
+      "url": "https://docs.botto.com/details/bottos-art-engine/creative-reasoning",
+      "kind": "primary",
+      "project_ids": [
+        "botto"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "vedal-site",
+      "url": "https://vedal.ai/",
+      "kind": "primary",
+      "project_ids": [
+        "neuro-sama"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "piapro",
+      "url": "https://piapro.net/intl/en.html",
+      "kind": "primary",
+      "project_ids": [
+        "piapro"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "kizuna-bio",
+      "url": "https://kizunaai.com/en/biography/",
+      "kind": "primary",
+      "project_ids": [
+        "kizuna-ai"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "vlast-note",
+      "url": "https://vlast.co.kr/notice/ceo-note-2024-08-12/",
+      "kind": "primary",
+      "project_ids": [
+        "plave"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "myblin9-about",
+      "url": "https://myblin9.com/en/about.html",
+      "kind": "primary",
+      "project_ids": [
+        "myblin9"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "dark-diva",
+      "url": "https://myblin9.com/en/artists/darkdiva.html",
+      "kind": "primary",
+      "project_ids": [
+        "dark-diva"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "noir60",
+      "url": "https://sites.google.com/view/rm-xtreme-ent/artists/noir60",
+      "kind": "primary",
+      "project_ids": [
+        "noir60"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "stuff-index",
+      "url": "https://fm.video/playlist/slopcore",
+      "kind": "secondary",
+      "project_ids": [
+        "stuff-happens"
+      ],
+      "excluded": true
+    },
+    {
+      "id": "miquela-loc",
+      "url": "https://www.loc.gov/item/lcwaN0028061/",
+      "kind": "secondary",
+      "project_ids": [
+        "lil-miquela"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "kult-kawaii",
+      "url": "https://kultkawaii.com/pages/studio-universe-guide",
+      "kind": "primary",
+      "project_ids": [
+        "kult-kawaii"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "stuff-channel",
+      "url": "https://www.youtube.com/@ShitHappensOfficial-u2t/videos",
+      "kind": "primary",
+      "project_ids": [
+        "element-hydrogen",
+        "element-helium",
+        "element-carbon",
+        "element-neon",
+        "stuff-astra"
+      ],
+      "excluded": true
+    },
+    {
+      "id": "slop-artisanal",
+      "url": "https://slopcore.info/artists/artisanal-slop-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "artisanal-slop-records"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-doompop",
+      "url": "https://slopcore.info/artists/ai-doompop-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "ai-doompop-records"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-lgtm",
+      "url": "https://slopcore.info/artists/lgtm-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "lgtm-records"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-stale",
+      "url": "https://slopcore.info/artists/stale-branch-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "stale-branch-records"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-radio",
+      "url": "https://slopcore.info/artists/slopcore-radio/",
+      "kind": "secondary",
+      "project_ids": [
+        "slopcore-radio"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "auto-kit",
+      "url": "https://github.com/greencat667/auto-character",
+      "kind": "primary",
+      "project_ids": [
+        "auto"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "chet-kit",
+      "url": "https://github.com/ethanji/chet-g-p-tee-kit/blob/main/USAGE.md",
+      "kind": "primary",
+      "project_ids": [
+        "chet"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "saindra-site",
+      "url": "https://saindra.gallery/en/",
+      "kind": "primary",
+      "project_ids": [
+        "saindra"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "solenne-site",
+      "url": "https://solenne.gallery/",
+      "kind": "primary",
+      "project_ids": [
+        "solenne"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-latent-stage",
+      "url": "https://slopcore.info/artists/the-latent-stage/",
+      "kind": "secondary",
+      "project_ids": [
+        "delphine"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-neverwas",
+      "url": "https://slopcore.info/artists/nmg-neverwas-music-group/",
+      "kind": "secondary",
+      "project_ids": [
+        "neverwas"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-mvc",
+      "url": "https://slopcore.info/artists/mvc-music-video-channel/",
+      "kind": "secondary",
+      "project_ids": [
+        "mvc"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-apt0",
+      "url": "https://slopcore.info/artists/apt0/",
+      "kind": "secondary",
+      "project_ids": [
+        "apt0"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-agent-v-agent",
+      "url": "https://slopcore.info/artists/agent-vs-agent/",
+      "kind": "secondary",
+      "project_ids": [
+        "agent-v-agent"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-dotfiles",
+      "url": "https://slopcore.info/artists/dotfiles/",
+      "kind": "secondary",
+      "project_ids": [
+        "dotfiles"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-sloprevolt",
+      "url": "https://slopcore.info/artists/sloprevolt/",
+      "kind": "secondary",
+      "project_ids": [
+        "sloprevolt"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "slop-wilppuse",
+      "url": "https://slopcore.info/artists/wilppuse/",
+      "kind": "secondary",
+      "project_ids": [
+        "wilppuse"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "futurehouse-platform",
+      "url": "https://www.futurehouse.org/news/launching-futurehouse-platform-ai-agents",
+      "kind": "primary",
+      "project_ids": [
+        "futurehouse-robin"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "google-coscientist-blog",
+      "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+      "kind": "primary",
+      "project_ids": [
+        "google-coscientist"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "jill-watson-2016",
+      "url": "https://news.gatech.edu/news/2016/05/09/artificial-intelligence-course-creates-ai-teaching-assistant",
+      "kind": "primary",
+      "project_ids": [
+        "jill-watson"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "synthetic-summit-program",
+      "url": "https://cc.au.dk/en/aiim/events/view/artikel/synthetic-summit-the-first-world-congress-for-political-ai",
+      "kind": "primary",
+      "project_ids": [
+        "synthetic-summit"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "lukasiewicz-avatar",
+      "url": "https://lukasiewicz.gov.pl/awatar-lukasiewicza/",
+      "kind": "primary",
+      "project_ids": [
+        "ignacy-lukasiewicz-avatar"
+      ],
+      "excluded": false
+    },
+    {
+      "id": "dit-project",
+      "url": "https://sfi.usc.edu/dit",
+      "kind": "primary",
+      "project_ids": [
+        "dimensions-in-testimony"
+      ],
+      "excluded": false
+    }
+  ],
+  "observations": [
+    {
+      "source_id": "claudia-agents",
+      "url": "https://claudia.gallery/agents/",
+      "kind": "primary",
+      "project_ids": [
+        "claudia"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://claudia.gallery/agents/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "sara-about",
+      "url": "https://aurorix.ai/about/",
+      "kind": "primary",
+      "project_ids": [
+        "sara"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://aurorix.ai/about/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "astra-site",
+      "url": "https://www.astrablueai.com/",
+      "kind": "primary",
+      "project_ids": [
+        "astra"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://www.astrablueai.com/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "ekem-workflow",
+      "url": "https://slopcore.info/how2/two-agents-at-the-directors-table/",
+      "kind": "primary",
+      "project_ids": [
+        "ekem"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://slopcore.info/how2/two-agents-at-the-directors-table/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "3jane-canon",
+      "url": "https://protohiro.com/3janerose/",
+      "kind": "primary",
+      "project_ids": [
+        "3jane-rose"
+      ],
+      "status": "provider-unavailable",
+      "crawl_age": null,
+      "returned_url": null,
+      "content_type": null,
+      "reason": "Search retrieval provider did not return page text; HTTP status and live availability not established."
+    },
+    {
+      "source_id": "lina-film",
+      "url": "https://filmfreeway.com/LinaAmai",
+      "kind": "primary",
+      "project_ids": [
+        "lina-amai"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://filmfreeway.com/LinaAmai",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "vera-locker",
+      "url": "https://claudia.locker/locker/vera-max-pelletier.html",
+      "kind": "secondary",
+      "project_ids": [
+        "vera"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://claudia.locker/locker/vera-max-pelletier.html",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "mira-locker",
+      "url": "https://claudia.locker/locker/mira-mira-ceti.html",
+      "kind": "secondary",
+      "project_ids": [
+        "mira-ceti"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://claudia.locker/locker/mira-mira-ceti.html",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "si01-github",
+      "url": "https://github.com/tetsuo-ai/si-01",
+      "kind": "primary",
+      "project_ids": [
+        "si-01"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://github.com/tetsuo-ai/si-01",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "atropa-agents",
+      "url": "https://atropa.gallery/agents/",
+      "kind": "primary",
+      "project_ids": [
+        "atropa"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://atropa.gallery/agents/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "botto-engine",
+      "url": "https://docs.botto.com/details/bottos-art-engine/creative-reasoning",
+      "kind": "primary",
+      "project_ids": [
+        "botto"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://docs.botto.com/details/bottos-art-engine/creative-reasoning",
+      "content_type": "text/markdown",
+      "reason": null
+    },
+    {
+      "source_id": "vedal-site",
+      "url": "https://vedal.ai/",
+      "kind": "primary",
+      "project_ids": [
+        "neuro-sama"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://vedal.ai/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "piapro",
+      "url": "https://piapro.net/intl/en.html",
+      "kind": "primary",
+      "project_ids": [
+        "piapro"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://piapro.net/intl/en.html",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "kizuna-bio",
+      "url": "https://kizunaai.com/en/biography/",
+      "kind": "primary",
+      "project_ids": [
+        "kizuna-ai"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://kizunaai.com/en/biography/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "vlast-note",
+      "url": "https://vlast.co.kr/notice/ceo-note-2024-08-12/",
+      "kind": "primary",
+      "project_ids": [
+        "plave"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://vlast.co.kr/notice/ceo-note-2024-08-12/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "myblin9-about",
+      "url": "https://myblin9.com/en/about.html",
+      "kind": "primary",
+      "project_ids": [
+        "myblin9"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://myblin9.com/en/about.html",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "dark-diva",
+      "url": "https://myblin9.com/en/artists/darkdiva.html",
+      "kind": "primary",
+      "project_ids": [
+        "dark-diva"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://myblin9.com/en/artists/darkdiva.html",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "noir60",
+      "url": "https://sites.google.com/view/rm-xtreme-ent/artists/noir60",
+      "kind": "primary",
+      "project_ids": [
+        "noir60"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://sites.google.com/view/rm-xtreme-ent/artists/noir60",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "miquela-loc",
+      "url": "https://www.loc.gov/item/lcwaN0028061/",
+      "kind": "secondary",
+      "project_ids": [
+        "lil-miquela"
+      ],
+      "status": "provider-unavailable",
+      "crawl_age": null,
+      "returned_url": null,
+      "content_type": null,
+      "reason": "Search retrieval provider did not return page text; HTTP status and live availability not established."
+    },
+    {
+      "source_id": "kult-kawaii",
+      "url": "https://kultkawaii.com/pages/studio-universe-guide",
+      "kind": "primary",
+      "project_ids": [
+        "kult-kawaii"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://kultkawaii.com/pages/studio-universe-guide",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-artisanal",
+      "url": "https://slopcore.info/artists/artisanal-slop-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "artisanal-slop-records"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/artisanal-slop-records/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-doompop",
+      "url": "https://slopcore.info/artists/ai-doompop-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "ai-doompop-records"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/ai-doompop-records/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-lgtm",
+      "url": "https://slopcore.info/artists/lgtm-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "lgtm-records"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/lgtm-records/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-stale",
+      "url": "https://slopcore.info/artists/stale-branch-records/",
+      "kind": "secondary",
+      "project_ids": [
+        "stale-branch-records"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/stale-branch-records/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-radio",
+      "url": "https://slopcore.info/artists/slopcore-radio/",
+      "kind": "secondary",
+      "project_ids": [
+        "slopcore-radio"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://slopcore.info/artists/slopcore-radio/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "auto-kit",
+      "url": "https://github.com/greencat667/auto-character",
+      "kind": "primary",
+      "project_ids": [
+        "auto"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://github.com/greencat667/auto-character",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "chet-kit",
+      "url": "https://github.com/ethanji/chet-g-p-tee-kit/blob/main/USAGE.md",
+      "kind": "primary",
+      "project_ids": [
+        "chet"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://github.com/ethanji/chet-g-p-tee-kit/blob/main/USAGE.md",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "saindra-site",
+      "url": "https://saindra.gallery/en/",
+      "kind": "primary",
+      "project_ids": [
+        "saindra"
+      ],
+      "status": "provider-unavailable",
+      "crawl_age": null,
+      "returned_url": null,
+      "content_type": null,
+      "reason": "Search retrieval provider did not return page text; HTTP status and live availability not established."
+    },
+    {
+      "source_id": "solenne-site",
+      "url": "https://solenne.gallery/",
+      "kind": "primary",
+      "project_ids": [
+        "solenne"
+      ],
+      "status": "provider-unavailable",
+      "crawl_age": null,
+      "returned_url": null,
+      "content_type": null,
+      "reason": "Search retrieval provider did not return page text; HTTP status and live availability not established."
+    },
+    {
+      "source_id": "slop-latent-stage",
+      "url": "https://slopcore.info/artists/the-latent-stage/",
+      "kind": "secondary",
+      "project_ids": [
+        "delphine"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/the-latent-stage/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-neverwas",
+      "url": "https://slopcore.info/artists/nmg-neverwas-music-group/",
+      "kind": "secondary",
+      "project_ids": [
+        "neverwas"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/nmg-neverwas-music-group/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-mvc",
+      "url": "https://slopcore.info/artists/mvc-music-video-channel/",
+      "kind": "secondary",
+      "project_ids": [
+        "mvc"
+      ],
+      "status": "provider-unavailable",
+      "crawl_age": null,
+      "returned_url": null,
+      "content_type": null,
+      "reason": "Search retrieval provider did not return page text; HTTP status and live availability not established."
+    },
+    {
+      "source_id": "slop-apt0",
+      "url": "https://slopcore.info/artists/apt0/",
+      "kind": "secondary",
+      "project_ids": [
+        "apt0"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/apt0/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-agent-v-agent",
+      "url": "https://slopcore.info/artists/agent-vs-agent/",
+      "kind": "secondary",
+      "project_ids": [
+        "agent-v-agent"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/agent-vs-agent/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-dotfiles",
+      "url": "https://slopcore.info/artists/dotfiles/",
+      "kind": "secondary",
+      "project_ids": [
+        "dotfiles"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/dotfiles/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-sloprevolt",
+      "url": "https://slopcore.info/artists/sloprevolt/",
+      "kind": "secondary",
+      "project_ids": [
+        "sloprevolt"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/sloprevolt/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "slop-wilppuse",
+      "url": "https://slopcore.info/artists/wilppuse/",
+      "kind": "secondary",
+      "project_ids": [
+        "wilppuse"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://slopcore.info/artists/wilppuse/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "futurehouse-platform",
+      "url": "https://www.futurehouse.org/news/launching-futurehouse-platform-ai-agents",
+      "kind": "primary",
+      "project_ids": [
+        "futurehouse-robin"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://www.futurehouse.org/news/launching-futurehouse-platform-ai-agents",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "google-coscientist-blog",
+      "url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+      "kind": "primary",
+      "project_ids": [
+        "google-coscientist"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://research.google/blog/accelerating-scientific-breakthroughs-with-an-ai-co-scientist/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "jill-watson-2016",
+      "url": "https://news.gatech.edu/news/2016/05/09/artificial-intelligence-course-creates-ai-teaching-assistant",
+      "kind": "primary",
+      "project_ids": [
+        "jill-watson"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://news.gatech.edu/news/2016/05/09/artificial-intelligence-course-creates-ai-teaching-assistant",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "synthetic-summit-program",
+      "url": "https://cc.au.dk/en/aiim/events/view/artikel/synthetic-summit-the-first-world-congress-for-political-ai",
+      "kind": "primary",
+      "project_ids": [
+        "synthetic-summit"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://cc.au.dk/en/aiim/events/view/artikel/synthetic-summit-the-first-world-congress-for-political-ai",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "lukasiewicz-avatar",
+      "url": "https://lukasiewicz.gov.pl/awatar-lukasiewicza/",
+      "kind": "primary",
+      "project_ids": [
+        "ignacy-lukasiewicz-avatar"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "yesterday",
+      "returned_url": "https://lukasiewicz.gov.pl/awatar-lukasiewicza/",
+      "content_type": "text/html",
+      "reason": null
+    },
+    {
+      "source_id": "dit-project",
+      "url": "https://sfi.usc.edu/dit",
+      "kind": "primary",
+      "project_ids": [
+        "dimensions-in-testimony"
+      ],
+      "status": "text-retrieved",
+      "crawl_age": "today",
+      "returned_url": "https://sfi.usc.edu/dit",
+      "content_type": "text/html",
+      "reason": null
+    }
+  ],
+  "additional_search": [
+    {
+      "source_id": "miquela-loc",
+      "result": "exact-url-indexed",
+      "url": "https://www.loc.gov/item/lcwaN0028061/",
+      "crawl_age": "last month",
+      "notes": "Search index returned the archive catalogue record; direct open still remains provider-unavailable."
+    },
+    {
+      "source_id": "3jane-canon",
+      "result": "no-exact-url-result",
+      "notes": "Site-specific query returned no result."
+    },
+    {
+      "source_id": "saindra-site",
+      "result": "no-exact-url-result",
+      "notes": "Site-specific query returned no result."
+    },
+    {
+      "source_id": "solenne-site",
+      "result": "no-exact-url-result",
+      "notes": "Site-specific query returned no result."
+    },
+    {
+      "source_id": "slop-mvc",
+      "result": "no-exact-url-result",
+      "notes": "Other Slopcore pages surfaced; not the target artist page."
+    }
+  ]
+}
