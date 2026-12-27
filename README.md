@@ -8,6 +8,8 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Explore / Preskúmaj
 
+- [Versioned research reports / Samostatné výskumné štúdie](research/README.md) · R03: From Slop to Culture / Od slopu ku kultúre
+
 [Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site)
 
 - [Slopcore community map / Mapa komunity Slopcore](SLOPCORE.md) · [Memory and continuity / Pamäť a kontinuita](MEMORY.md)
