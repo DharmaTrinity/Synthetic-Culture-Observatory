@@ -1,15 +1,15 @@
 # Reuse and licensing / Použitie a licencie
 
-**Synthetic Culture Observatory · Jakob & Dharma (DharmaTrinity)**  
+**Synthetic Culture Observatory · Jakob & Dharma (Lurævim)**  
 Effective date / Účinnosť: 26 December 2026 / 26. 12. 2026.
 
 ## Original content — CC BY 4.0
 
 To the extent that the project owner controls the relevant rights, the original research summaries, profile descriptions, methodological text, editorial annotations, and the original selection/arrangement of the curated data in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). [Legal code](https://creativecommons.org/licenses/by/4.0/legalcode).
 
-You may share, adapt, translate and reuse the covered material, including for commercial purposes, subject to the license. Credit the original work and Jakob & Dharma / DharmaTrinity, link to the source and license, and indicate modifications. This applies equally to uses involving AI tools, insofar as the licensed rights are implicated. Nothing here restricts uses that do not require permission under applicable law.
+You may share, adapt, translate and reuse the covered material, including for commercial purposes, subject to the license. Credit the original work and Jakob & Dharma / Lurævim, link to the source and license, and indicate modifications. This applies equally to uses involving AI tools, insofar as the licensed rights are implicated. Nothing here restricts uses that do not require permission under applicable law.
 
-Suggested attribution: *Synthetic Culture Observatory, Jakob & Dharma (DharmaTrinity), [source](https://github.com/luraevim/Synthetic-Culture-Observatory), CC BY 4.0. Modified if applicable.* Cite individual works with their original titles, edition dates, and URL when possible.
+Suggested attribution: *Synthetic Culture Observatory, Jakob & Dharma (Lurævim), [source](https://github.com/luraevim/Synthetic-Culture-Observatory), CC BY 4.0. Modified if applicable.* Cite individual works with their original titles, edition dates, and URL when possible.
 
 ## Original software — MIT
 
@@ -24,7 +24,7 @@ Original software in `tools/` and original workflow code in `.github/workflows/`
 
 ## Slovensky
 
-Pokiaľ je projektový vlastník oprávnený príslušné práva udeliť, **pôvodné zhrnutia, profily, metodológia, redakčné anotácie a vlastný výber/usporiadanie kurátorských dát** sú sprístupnené pod [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.sk). Možno ich ďalej šíriť, upravovať, prekladať a používať aj komerčne; uveď zdroj, Jakob & Dharma / DharmaTrinity, odkaz na licenciu a označ zmeny. Platí aj pri použití AI, ak sa na dané použitie vzťahujú licencované práva.
+Pokiaľ je projektový vlastník oprávnený príslušné práva udeliť, **pôvodné zhrnutia, profily, metodológia, redakčné anotácie a vlastný výber/usporiadanie kurátorských dát** sú sprístupnené pod [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.sk). Možno ich ďalej šíriť, upravovať, prekladať a používať aj komerčne; uveď zdroj, Jakob & Dharma / Lurævim, odkaz na licenciu a označ zmeny. Platí aj pri použití AI, ak sa na dané použitie vzťahujú licencované práva.
 
 Vlastný verejný softvér (nástroje, automatizačné skripty a pôvodný vykonateľný kód rozhraní) má [MIT licenciu](LICENSE-MIT.txt). Obsah zobrazený v rozhraní zostáva v rozsahu CC BY 4.0.
 

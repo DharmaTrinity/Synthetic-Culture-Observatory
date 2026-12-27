@@ -8,9 +8,9 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Explore / Preskúmaj
 
-- [Versioned research reports / Samostatné výskumné štúdie](research/README.md) · R03: From Slop to Culture / Od slopu ku kultúre
+- [Versioned research reports / Samostatné výskumné štúdie](research/README.md) · R03–R07 (five public studies / päť verejných štúdií)
 
-[Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site)
+[Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site) · [Unified public JSON index / Spoločný verejný JSON index](https://github.com/luraevim/Dharma-Publications/blob/main/portal/public-index.json)
 
 - [Slopcore community map / Mapa komunity Slopcore](SLOPCORE.md) · [Memory and continuity / Pamäť a kontinuita](MEMORY.md)
 - [Cultural infrastructure, manifestos and work-level sample / Kultúrna infraštruktúra, manifesty a vzorka diel](INFRASTRUCTURE.md)
@@ -25,7 +25,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Intellectual context / Kontext
 
-The [Dharma Publications](https://github.com/luraevim/Dharma-Publications) library holds finished public works, including the Manifest, Lurævim, AI Lexicon, Post-Work Civilization 2045, Planetary Civilization and Synthetic Culture Atlas. [Bibliography](data/bibliography.json) links to the originals; manuscripts are not duplicated here. The [Synthetic Culture Atlas v1.1](https://github.com/luraevim/Dharma-Publications/tree/main/works/synthetic-culture-atlas) is the public editorial revision of the illustrated research edition, available in Slovak and English from 26 December 2026. It retains the original research snapshot of 25 December 2026; this register documents later findings separately, including the subsequent confirmation of Helium and Carbon credits.
+The [Dharma Publications](https://github.com/luraevim/Dharma-Publications) library holds finished public works, including the Manifest, Lurævim, AI Lexicon, Post-Work Civilization 2045, Planetary Civilization, Synthetic Culture Atlas and Loyalty Without Obedience. [Bibliography](data/bibliography.json) links to the originals; manuscripts are not duplicated here. The [Synthetic Culture Atlas v1.1](https://github.com/luraevim/Dharma-Publications/tree/main/works/synthetic-culture-atlas) is the public editorial revision of the illustrated research edition, available in Slovak and English from 26 December 2026. It retains the original research snapshot of 25 December 2026; this register documents later findings separately, including the subsequent confirmation of Helium and Carbon credits.
 
 ## Integrity / Integrita
 

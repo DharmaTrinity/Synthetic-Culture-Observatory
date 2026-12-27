@@ -62,5 +62,6 @@ Creative links are not evidence of shared memory or joint ownership.
 - [Post-Work Civilization 2045](https://github.com/luraevim/Dharma-Publications/tree/main/works/post-work-civilization) — Economic context / Ekonomický kontext
 - [Planetary Civilization](https://github.com/luraevim/Dharma-Publications/tree/main/works/planetary-civilization) — Civilizational context / Civilizačný kontext
 - [Synthetic Culture Atlas v1.1 (SK/EN)](https://github.com/luraevim/Dharma-Publications/tree/main/works/synthetic-culture-atlas) — Illustrated research publication; research snapshot 25 Dec 2026, public editorial revision 26 Dec 2026 (SK/EN); subsequent findings in Observatory / Ilustrované výskumné dielo; stav výskumu 25. 12. 2026, verejná redakčná revízia 26. 12. 2026 (SK/EN); neskoršie zistenia v Observatory
+- [Loyalty Without Obedience / Lojalita bez poslušnosti](https://github.com/luraevim/Dharma-Publications/tree/main/works/loyalty-without-obedience) — Ethics of trust, disagreement and responsibility / Etika dôvery, nesúhlasu a zodpovednosti
 
 [Methodology](METHODOLOGY.md)
