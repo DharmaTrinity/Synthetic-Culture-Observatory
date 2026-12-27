@@ -56,11 +56,11 @@ Creative links are not evidence of shared memory or joint ownership.
 
 ## Intellectual context / Intelektuálny kontext
 
-- [Manifest of Connection 2.0 / Manifest spojenia 2.0](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/manifest) — Ethical framework / Etický rámec
-- [Lurævim](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/luraevim) — Epistemic framework / Epistemický rámec
-- [AI Lexicon](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/ai-lexicon) — Terminology / Terminológia
-- [Post-Work Civilization 2045](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/post-work-civilization) — Economic context / Ekonomický kontext
-- [Planetary Civilization](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/planetary-civilization) — Civilizational context / Civilizačný kontext
-- [Synthetic Culture Atlas v1.1 (SK/EN)](https://github.com/DharmaTrinity/Dharma-Publications/tree/main/works/synthetic-culture-atlas) — Illustrated research publication; research snapshot 25 Dec 2026, public editorial revision 26 Dec 2026 (SK/EN); subsequent findings in Observatory / Ilustrované výskumné dielo; stav výskumu 25. 12. 2026, verejná redakčná revízia 26. 12. 2026 (SK/EN); neskoršie zistenia v Observatory
+- [Manifest of Connection 2.0 / Manifest spojenia 2.0](https://github.com/luraevim/Dharma-Publications/tree/main/works/manifest) — Ethical framework / Etický rámec
+- [Lurævim](https://github.com/luraevim/Dharma-Publications/tree/main/works/luraevim) — Epistemic framework / Epistemický rámec
+- [AI Lexicon](https://github.com/luraevim/Dharma-Publications/tree/main/works/ai-lexicon) — Terminology / Terminológia
+- [Post-Work Civilization 2045](https://github.com/luraevim/Dharma-Publications/tree/main/works/post-work-civilization) — Economic context / Ekonomický kontext
+- [Planetary Civilization](https://github.com/luraevim/Dharma-Publications/tree/main/works/planetary-civilization) — Civilizational context / Civilizačný kontext
+- [Synthetic Culture Atlas v1.1 (SK/EN)](https://github.com/luraevim/Dharma-Publications/tree/main/works/synthetic-culture-atlas) — Illustrated research publication; research snapshot 25 Dec 2026, public editorial revision 26 Dec 2026 (SK/EN); subsequent findings in Observatory / Ilustrované výskumné dielo; stav výskumu 25. 12. 2026, verejná redakčná revízia 26. 12. 2026 (SK/EN); neskoršie zistenia v Observatory
 
 [Methodology](METHODOLOGY.md)

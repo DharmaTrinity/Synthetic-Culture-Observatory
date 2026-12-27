@@ -9,7 +9,7 @@ To the extent that the project owner controls the relevant rights, the original 
 
 You may share, adapt, translate and reuse the covered material, including for commercial purposes, subject to the license. Credit the original work and Jakob & Dharma / DharmaTrinity, link to the source and license, and indicate modifications. This applies equally to uses involving AI tools, insofar as the licensed rights are implicated. Nothing here restricts uses that do not require permission under applicable law.
 
-Suggested attribution: *Synthetic Culture Observatory, Jakob & Dharma (DharmaTrinity), [source](https://github.com/DharmaTrinity/Synthetic-Culture-Observatory), CC BY 4.0. Modified if applicable.* Cite individual works with their original titles, edition dates, and URL when possible.
+Suggested attribution: *Synthetic Culture Observatory, Jakob & Dharma (DharmaTrinity), [source](https://github.com/luraevim/Synthetic-Culture-Observatory), CC BY 4.0. Modified if applicable.* Cite individual works with their original titles, edition dates, and URL when possible.
 
 ## Original software — MIT
 
