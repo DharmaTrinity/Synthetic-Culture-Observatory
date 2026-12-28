@@ -17,3 +17,12 @@ Nezávislé verzované verejné výskumné štúdie. [Observatory](../README.md)
 R05, R08 and R09 are hosted in [Dharma Publications' separate research folder](https://github.com/luraevim/Dharma-Publications/tree/main/research), not in the synthetic-culture data or the published library catalogue. / R05, R08 a R09 sú v samostatnej výskumnej zložke Dharma Publications, nie v dátach syntetickej kultúry ani v katalógu vydanej knižnice.
 
 Research numbers identify studies; numbering is not a claim that every earlier number has been publicly released. / Čísla identifikujú štúdie; neznamenajú, že všetky predchádzajúce čísla boli verejne vydané.
+
+## Reproducible source navigation / Reprodukovateľné zdroje
+
+Historical study editions are preserved verbatim. These equivalent source revisions preserve the original file trees and can be used if a legacy revision link is unavailable. / Historické vydania zostávajú nezmenené. Nasledujúce ekvivalentné revízie zachovávajú pôvodný obsah a slúžia na reprodukciu pri nefunkčnom historickom odkaze.
+
+- [R03 · dataset snapshot](https://github.com/luraevim/Synthetic-Culture-Observatory/tree/70603173d7255a0227e322e85e9d172cff723aab/data)
+- [R04 · dataset snapshot](https://github.com/luraevim/Synthetic-Culture-Observatory/tree/3c2f6e5dfd8d66bc7342750f43f4b49d769388f1/data)
+- [R06 · dataset snapshot](https://github.com/luraevim/Synthetic-Culture-Observatory/tree/30469c518e96f60fc942b512616cbe430852ae47/data)
+- [R07 · dataset snapshot](https://github.com/luraevim/Synthetic-Culture-Observatory/tree/10e28d15f57e4b790ba4d8d5028544fe2c33b951/data)
