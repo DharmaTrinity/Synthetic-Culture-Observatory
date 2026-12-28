@@ -24,6 +24,10 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 - [Local searchable HTML registry](index.html)
 - [Methodology](METHODOLOGY.md) · [Data guide](DATA_GUIDE.md)
 
+## Evidence & open review / Dôkazy a otvorená kritika
+
+[Public evidence register / Verejný register dôkazov](https://github.com/luraevim/Dharma-Publications/blob/main/portal/EVIDENCE-REGISTER.md) · [Experiment status / Stav experimentov](https://github.com/luraevim/Dharma-Publications/blob/main/portal/EXPERIMENTS.md) · [Contribution guide / Pravidlá prispievania](https://github.com/luraevim/Dharma-Publications/blob/main/CONTRIBUTING.md) · [Submit an issue / Odoslať podnet](https://github.com/luraevim/Synthetic-Culture-Observatory/issues/new?template=review.md).
+
 ## Intellectual context / Kontext
 
 The [Dharma Publications](https://github.com/luraevim/Dharma-Publications) library holds finished public works, including the Manifest, Lurævim, AI Lexicon, Post-Work Civilization 2045, Planetary Civilization, Synthetic Culture Atlas, Loyalty Without Obedience and From Syntax to Intent. [Bibliography](data/bibliography.json) links to the originals; manuscripts are not duplicated here. The [Synthetic Culture Atlas v1.1](https://github.com/luraevim/Dharma-Publications/tree/main/works/synthetic-culture-atlas) is the public editorial revision of the illustrated research edition, available in Slovak and English from 26 December 2026. It retains the original research snapshot of 25 December 2026; this register documents later findings separately, including the subsequent confirmation of Helium and Carbon credits.
