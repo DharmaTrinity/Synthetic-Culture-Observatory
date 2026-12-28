@@ -1,0 +1,17 @@
+
+# Private archive / credentials: do not accidentally publish.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.zip
+*.bundle
+*.tar.gz
+*.tgz
+*.7z
+*.rar
+__pycache__/
+*.pyc

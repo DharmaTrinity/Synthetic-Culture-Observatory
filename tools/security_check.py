@@ -40,6 +40,19 @@ def self_test():
     assert not find_candidates(b'Public research on synthetic culture; SHA256 deadbeef')
     print('OK: 7 synthetic positive cases and negative control')
 
+def forbidden_attachment(path):
+    n=path.name.lower()
+    return n==".env" or (n.startswith(".env.") and n!=".env.example") or n.endswith((".pem",".key",".p12",".pfx",".zip",".bundle",".tar.gz",".tgz",".7z",".rar"))
+
+def check_owner_metadata():
+    # Inspect the checked-out branch ancestry, not old GitHub PR/cache refs.
+    raw=subprocess.check_output(["git","-C",str(ROOT),"log","HEAD","--format=%an%x00%ae%x00%cn%x00%ce"],text=True)
+    for row in raw.splitlines():
+        an,ae,cn,ce=row.split("\0")
+        for name,email in ((an,ae),(cn,ce)):
+            if re.search(r"\b(?:jakob|dharma)\b",name,re.I) and not email.lower().endswith(("@users.noreply.github.com","@github.com")):
+                raise ValueError("Project-author identity uses a non-noreply address; review Git privacy before publication")
+
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--self-test',action='store_true')
@@ -52,11 +65,14 @@ def main():
         p=ROOT/rel
         if p.is_symlink() or not p.is_file() or ROOT not in p.resolve().parents:
             errors.append((rel,'unsafe or missing tracked file')); continue
+        if forbidden_attachment(rel):errors.append((rel,"unreviewed archive or credential-designated attachment")); continue
         for candidate in find_candidates(p.read_bytes()): errors.append((rel,candidate))
+    try: check_owner_metadata()
+    except (ValueError, subprocess.SubprocessError): errors.append(("branch history", "project author/committer email privacy check failed"))
     if errors:
         for path, kind in errors: print(f'REVIEW REQUIRED: {path} — {kind}',file=sys.stderr)
         return 1
-    print(f'OK: {len(paths)} tracked files, no high-confidence credential/private-link pattern')
+    print(f'OK: {len(paths)} tracked files, no high-confidence credential/private-link pattern; project-author email check passed')
     return 0
 
 if __name__=='__main__': sys.exit(main())
