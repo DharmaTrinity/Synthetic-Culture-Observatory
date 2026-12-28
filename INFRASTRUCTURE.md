@@ -142,3 +142,7 @@ Hlasovania, pôvodné pozretia, sponzorované pozície, podpisy a sebahodnotenie
 - Preserve source revisions and conflict history, track genuine changes, and do not aggregate overlapping directory counts. / Zachovať verzie zdrojov a históriu sporov, evidovať skutočné zmeny a nesčítavať prekrývajúce sa adresáre.
 
 [Methodology / Metodika](METHODOLOGY.md) · [Data guide / Dátová príručka](DATA_GUIDE.md)
+
+## Later catalogue traversal / Neskorší súpis katalógu
+
+[28 December 2026: 63-page traversal](CATALOGUE.md) is a separate dated observation. The original 255-row sample and research conclusions above remain unchanged. / Nový datovaný súpis 63 strán je samostatný; pôvodná vzorka 255 pozorovaní a jej závery zostávajú nezmenené.

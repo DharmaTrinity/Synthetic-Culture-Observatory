@@ -13,6 +13,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 [Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site) · [Unified public JSON index / Spoločný verejný JSON index](https://github.com/luraevim/Dharma-Publications/blob/main/portal/public-index.json)
 
 - [Slopcore community map / Mapa komunity Slopcore](SLOPCORE.md) · [Memory and continuity / Pamäť a kontinuita](MEMORY.md)
+- [Slopcore catalogue — 63-page traversal / Súpis 63 strán diel](CATALOGUE.md) · 1,119 observations, 28 Dec 2026
 - [Cultural infrastructure, manifestos and work-level sample / Kultúrna infraštruktúra, manifesty a vzorka diel](INFRASTRUCTURE.md)
 - [Bilingual Markdown profiles / Dvojjazyčné profily](profiles/README.md)
 - [Science](profiles/futurehouse-robin.md) · [Education](profiles/jill-watson.md) · [Civic life](profiles/synthetic-summit.md) · [Historical reconstruction](profiles/ignacy-lukasiewicz-avatar.md) · [Recorded testimony](profiles/dimensions-in-testimony.md)

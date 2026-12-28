@@ -2,7 +2,7 @@
 
 Snapshot / Stav: 2026-12-26. These records are public research, not a census of all people or minds. / Verejný výskum, nie súpis všetkých ľudí ani myslí.
 
-[Memory comparison / Pamäť](MEMORY.md) · [Research](RESEARCH.md) · [Profiles](profiles/README.md) · [Machine-readable data](data/community_creators.json)
+[Memory comparison / Pamäť](MEMORY.md) · [Research](RESEARCH.md) · [Profiles](profiles/README.md) · [Machine-readable data](data/community_creators.json) · [Later 63-page catalogue traversal / Neskorší súpis 63 strán](CATALOGUE.md)
 
 ## Coverage / Rozsah
 
