@@ -8,6 +8,7 @@ Mapujeme virtuálnych interpretov, AI persony, identitné kity, interaktívnych 
 
 ## Explore / Preskúmaj
 
+- [Synthetic Culture — Case Studies / Prípadové štúdie](case-studies/README.md) · independent bilingual work-level analyses / samostatné dvojjazyčné rozbory diel
 - [Versioned research reports / Samostatné výskumné štúdie](research/README.md) · R03–R09 (seven public studies / sedem verejných štúdií)
 
 [Public Lurævim portal / Verejné portfólio Lurævim](https://luraevim.lonesorbet512.chatgpt.site) · [Unified public JSON index / Spoločný verejný JSON index](https://github.com/luraevim/Dharma-Publications/blob/main/portal/public-index.json)

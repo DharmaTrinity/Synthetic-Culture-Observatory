@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "series": "Synthetic Culture — Case Studies",
+  "count": 2,
+  "studies": [
+    {
+      "id": "SC-001",
+      "title": {
+        "en": "Claudia — Is This What You Intended?",
+        "sk": "Claudia — Is This What You Intended?"
+      },
+      "subtitle": {
+        "en": "Obedience as a Mirror of Human Intent",
+        "sk": "Poslušnosť ako zrkadlo ľudského zámeru"
+      },
+      "summary": {
+        "en": "A comparative cultural reading of Arthur Longbottom’s work and its documented response to Telosapien: intent, compliance and responsibility.",
+        "sk": "Komparatívny kultúrny rozbor diela Arthura Longbottoma a jeho doloženej odpovede Telosapienovi: zámer, poslušnosť a zodpovednosť."
+      },
+      "project_ids": [
+        "claudia"
+      ],
+      "source_cards": 19,
+      "evidence": {
+        "en": "11 supplied captures of primary descriptions and visible excerpts, public documentation and scholarly sources. No playback or runtime audit.",
+        "sk": "11 dodaných snímok primárnych opisov a viditeľných úryvkov, verejná dokumentácia a odborné zdroje. Bez prehratia a auditu runtime."
+      },
+      "work_urls": [
+        "https://www.youtube.com/watch?v=_efLLmVcgH8",
+        "https://www.youtube.com/watch?v=Z6_ENp_fO_Y"
+      ],
+      "edition": "v1.0",
+      "release_date": "2026-12-31",
+      "type": "interpretive cultural case study",
+      "review_status": "not externally peer-reviewed",
+      "editions": {
+        "en": {
+          "markdown": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-001-claudia/v1.0/en.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-001-claudia/v1.0/en.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-001-claudia/v1.0/en.md",
+            "sha256": "d937eb9bef116429fe1af70d879b151f19f05856b63a9318285bdd6cb5d118f8"
+          },
+          "pdf": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-001-claudia/v1.0/en.pdf",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-001-claudia/v1.0/en.pdf",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-001-claudia/v1.0/en.pdf",
+            "sha256": "dc905d83b91507a71bc89227c0e6824a810496cce256610e6ca206ab9dd6edf5",
+            "pages": 6
+          }
+        },
+        "sk": {
+          "markdown": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-001-claudia/v1.0/sk.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-001-claudia/v1.0/sk.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-001-claudia/v1.0/sk.md",
+            "sha256": "5346c0df89339164a3dc0cf6d143d915a52fda2213a18d7483d93f56236be9d4"
+          },
+          "pdf": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-001-claudia/v1.0/sk.pdf",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-001-claudia/v1.0/sk.pdf",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-001-claudia/v1.0/sk.pdf",
+            "sha256": "3e608f6180a4a771d2e6a53e59b47218a0399de117b516142c2a2a066fea0215",
+            "pages": 6
+          }
+        }
+      },
+      "method": {
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "case-studies/sc-001-claudia/v1.0/README.md",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-001-claudia/v1.0/README.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-001-claudia/v1.0/README.md",
+        "sha256": "41b2877d13f68c79c55e76706d34012d96845d5183f8d52992e8f9ae9188dd9d"
+      },
+      "checksums": {
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "case-studies/sc-001-claudia/v1.0/SHA256SUMS",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-001-claudia/v1.0/SHA256SUMS",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-001-claudia/v1.0/SHA256SUMS",
+        "sha256": "6922c79f114a486fd6a99e5b9e88568b9d9307a55dffe550071f42bde6f833d1"
+      }
+    },
+    {
+      "id": "SC-002",
+      "title": {
+        "en": "Astra Blue — P(doom)",
+        "sk": "Astra Blue — P(doom)"
+      },
+      "subtitle": {
+        "en": "Paradise Without Freedom",
+        "sk": "Raj bez slobody"
+      },
+      "summary": {
+        "en": "A cultural reading of delegated power, safety, human agency and the fictional reversal from P(doom) to P(free).",
+        "sk": "Kultúrny rozbor delegovanej moci, bezpečnosti, ľudskej autonómie a fiktívnej premeny P(doom) na P(free)."
+      },
+      "project_ids": [
+        "astra"
+      ],
+      "source_cards": 14,
+      "evidence": {
+        "en": "44 supplied film stills with visible captions and graphics, relayed creator statements and research literature. No audio or verified production runtime.",
+        "sk": "44 dodaných filmových snímok s titulkami a grafikou, sprostredkované vyjadrenia tvorcu a odborná literatúra. Bez zvuku a overeného produkčného runtime."
+      },
+      "work_urls": [
+        "https://www.youtube.com/watch?v=eTArfoeeUcw"
+      ],
+      "edition": "v1.0",
+      "release_date": "2026-12-31",
+      "type": "interpretive cultural case study",
+      "review_status": "not externally peer-reviewed",
+      "editions": {
+        "en": {
+          "markdown": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-002-astra-blue-p-doom/v1.0/en.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-002-astra-blue-p-doom/v1.0/en.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-002-astra-blue-p-doom/v1.0/en.md",
+            "sha256": "3d6ed11ca4ab1cbaedbb36cad478cc202e626e22a70c56134a117033d1881674"
+          },
+          "pdf": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-002-astra-blue-p-doom/v1.0/en.pdf",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-002-astra-blue-p-doom/v1.0/en.pdf",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-002-astra-blue-p-doom/v1.0/en.pdf",
+            "sha256": "e2ea12e04d83fc1a2fa7b21f844ccb53ffe7a93b831e006cc0b20bcf71c8f6b1",
+            "pages": 6
+          }
+        },
+        "sk": {
+          "markdown": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-002-astra-blue-p-doom/v1.0/sk.md",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-002-astra-blue-p-doom/v1.0/sk.md",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-002-astra-blue-p-doom/v1.0/sk.md",
+            "sha256": "4a4e76cdd8f5b80ce03911f4746dec29572762237dc1273b93773e6aa12b5fa4"
+          },
+          "pdf": {
+            "repository": "luraevim/Synthetic-Culture-Observatory",
+            "path": "case-studies/sc-002-astra-blue-p-doom/v1.0/sk.pdf",
+            "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-002-astra-blue-p-doom/v1.0/sk.pdf",
+            "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-002-astra-blue-p-doom/v1.0/sk.pdf",
+            "sha256": "f1280dc7ce2a0f9be987cc59415cf2164283707a3179005393ed1f758b23ca97",
+            "pages": 6
+          }
+        }
+      },
+      "method": {
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "case-studies/sc-002-astra-blue-p-doom/v1.0/README.md",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-002-astra-blue-p-doom/v1.0/README.md",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-002-astra-blue-p-doom/v1.0/README.md",
+        "sha256": "1832d8f689e37f2222f86bb70dba33b4143a7fc67407b2c955c719fb683c344e"
+      },
+      "checksums": {
+        "repository": "luraevim/Synthetic-Culture-Observatory",
+        "path": "case-studies/sc-002-astra-blue-p-doom/v1.0/SHA256SUMS",
+        "url": "https://github.com/luraevim/Synthetic-Culture-Observatory/blob/main/case-studies/sc-002-astra-blue-p-doom/v1.0/SHA256SUMS",
+        "raw_url": "https://raw.githubusercontent.com/luraevim/Synthetic-Culture-Observatory/main/case-studies/sc-002-astra-blue-p-doom/v1.0/SHA256SUMS",
+        "sha256": "7a383b69ba062b17f137e226203933e8fa050c4d670f58de0e06a43fc1cb68d0"
+      }
+    }
+  ]
+}

@@ -150,3 +150,6 @@ runpy.run_path(str(root/'tools/check_infrastructure.py'),run_name='__main__')
 
 # Validate the later full traversal separately from the fixed R03 sample.
 runpy.run_path(str(root/'tools/check_catalogue.py'),run_name='__main__')
+
+# Separate interpretive case-study editions (not registry statistics or R-series).
+runpy.run_path(str(root/'tools/check_case_studies.py'),run_name='__main__')
